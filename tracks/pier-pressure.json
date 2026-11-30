@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "KhaosApache",
+      "role": "track"
+    }
+  ],
+  "display_title": "Pier Pressure",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "abecf657f26b411021e224b5ae0003db2eb2da6c0ca83ceb1f1cbcb167b1121a",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "7597af634f462d09e8e42da2a1a6c3a29e835d39fc13bfdfe85cc78a56b448e3",
+          "size": 311320
+        },
+        "vrm": {
+          "sha256": "723ec5226d87c44224c8afb2d9e07bc806119f3bc1ee7dd5cfa5c43c5d9b41ff",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR-PierPressure-V2"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "pier-pressure"
+}

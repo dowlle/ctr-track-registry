@@ -79,6 +79,33 @@
         ]
       },
       "revision": "1.0.0"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "9a0e863b022397ec81a64a8dd9a5ad1429691056e04f583b774149171786793b",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "374748852add510646ca178ace9705f65977d8d0286c52029325a3c52885a868",
+          "size": 1070456
+        },
+        "vrm": {
+          "sha256": "c7107f8aa8222f9df22b54284d901e39a3aa1d72bfc9e5d852321d0bebc237f3",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "MushroomCup"
     }
   ],
   "shipped_in": null,

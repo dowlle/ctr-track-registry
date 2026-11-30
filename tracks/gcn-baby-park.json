@@ -1,0 +1,48 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "robthefryman",
+      "role": "track"
+    }
+  ],
+  "display_title": "GCN Baby Park",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "1175fbce54422c76842e96afa0a799207ff9304793b3a09ee43a0352158a5cd1",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "patch_import": "Unsupported patch compression",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "62cb83d0ab31cb4794e27b854850fa41ff463b0ad2fcc2fab88cbf999a5e5c92",
+          "size": 593700
+        },
+        "vrm": {
+          "sha256": "5e5323e2986fa4214f95480a3d7a6441453a7b152795435c6b0ede68cc0690cd",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ctr-u_MKDDBabyPark_v2.0"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "gcn-baby-park"
+}

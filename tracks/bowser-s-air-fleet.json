@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "LittleBigHamm",
+      "role": "track"
+    }
+  ],
+  "display_title": "Bowser's Air Fleet",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "a273620fff62dc2f270ece5793674f0a0b37d77002bb0d7e14e83992ae1cb8c8",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "c00f5f2cc258956962ad1bc754caf2db9dba89054a315616c6a930d1654f3743",
+          "size": 409620
+        },
+        "vrm": {
+          "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "Bowsers_Air_Fleet"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "bowser-s-air-fleet"
+}

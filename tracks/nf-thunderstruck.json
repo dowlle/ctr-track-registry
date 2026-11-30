@@ -1,0 +1,74 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Anfrost",
+      "role": "track"
+    }
+  ],
+  "display_title": "NF Thunderstruck",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "e123cbb56256a9529ecbe898953791b16082d6b0d3bc5b529ed78005cb339fc5",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "8d25db44a569c53613caaff2de225fc1ee7bf6e8e44822004f12f55745b3817f",
+          "size": 3772244
+        },
+        "vrm": {
+          "sha256": "7435e0b7114e017de349f5a9c7a5fd05cb697164b2f03051b4e5f1ff2807481f",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "Thunderstruck_NF_v1.0"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "091eb7455b790609c8c920f3d1fae1772b6422d3aeb25c0e9ffe3e8d107efee7",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "2748dc7b4840ccfcfe6ab9c808afbe442dc97f6d385584189d023004f94ecd67",
+          "size": 1036620
+        },
+        "vrm": {
+          "sha256": "c2dcf79775da44a6ed4af83d43214bc46ccffb9f2e8cbe184b5ac6036e7ce5d3",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ThunderStruck_v2.0"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "nf-thunderstruck"
+}

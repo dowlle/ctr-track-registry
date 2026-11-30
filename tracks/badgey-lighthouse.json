@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Stingray",
+      "role": "track"
+    }
+  ],
+  "display_title": "Badgey Lighthouse",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "0c04f368ee625f1144e43cb149cc5542e15a182af803fc7e49a576bf48e716f4",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "468325ceada61d15d463db741263fd73e3374e10e753aa885198d68a69addf5a",
+          "size": 301772
+        },
+        "vrm": {
+          "sha256": "ced7bfc4118ecee4eea3f67982f6391f39d3d1e497c3b25035ce528a0b031165",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "Badgey_Lighthouse"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "badgey-lighthouse"
+}

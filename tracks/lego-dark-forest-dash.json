@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Street_BB",
+      "role": "track"
+    }
+  ],
+  "display_title": "LEGO Dark Forest Dash",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "5e6edde6de268f4c06aff69ffed2b0e16d8d25c1ec83ac227bad4e77077b53e5",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "8b2af4f2030567d0690c2ecde8838d282671ee7720923218e310e5b99367d047",
+          "size": 1404864
+        },
+        "vrm": {
+          "sha256": "e84515bd6fded7d9ec465f4fc3b07b9e994af13173e9fa77f257a469946753bb",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "lego-dark-forest-dash"
+}

@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Lolothesamurai",
+      "role": "track"
+    }
+  ],
+  "display_title": "Pinstripe's Wild Past",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "1a4dce3e7041de0aa3ef9a3cf78418b45f1e55fab82dc079255104716685e78c",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "b7f3d7bcf314ef40d65dc7b3c8efd7e3ca06ebe30223d11c0f94b5becd6fca63",
+          "size": 553140
+        },
+        "vrm": {
+          "sha256": "d6dfa1095d2db2bbe21bea3dce92fb20ed3277b938e42a79dbd20d4f0a1d51c7",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ctr_rebuild"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "pinstripe-s-wild-past"
+}

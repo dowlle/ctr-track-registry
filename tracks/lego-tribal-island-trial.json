@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Street_BB",
+      "role": "track"
+    }
+  ],
+  "display_title": "LEGO Tribal Island Trial",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "39b2f9e1d3464ed404a85b73ed1477fe39c71536cdc8c9e7594488ca2a7eb17a",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "b0d5a2b78c2b5d7349dafd047dfc3171c18aae7d3ce9a0678fd791f87ca84919",
+          "size": 1236896
+        },
+        "vrm": {
+          "sha256": "f829df4956f07f693c9b560cfb51ddc0d212d15a8e956c7c04099805a2af3ec0",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR_King_Kahuka_Cup_V1.0"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "lego-tribal-island-trial"
+}

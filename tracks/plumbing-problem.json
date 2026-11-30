@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Justin Zimmermann",
+      "role": "track"
+    }
+  ],
+  "display_title": "Plumbing Problem",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "1e9e16e031facfde5bbe98eeac9f26fd73aae4aaa3bbbefd4cca686520a88015",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "72f1500f83d6127ee5969d904620806f21bc625fa9b72988efc035a03dbb3b90",
+          "size": 974904
+        },
+        "vrm": {
+          "sha256": "95a3e62aeec1bbd3c7178e2ef6cad6e5866ed4c16651c764d8a9e3bcb46bafd2",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "plumbing_problem"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "plumbing-problem"
+}
