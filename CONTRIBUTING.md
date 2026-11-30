@@ -19,7 +19,9 @@ date and `client_listing.evidence` to a public HTTPS link or
 `private receipt held by the maintainer`. Clients that read the Saphi ID can
 apply the withdrawal even while the track registry is loading. Older clients
 match the withdrawal by track key. The README explains which values stay
-listed after withdrawal.
+listed after withdrawal. When checking against the base branch, the checker
+requires the ID for new Saphi withdrawals and preserves existing key-only
+records.
 
 ## What belongs in this repository
 

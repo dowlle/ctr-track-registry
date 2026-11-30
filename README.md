@@ -44,9 +44,10 @@ someone who worked on it, or remove it. Ask on our
 [Discord server](https://discord.com/invite/HxXy4mKQ5E), or open an issue or a
 pull request here.
 
-Withdrawal is recorded by hand in `consent.json`. The game stops offering the
-track for download through the Project Saphi API. The withdrawal overrides an
-author-wide grant for that track. Players can still import
+Withdrawal is recorded by hand in `consent.json`. After the game loads the list
+containing the withdrawal and matches it to the track, it stops offering the
+Project Saphi download, even when the author has granted permission for other
+tracks. Players can still import
 their own files and play the track in new and existing rooms. The track key,
 block number and file hashes stay in the registry so rooms can still identify
 the track.
