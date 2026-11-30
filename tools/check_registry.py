@@ -1017,7 +1017,7 @@ def refresh(root, registry, rows, write):
         changed = False
         for rev in track["revisions"]:
             wanted = expected[track["track_key"], rev["revision"]]
-            if rev.get(AP_BOX_FIELD) == wanted and (wanted is not None or AP_BOX_FIELD not in rev):
+            if same_json(rev.get(AP_BOX_FIELD), wanted) and (wanted is not None or AP_BOX_FIELD not in rev):
                 continue
             changed = True
             if wanted is None:
