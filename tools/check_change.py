@@ -17,7 +17,6 @@ POLICY = {
     ".github/workflows/registry-policy.yml",
     "tools/check_change.py",
     "tools/check_registry.py",
-    "tools/refresh_custom_ap_boxes.py",
     "tools/test_check_registry.py",
 }
 TRACK = re.compile(r"tracks/[a-z0-9]+(?:-[a-z0-9]+)*\.json")
