@@ -13,9 +13,13 @@ the pull request is merged by hand once the check is green.
 If you made a track and want us to stop offering it for in-game download, ask
 in either place. Record the request in `consent.json` under `tracks`, with the
 permanent `track_key` and `client_listing.status: withdrawn`. For a Project
-Saphi track, include its `saphi_track_id` from `registry.json` in that entry.
-This lets the game apply the withdrawal even while the track registry is
-loading. The README explains which values stay listed after withdrawal.
+Saphi track, copy `provenance.saphi.track_id` from `registry.json` to
+`saphi_track_id` on the consent entry. Set `client_listing.on` to the decision
+date and `client_listing.evidence` to a public HTTPS link or
+`private receipt held by the maintainer`. Clients that read the Saphi ID can
+apply the withdrawal even while the track registry is loading. Older clients
+match the withdrawal by track key. The README explains which values stay
+listed after withdrawal.
 
 ## What belongs in this repository
 

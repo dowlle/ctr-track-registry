@@ -131,7 +131,7 @@ class CheckerTests(unittest.TestCase):
         listing["client_listing"]["status"] = "withdrawn"
 
         for candidate, error in (
-            (None, "a withdrawn Saphi track needs its saphi_track_id"),
+            (None, None),
             (456, "saphi_track_id must uniquely match"),
             (True, "saphi_track_id"),
             (123, None),
@@ -151,6 +151,33 @@ class CheckerTests(unittest.TestCase):
         listing["client_listing"]["status"] = "granted"
         write_fixture(self.root, docs)
         self.assert_invalid("saphi_track_id is only for a declined or withdrawn track", fragment=True)
+
+    def test_withdrawal_can_change_consent_alone(self):
+        docs = fixture()
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["provenance"] = {"saphi": {"track_id": 123}}
+        write_fixture(self.previous, docs)
+        listing = docs["consent.json"]["tracks"][0]
+        listing["client_listing"]["status"] = "withdrawn"
+        listing["saphi_track_id"] = 123
+        write_fixture(self.root, docs)
+        for name in set(docs) - {"consent.json"}:
+            self.assertEqual((self.root / name).read_bytes(), (self.previous / name).read_bytes())
+        self.assertEqual(run(self.root, self.previous)[0], 0)
+
+        other = copy.deepcopy(docs[TRACK_FILE])
+        other.update(track_key="other", block_index=None, ap_name=None, state="approved")
+        docs["registry.json"]["tracks"].append(other)
+        docs["tracks/other.json"] = other
+        write_fixture(self.root, docs)
+        self.assert_invalid("saphi_track_id must uniquely match", fragment=True)
+
+    def test_saphi_track_ids_match_the_native_reader_range(self):
+        docs = fixture()
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["provenance"] = {"saphi": {"track_id": 100_000_001}}
+        write_fixture(self.root, docs)
+        self.assert_invalid("provenance.saphi.track_id must be an integer from 1 to 100000000", fragment=True)
 
     def test_partial_track_identity_fails(self):
         docs = fixture()

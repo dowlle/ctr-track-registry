@@ -45,7 +45,8 @@ someone who worked on it, or remove it. Ask on our
 pull request here.
 
 Withdrawal is recorded by hand in `consent.json`. The game stops offering the
-track for download through the Project Saphi API. Players can still import
+track for download through the Project Saphi API. The withdrawal overrides an
+author-wide grant for that track. Players can still import
 their own files and play the track in new and existing rooms. The track key,
 block number and file hashes stay in the registry so rooms can still identify
 the track.

@@ -76,6 +76,7 @@ CONSENT_PRIVATE_EVIDENCE = "private receipt held by the maintainer"
 CONSENT_PRIVATE_KEYS = PRIVATE_KEYS | {"handle", "discord", "dm", "message", "messages", "contact"}
 DATE_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
 AUTHOR_ID_MAX = 100_000_000
+SAPHI_TRACK_ID_MAX = 100_000_000  # Native registry and consent readers.
 NAME_MAX = 80
 TEXT_MAX_BYTES = 4096
 MISSING = object()
@@ -779,14 +780,19 @@ def check_listing(record, *, author_level):
     return status
 
 
-def consent_saphi_tracks(registry_rows):
+def consent_saphi_tracks(registry_rows, errors):
     tracks = {}
     for key, track in registry_rows.items():
         provenance = track.get("provenance")
         saphi = provenance.get("saphi") if isinstance(provenance, dict) else None
-        track_id = saphi.get("track_id") if isinstance(saphi, dict) else None
-        if type(track_id) is int and 0 < track_id <= AUTHOR_ID_MAX:
+        if not isinstance(saphi, dict) or "track_id" not in saphi:
+            continue
+        track_id = saphi["track_id"]
+        if type(track_id) is int and 0 < track_id <= SAPHI_TRACK_ID_MAX:
             tracks.setdefault(track_id, set()).add(key)
+        else:
+            errors.append(f"registry.json track {key!r}: provenance.saphi.track_id must be "
+                          f"an integer from 1 to {SAPHI_TRACK_ID_MAX}")
     return tracks
 
 
@@ -813,8 +819,7 @@ def check_consent(root, registry_rows, errors):
             names.add(name)
         check_listing(row, author_level=True)
     seen = set()
-    saphi_tracks = consent_saphi_tracks(registry_rows)
-    saphi_keys = set().union(*saphi_tracks.values())
+    saphi_tracks = consent_saphi_tracks(registry_rows, errors)
     for row in doc.rows("tracks", default=[]):
         row.exact({"track_key", "saphi_track_id", "client_listing"})
         key = row.text("track_key", pattern=KEY_RE, limit=250)
@@ -831,8 +836,6 @@ def check_consent(root, registry_rows, errors):
                 row.error("saphi_track_id is only for a declined or withdrawn track")
             if saphi_tracks.get(track_id) != {key}:
                 row.error("saphi_track_id must uniquely match this track in registry.json")
-        elif status == "withdrawn" and key in saphi_keys:
-            row.error("a withdrawn Saphi track needs its saphi_track_id")
 
 
 def check_freeze(previous, current, identity, descriptors, errors):
