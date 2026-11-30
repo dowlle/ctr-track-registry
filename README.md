@@ -51,6 +51,12 @@ their own files and play the track in new and existing rooms. The track key,
 block number and file hashes stay in the registry so rooms can still identify
 the track.
 
+Clients through 0.3.0-alpha7 that support track consent apply withdrawals
+once they know the track key. If the track registry is loading or unavailable,
+those clients can still offer the download based on the author's or Saphi's
+permission. Clients with [Saphi ID support](https://github.com/dowlle/ctr-native-ap/pull/794)
+can apply a withdrawal with that ID as soon as the consent list loads.
+
 ## What a registry entry is
 
 One entry is one custom track. It has:

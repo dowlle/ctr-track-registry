@@ -71,6 +71,8 @@ CONTROL_CHAR = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028\u2029]")
 DNS_NAME = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}")
 CONSENT_FORMAT = 1
 CONSENT_STATUSES = {"granted", "declined", "withdrawn"}
+CONSENT_REFUSALS = {"declined", "withdrawn"}
+CONSENT_REFUSAL_KEY_MAX = 64  # Native consent readers. Track keys are ASCII.
 CONSENT_SCOPES = {"all_saphi_tracks"}
 CONSENT_PRIVATE_EVIDENCE = "private receipt held by the maintainer"
 CONSENT_PRIVATE_KEYS = PRIVATE_KEYS | {"handle", "discord", "dm", "message", "messages", "contact"}
@@ -820,6 +822,7 @@ def check_consent(root, registry_rows, errors):
         check_listing(row, author_level=True)
     seen = set()
     saphi_tracks = consent_saphi_tracks(registry_rows, errors)
+    ambiguous_keys = {key for keys in saphi_tracks.values() if len(keys) > 1 for key in keys}
     for row in doc.rows("tracks", default=[]):
         row.exact({"track_key", "saphi_track_id", "client_listing"})
         key = row.text("track_key", pattern=KEY_RE, limit=250)
@@ -830,12 +833,17 @@ def check_consent(root, registry_rows, errors):
                 row.error(f"track_key {key} listed twice")
             seen.add(key)
         status = check_listing(row, author_level=False)
+        refusal = status in CONSENT_REFUSALS
+        if refusal and key is not None and len(key) > CONSENT_REFUSAL_KEY_MAX:
+            row.error(f"a track refusal needs a track_key of at most {CONSENT_REFUSAL_KEY_MAX} bytes")
         track_id = row.read("saphi_track_id", int, default=None)
         if track_id is not None:
-            if status not in {"declined", "withdrawn"}:
+            if not refusal:
                 row.error("saphi_track_id is only for a declined or withdrawn track")
             if saphi_tracks.get(track_id) != {key}:
                 row.error("saphi_track_id must uniquely match this track in registry.json")
+        elif refusal and key in ambiguous_keys:
+            row.error("this track's Saphi ID matches more than one registry track")
 
 
 def check_freeze(previous, current, identity, descriptors, errors):

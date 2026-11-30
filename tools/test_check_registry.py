@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 from check_change import snapshot, verify_change
-from check_registry import digest_of, main
+from check_registry import check_consent, digest_of, main
 
 A = "a" * 64
 B = "b" * 64
@@ -171,6 +171,26 @@ class CheckerTests(unittest.TestCase):
         docs["tracks/other.json"] = other
         write_fixture(self.root, docs)
         self.assert_invalid("saphi_track_id must uniquely match", fragment=True)
+        del listing["saphi_track_id"]
+        write_fixture(self.root, docs)
+        self.assert_invalid("this track's Saphi ID matches more than one registry track", fragment=True)
+
+    def test_withdrawal_keys_fit_in_the_client(self):
+        for size in (64, 65):
+            with self.subTest(size=size):
+                key = "a" * size
+                consent = fixture()["consent.json"]
+                row = consent["tracks"][0]
+                row.update(track_key=key, saphi_track_id=123)
+                row["client_listing"]["status"] = "withdrawn"
+                (self.root / "consent.json").write_text(json.dumps(consent), encoding="utf-8")
+                errors = []
+                check_consent(self.root, {key: {"provenance": {"saphi": {"track_id": 123}}}}, errors)
+                if size == 64:
+                    self.assertEqual(errors, [])
+                else:
+                    self.assertEqual(len(errors), 1)
+                    self.assertIn("a track refusal needs a track_key of at most 64 bytes", errors[0])
 
     def test_saphi_track_ids_match_the_native_reader_range(self):
         docs = fixture()
