@@ -201,6 +201,40 @@ class CheckerTests(unittest.TestCase):
     def test_valid_registry_and_freeze(self):
         self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
 
+    def test_custom_ap_boxes_is_optional_and_must_match_detail(self):
+        for kind, count in (("layout", 48), ("partial", 1)):
+            with self.subTest(kind=kind):
+                docs = fixture()
+                boxes = {"kind": kind, "count": count}
+                docs["registry.json"]["tracks"][0]["revisions"][0]["custom_ap_boxes"] = boxes
+                docs[TRACK_FILE]["revisions"][0]["custom_ap_boxes"] = dict(boxes)
+                write_fixture(self.root, docs)
+                self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+                docs[TRACK_FILE]["revisions"][0]["custom_ap_boxes"]["count"] += 1
+                write_fixture(self.root, docs)
+                self.assert_invalid("entry must match registry.json", fragment=True)
+
+    def test_custom_ap_boxes_rejects_malformed_values(self):
+        valid = {"kind": "layout", "count": 1}
+        cases = [None, [], {}, {"kind": "layout"}, {"count": 1},
+                 dict(valid, kind="weapon"), dict(valid, kind=[]), dict(valid, extra=1)]
+        cases += [dict(valid, count=count) for count in (0, -1, True, 1.5, "1", None)]
+        for boxes in cases:
+            with self.subTest(boxes=boxes):
+                docs = fixture()
+                docs["registry.json"]["tracks"][0]["revisions"][0]["custom_ap_boxes"] = boxes
+                docs[TRACK_FILE]["revisions"][0]["custom_ap_boxes"] = boxes
+                write_fixture(self.root, docs)
+                self.assert_invalid("registry.json.tracks[0].revisions[0].custom_ap_boxes", fragment=True)
+
+    def test_custom_ap_boxes_requires_verified_lev(self):
+        docs = fixture()
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["revisions"][0].update(hash_state="claimed", modes=[],
+                                         custom_ap_boxes={"kind": "partial", "count": 1})
+        write_fixture(self.root, docs)
+        self.assert_invalid("custom_ap_boxes requires a verified LEV", fragment=True)
+
     def test_claimed_revision_without_size_is_valid(self):
         documents = fixture()
         claimed = {"revision": "2.0", "hash_state": "claimed", "content_id": B,

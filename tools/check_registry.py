@@ -255,6 +255,14 @@ class Revision:
             row.error("modes contains duplicates")
         if modes and (state != "verified" or lev_hash is None):
             row.error("nonempty modes require a verified LEV")
+        if "custom_ap_boxes" in row.data:
+            boxes = row.object("custom_ap_boxes")
+            if boxes is not None:
+                boxes.exact({"kind", "count"})
+                boxes.choices("kind", {"layout", "partial"})
+                check_integer_bounds(boxes, "count")
+            if state != "verified" or lev_hash is None:
+                row.error("custom_ap_boxes requires a verified LEV")
         return cls(revision, state, content, files.data if files is not None else {}, lev_hash, modes)
 
 
