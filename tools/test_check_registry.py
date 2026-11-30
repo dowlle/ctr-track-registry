@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 from check_change import snapshot, verify_change
-from check_registry import digest_of, main
+from check_registry import digest_of, main, refresh
 
 A = "a" * 64
 B = "b" * 64
@@ -234,6 +234,16 @@ class CheckerTests(unittest.TestCase):
                                          custom_ap_boxes={"kind": "partial", "count": 1})
         write_fixture(self.root, docs)
         self.assert_invalid("custom_ap_boxes requires a verified LEV", fragment=True)
+
+    def test_custom_ap_box_refresh_repairs_interrupted_digest_update(self):
+        docs = fixture()
+        boxes = {"kind": "partial", "count": 1}
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["revisions"][0]["custom_ap_boxes"] = boxes
+        write_fixture(self.root, docs, keep_digest=True)
+        rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": boxes}]
+        self.assertEqual(refresh(self.root, docs["registry.json"], rows, True), [])
+        self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
 
     def test_claimed_revision_without_size_is_valid(self):
         documents = fixture()

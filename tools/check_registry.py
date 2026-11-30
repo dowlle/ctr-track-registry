@@ -1012,6 +1012,8 @@ def derive(registry, counts):
 def refresh(root, registry, rows, write):
     expected = {(row["track_key"], row["revision"]): row[AP_BOX_FIELD] for row in rows}
     differences = []
+    details = {}
+    index_changed = False
 
     def update(track):
         changed = False
@@ -1029,20 +1031,28 @@ def refresh(root, registry, rows, write):
     for track in registry["tracks"]:
         detail_path = root / "tracks" / f"{track['track_key']}.json"
         detail = load(detail_path)
-        index_changed, detail_changed = update(track), update(detail)
-        if index_changed or detail_changed:
+        track_changed, detail_changed = update(track), update(detail)
+        index_changed |= track_changed
+        if track_changed or detail_changed:
             differences.append(track["track_key"])
-        if write and detail_changed:
-            save(detail_path, detail, sort_keys=True)
+        if detail_changed:
+            details[detail_path] = detail
 
-    if write and differences:
-        save(root / "registry.json", registry)
-        digest = digest_of(root)
+    if write:
         digest_path, named_path = root / "DIGEST.json", root / "named_tracks.json"
         digest_doc, named_doc = load(digest_path), load(named_path)
-        digest_doc["digest"] = named_doc["registry"]["digest"] = digest
-        save(digest_path, digest_doc)
-        save(named_path, named_doc)
+        for path, detail in details.items():
+            save(path, detail, sort_keys=True)
+        if index_changed:
+            save(root / "registry.json", registry)
+        # A retry also repairs the digests if the revision writes already finished.
+        digest = digest_of(root)
+        if digest_doc["digest"] != digest:
+            digest_doc["digest"] = digest
+            save(digest_path, digest_doc)
+        if named_doc["registry"]["digest"] != digest:
+            named_doc["registry"]["digest"] = digest
+            save(named_path, named_doc)
     return differences
 
 
