@@ -12669,8 +12669,8 @@
       "track_key": "hellenic-hijinx"
     },
     {
-      "ap_name": "Papu Cave 2",
-      "block_index": 93,
+      "ap_name": null,
+      "block_index": null,
       "credits": [
         {
           "name": "Papu_persia",
@@ -12741,7 +12741,7 @@
         }
       ],
       "shipped_in": null,
-      "state": "named",
+      "state": "approved",
       "track_key": "papu-cave-2"
     },
     {

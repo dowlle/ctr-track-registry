@@ -2,7 +2,7 @@
   "format": 1,
   "registry": {
     "commit": null,
-    "digest": "fd80aa9f8d2ff2618434d9f3fdfa57b918a22c42abf2a6a453f7aff8a51b59c2",
+    "digest": "af373877fddfa9ece90ecd417f4c4ab0f63e1c70eca2fc0f4938cdb5203a44d7",
     "repository": null
   },
   "tracks": [
@@ -917,15 +917,6 @@
       ],
       "shipped_in": null,
       "track_key": "hellenic-hijinx"
-    },
-    {
-      "ap_name": "Papu Cave 2",
-      "block_index": 93,
-      "revisions": [
-        "d693bb70be1ec4c7ec464030d9bf9c562cd7650574b3d03eea3fbdf7c2ada131"
-      ],
-      "shipped_in": null,
-      "track_key": "papu-cave-2"
     }
   ],
   "track_key_aliases": {
