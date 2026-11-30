@@ -1,0 +1,76 @@
+{
+  "ap_name": "Papu Cave 2",
+  "block_index": 93,
+  "credits": [
+    {
+      "name": "Papu_persia",
+      "role": "track"
+    }
+  ],
+  "display_title": "Papu Cave 2",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {
+    "saphi": {
+      "category": "community",
+      "track_id": 127,
+      "url": "https://www.projectsaphi.com/tracks/127"
+    }
+  },
+  "review": {
+    "reviewed_at": null,
+    "superseded_by": null
+  },
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "d693bb70be1ec4c7ec464030d9bf9c562cd7650574b3d03eea3fbdf7c2ada131",
+      "descriptor_schema": null,
+      "evidence": {
+        "crc32": {
+          "lev": "351acf32",
+          "vrm": "afc6cb0d"
+        },
+        "hashed_on": "2026-11-30",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "saphi_crc32_verified": true,
+        "verifier": "Project Saphi download"
+      },
+      "files": {
+        "lev": {
+          "sha256": "6b791f51bf4ee81dbed041690b0380b53fecfba7cade3b2376314c3849bd5f22",
+          "size": 2442760
+        },
+        "vrm": {
+          "sha256": "09f0cbf1867968a0385ea7574dad6a59ecbcafafc55e08a1e017a9bdf39bb715",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {
+        "saphi_downloads": [
+          {
+            "crc32": "351acf32",
+            "download_id": 946,
+            "kind": "lev"
+          },
+          {
+            "crc32": "afc6cb0d",
+            "download_id": 947,
+            "kind": "vrm"
+          }
+        ]
+      },
+      "revision": "1.0.0"
+    }
+  ],
+  "shipped_in": null,
+  "state": "named",
+  "track_key": "papu-cave-2"
+}

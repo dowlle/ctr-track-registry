@@ -384,6 +384,52 @@
         "wumpa"
       ],
       "revision": "LRG2Pancho"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "fc24eb2b90cbede96cf4fd6124e397960b6785a60ff54831b58f0041d4aed874",
+      "descriptor_schema": null,
+      "evidence": {
+        "crc32": {
+          "lev": "c56547e6",
+          "vrm": "15cf8515"
+        },
+        "hashed_on": "2026-11-30",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "saphi_crc32_verified": true,
+        "verifier": "Project Saphi download"
+      },
+      "files": {
+        "lev": {
+          "sha256": "9201064be9731919a0b86590af2801f902c0c8704520521900e84faf17ecc06d",
+          "size": 1286996
+        },
+        "vrm": {
+          "sha256": "7a172ccfc83c94225387e787df1854238c0ec34a93c6a1e5fbf8975b629c6aed",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {
+        "saphi_downloads": [
+          {
+            "crc32": "c56547e6",
+            "download_id": 952,
+            "kind": "lev"
+          },
+          {
+            "crc32": "15cf8515",
+            "download_id": 951,
+            "kind": "vrm"
+          }
+        ]
+      },
+      "revision": "2.3.0"
     }
   ],
   "shipped_in": null,
