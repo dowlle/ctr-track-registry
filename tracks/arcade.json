@@ -1,0 +1,76 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "PanchoPew",
+      "role": "track"
+    }
+  ],
+  "display_title": "Arcade",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {
+    "saphi": {
+      "category": "community",
+      "track_id": 134,
+      "url": "https://www.projectsaphi.com/tracks/134"
+    }
+  },
+  "review": {
+    "reviewed_at": null,
+    "superseded_by": null
+  },
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "5762d1fa3483e8e6174e16ce31f5a0aba0f35b2c779479bf6e43f5063c2d6704",
+      "descriptor_schema": null,
+      "evidence": {
+        "crc32": {
+          "lev": "9eeaffc8",
+          "vrm": "4adb5ff1"
+        },
+        "hashed_on": "2026-11-30",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "saphi_crc32_verified": true,
+        "verifier": "Project Saphi download"
+      },
+      "files": {
+        "lev": {
+          "sha256": "d8ba6ec4e96c6febb11aaf2814d12e23be69af0ef0b473874d2c22195b573c8a",
+          "size": 386728
+        },
+        "vrm": {
+          "sha256": "0e57258141dc8e1ba065af4b738d481d918ddb86faecfcc520813f2a60a7a8bd",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "crystal_challenge"
+      ],
+      "provenance": {
+        "saphi_downloads": [
+          {
+            "crc32": "9eeaffc8",
+            "download_id": 1275,
+            "kind": "lev"
+          },
+          {
+            "crc32": "4adb5ff1",
+            "download_id": 1276,
+            "kind": "vrm"
+          }
+        ]
+      },
+      "revision": "1.0.0"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "arcade"
+}

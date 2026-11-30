@@ -1,0 +1,128 @@
+{
+  "ap_name": "Hellenic Hijinx",
+  "block_index": 92,
+  "credits": [
+    {
+      "name": "Late_One",
+      "role": "track"
+    }
+  ],
+  "display_title": "Hellenic Hijinx",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {
+    "saphi": {
+      "category": "community",
+      "track_id": 124,
+      "url": "https://www.projectsaphi.com/tracks/124"
+    }
+  },
+  "review": {
+    "reviewed_at": null,
+    "superseded_by": null
+  },
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "3f87e5b64b25c757c7388980bbbb01478e6663059f8241904a06918f7589b12c",
+      "descriptor_schema": null,
+      "evidence": {
+        "crc32": {
+          "lev": "813781fc",
+          "vrm": "0de42dd5"
+        },
+        "hashed_on": "2026-11-30",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "saphi_crc32_verified": true,
+        "verifier": "Project Saphi download"
+      },
+      "files": {
+        "lev": {
+          "sha256": "ad2a1085529153866fa11e182f9517f4c1d9848a65c0ce27ab32dd1c7f0869b9",
+          "size": 1634060
+        },
+        "vrm": {
+          "sha256": "f751a73c6da278e1b7a0f6d8ba9034342b165f55fbad46bed1253079e66e7904",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "arcade",
+        "ctr_challenge",
+        "relic_race",
+        "time_trial"
+      ],
+      "provenance": {
+        "saphi_downloads": [
+          {
+            "crc32": "813781fc",
+            "download_id": 914,
+            "kind": "lev"
+          },
+          {
+            "crc32": "0de42dd5",
+            "download_id": 915,
+            "kind": "vrm"
+          }
+        ]
+      },
+      "revision": "2.0.0"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "d4cbb9f0fa2832cb586a411c3b2f9f54aef6b1247e46e0be44c156e432ca4e3b",
+      "descriptor_schema": null,
+      "evidence": {
+        "crc32": {
+          "lev": "8150c9aa",
+          "vrm": "bf0453b7"
+        },
+        "hashed_on": "2026-11-30",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "saphi_crc32_verified": true,
+        "verifier": "Project Saphi download"
+      },
+      "files": {
+        "lev": {
+          "sha256": "428e72224f2cb60881f3aafaa172faf737fdb59addde765461c07f941b43da55",
+          "size": 1688020
+        },
+        "vrm": {
+          "sha256": "2bd30e045ed1a7c0fcdee4010d0e9109c556f58df66483ba0ed4f2d3c534b410",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "arcade",
+        "ctr_challenge",
+        "relic_race",
+        "time_trial"
+      ],
+      "provenance": {
+        "saphi_downloads": [
+          {
+            "crc32": "8150c9aa",
+            "download_id": 917,
+            "kind": "lev"
+          },
+          {
+            "crc32": "bf0453b7",
+            "download_id": 918,
+            "kind": "vrm"
+          }
+        ]
+      },
+      "revision": "2.0.1"
+    }
+  ],
+  "shipped_in": null,
+  "state": "named",
+  "track_key": "hellenic-hijinx"
+}
