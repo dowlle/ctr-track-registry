@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Street_BB",
+      "role": "track"
+    }
+  ],
+  "display_title": "LEGO Magma Moon Marathon",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "82ecd4ba1238855306946546dc7eb852e0020a8c36d707ff715eec446f001a07",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "f64f03a4b23d03bb5eb0e684105baed7a5fba79abea67d66eaeb72f9d980d026",
+          "size": 1196316
+        },
+        "vrm": {
+          "sha256": "f67e46d96c8078fee7a378b47f2f911e8f25203e609afe4f42eed08347c0d161",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "lego-magma-moon-marathon"
+}

@@ -1,0 +1,74 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "KhaosApache",
+      "role": "track"
+    }
+  ],
+  "display_title": "Weaver's Speedway",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "af12757a9ffce01e29ed5941315f2588e881b5ee96d9b56325c6f8eacc6f2dd7",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "392a00015e44d1cb847ed1d18b8f550eaaabd179a4be8e89544407ef3bcb9764",
+          "size": 220008
+        },
+        "vrm": {
+          "sha256": "723ec5226d87c44224c8afb2d9e07bc806119f3bc1ee7dd5cfa5c43c5d9b41ff",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR-WeaversSpeedway-V3"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "ddf5a6316541805bdd28e16ce128946b8f55fd40e3cc6e6a81d282701b459a86",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "092075cde9bb5419659438f08a64a8e1e6267aa2b31c063ab4bf34a8c6d2f684",
+          "size": 291968
+        },
+        "vrm": {
+          "sha256": "76fed3ed695927abecdb3e3425d4d5f43dfa14014889d0747a35def7184266c9",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR-WeaversSpeedway-V4.1"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "weaver-s-speedway"
+}

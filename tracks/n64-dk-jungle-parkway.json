@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Metal Star",
+      "role": "track"
+    }
+  ],
+  "display_title": "N64 DK Jungle Parkway",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "5491ff4ba6652134d3640cc6cae4dbb3f0f8a72dca63c991c38d8f86502bf023",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "5c600e583d6cf3787fe15bb7187470458998bbc932aaa439f6a0606e3d54828e",
+          "size": 604492
+        },
+        "vrm": {
+          "sha256": "4c700de8522d5e0ded972a4cf1ef3f6dee78229939c16b392909785441c9eb24",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "N64DKJungleParkway"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "n64-dk-jungle-parkway"
+}

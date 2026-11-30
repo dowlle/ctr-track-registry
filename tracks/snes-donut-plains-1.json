@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Lolothesamurai",
+      "role": "track"
+    }
+  ],
+  "display_title": "SNES Donut Plains 1",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "05700620391ce43376e74311ecd814111918bf08b535a7f7635fd9bd75b01881",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "ea23f5ccc58f8693cbbc2cb63e37a0c79b2e2ac773ac4c8ed254460c45b00853",
+          "size": 580684
+        },
+        "vrm": {
+          "sha256": "ca734b4bcb8329ce1f4e94255ce5677f0519a35eda7330c9c406bcdc6ad54218",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ctr_rebuild_283_29"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "snes-donut-plains-1"
+}

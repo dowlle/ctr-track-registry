@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Metal Star",
+      "role": "track"
+    }
+  ],
+  "display_title": "DKR Spacedust Alley",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "abe755de51f9df3bd648d52b6179c4c5af276374a47256e77cd5d726bf240c04",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "e7354304e26d0587ce4cfa16210d46f06e2dca5dec7b4b500876aa8baf17f1ac",
+          "size": 859036
+        },
+        "vrm": {
+          "sha256": "016638d0dcfc4a78597e6a90082ee1e1393d49fe4b1a684fd78be85a3895ca1f",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "1.0 / 1.2"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "dkr-spacedust-alley"
+}

@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "PanchoPew",
+      "role": "track"
+    }
+  ],
+  "display_title": "Meteor Gorge",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "cf60b0dc57e95e297af15f75c76beba9e0309e538e51ea2524d60c8c5965077b",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "020890a272351d621588f581d63e60dc55c1c90076e5ea007d21cc61ea28c20a",
+          "size": 683600
+        },
+        "vrm": {
+          "sha256": "f5abdf1c332b1e1dd0f4e412ef6a69eb4d8c50d035d9f8c97ebe5f96484f5a00",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ctr-u_Meteor_Gorge"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "meteor-gorge"
+}

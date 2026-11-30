@@ -1,14 +1,47 @@
 {
   "ap_name": null,
   "block_index": null,
-  "credits": [],
+  "credits": [
+    {
+      "name": "Street_BB",
+      "role": "track"
+    }
+  ],
   "display_title": "LEGO Alien Rally Asteroid",
   "links": {},
   "maps_to": null,
   "mint_status": "mint",
   "provenance": {},
-  "revisions": [],
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "979feda86e7dd8d92c693c51f6c9de27f0cd1be5f0844bab95620d296e6fa2b7",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "68ecd1c3b9bfd16c92d44f3d612ca2643c968eaa2768d929a9d7d359dda59975",
+          "size": 1309444
+        },
+        "vrm": {
+          "sha256": "a5aabb1d702a9675bcc3d54b5a15a3fe3546dbfa052e5b5615b038416289f556",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR_Basil_Bat_Lord_Cup"
+    }
+  ],
   "shipped_in": null,
-  "state": "source-unavailable",
+  "state": "approved",
   "track_key": "lego-alien-rally-asteroid"
 }

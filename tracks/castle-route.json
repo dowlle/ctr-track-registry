@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "MisterM",
+      "role": "track"
+    }
+  ],
+  "display_title": "Castle Route",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "1c1e4f0cc4b2b58b0c37a933d7613a7346c22385a664cbef40f82a5068e958a0",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "8640fc894265bee2ab6c40b42b830a89a1ce5144e76a8a4bb6111519121f521b",
+          "size": 580684
+        },
+        "vrm": {
+          "sha256": "64eb2cfb7d8b2d6a8d4b3211606c812f81c52a31a8205a6bab79ee9205ccd0be",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "Castle_Route"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "castle-route"
+}
