@@ -119,6 +119,39 @@ def run(root, previous=None):
 
 
 class CheckerTests(unittest.TestCase):
+    def test_saphi_track_withdrawal_keeps_its_named_block(self):
+        docs = fixture()
+        provenance = {"saphi": {"track_id": 123}}
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["provenance"] = provenance
+        write_fixture(self.previous, docs)
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["state"] = "withdrawn"
+        listing = docs["consent.json"]["tracks"][0]
+        listing["client_listing"]["status"] = "withdrawn"
+
+        for candidate, error in (
+            (None, "a withdrawn Saphi track needs its saphi_track_id"),
+            (456, "saphi_track_id must uniquely match"),
+            (True, "saphi_track_id"),
+            (123, None),
+        ):
+            with self.subTest(saphi_track_id=candidate):
+                listing.pop("saphi_track_id", None)
+                if candidate is not None:
+                    listing["saphi_track_id"] = candidate
+                write_fixture(self.root, docs)
+                status, output = run(self.root, self.previous)
+                if error is None:
+                    self.assertEqual(status, 0, output)
+                else:
+                    self.assertEqual(status, 1, output)
+                    self.assertIn(error, output)
+
+        listing["client_listing"]["status"] = "granted"
+        write_fixture(self.root, docs)
+        self.assert_invalid("saphi_track_id is only for a declined or withdrawn track", fragment=True)
+
     def test_partial_track_identity_fails(self):
         docs = fixture()
         docs["registry.json"]["road_sha256"] = {}

@@ -10,9 +10,12 @@ Include a link to the page where the track is published.
 A maintainer turns the request into a pull request. CI runs the checker, and
 the pull request is merged by hand once the check is green.
 
-If you made a track and want it removed, ask in either place. The track is then
-marked as withdrawn in `consent.json` and the game no longer offers it for
-download. The README explains which values stay listed after removal.
+If you made a track and want us to stop offering it for in-game download, ask
+in either place. Record the request in `consent.json` under `tracks`, with the
+permanent `track_key` and `client_listing.status: withdrawn`. For a Project
+Saphi track, include its `saphi_track_id` from `registry.json` in that entry.
+This lets the game apply the withdrawal even while the track registry is
+loading. The README explains which values stay listed after withdrawal.
 
 ## What belongs in this repository
 
