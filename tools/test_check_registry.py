@@ -720,6 +720,7 @@ class CheckerTests(unittest.TestCase):
         cases = {
             "valid": None,
             "conflicting_media": "Saphi download ID 1208 has conflicting file identities",
+            "conflicting_pending_media": "Saphi download ID 1208 has conflicting file identities",
             "duplicate_lookup": "duplicate Relic Race source and file pins",
             "too_many_revisions": "a track with relic_race may list at most 64 revisions",
         }
@@ -735,6 +736,10 @@ class CheckerTests(unittest.TestCase):
                         {"kind": "lev", "download_id": 1208}, {"kind": "vrm", "download_id": 1209}]}
                     if case == "conflicting_media":
                         race["provenance"] = {"saphi_downloads": [{"kind": "lev", "download_id": 1208}]}
+                    elif case == "conflicting_pending_media":
+                        track["revisions"].append({"revision": "pending", "hash_state": "unverified",
+                            "content_id": None, "files": {}, "modes": [],
+                            "provenance": {"saphi_downloads": [{"kind": "vrm", "download_id": 1208}]}})
                     elif case == "duplicate_lookup":
                         duplicate = copy.deepcopy(relic)
                         duplicate.update(revision="1.0-alias", content_id="1" * 64)

@@ -780,14 +780,12 @@ def check_relic_sources(registry_rows, patch_slots, errors):
         for revision in revisions:
             files = revision.data.get("files")
             if not isinstance(files, dict):
-                continue
+                files = {}
             pins = {}
             for kind in ("lev", "vrm"):
                 pin = files.get(kind)
                 if isinstance(pin, dict) and isinstance(pin.get("sha256"), str) and type(pin.get("size")) is int:
                     pins[kind] = (pin["sha256"].lower(), pin["size"])
-            if len(pins) != 2:
-                continue
             provenance = revision.data.get("provenance")
             downloads = provenance.get("saphi_downloads") if isinstance(provenance, dict) else None
             ids = {}
@@ -800,9 +798,9 @@ def check_relic_sources(registry_rows, patch_slots, errors):
                         continue
                     media_id = download["download_id"]
                     ids[kind] = media_id
-                    saphi_media.setdefault(media_id, set()).add((track_id, kind, pins[kind]))
+                    saphi_media.setdefault(media_id, set()).add((track_id, kind, pins.get(kind)))
             reviewed = revision.data.get("relic_race")
-            if not isinstance(reviewed, dict):
+            if not isinstance(reviewed, dict) or len(pins) != 2:
                 continue
             patch = reviewed.get("xdelta")
             if isinstance(patch, dict):
@@ -823,7 +821,10 @@ def check_relic_sources(registry_rows, patch_slots, errors):
             lookup_keys.add(lookup)
     for revision, ids in reviewed_saphi:
         for media_id in ids.values():
-            if len(saphi_media[media_id]) > 1:
+            assignments = saphi_media[media_id]
+            owners = {(track_id, kind) for track_id, kind, _ in assignments}
+            file_pins = {pin for _, _, pin in assignments if pin is not None}
+            if len(owners) > 1 or len(file_pins) > 1:
                 revision.error(f"Relic Race Saphi download ID {media_id} has conflicting file identities")
 
 
