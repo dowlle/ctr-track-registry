@@ -363,7 +363,7 @@ def check_relic_race(track, row, revision):
         if patch is not None:
             patch.exact({"patch_sha256", "bigfile_index"})
             patch.text("patch_sha256", pattern=HEX64)
-            check_integer_bounds(patch, "bigfile_index", minimum=0, maximum=65535)
+            check_integer_bounds(patch, "bigfile_index", minimum=0, maximum=MAX_BIGFILE_INDEX)
         return
     track_provenance = track.object("provenance")
     saphi = track_provenance.object("saphi") if track_provenance is not None else None
@@ -731,8 +731,9 @@ def public_patch_page(source):
 
 
 def check_sources(root, errors):
+    slots = {}
     if not (root / "sources.json").exists():
-        return
+        return slots
     doc = load_record(root, "sources.json", errors)
     doc.exact({"schema_version", "patches"})
     if doc.read("schema_version", int) != SCHEMA_VERSION:
@@ -757,10 +758,73 @@ def check_sources(root, errors):
                 if index in seen_slots:
                     slot.error("duplicate bigfile_index within this patch")
                 seen_slots.add(index)
-            slot.text("lev_sha256", pattern=HEX64)
-            slot.text("vrm_sha256", pattern=HEX64)
+            lev = slot.text("lev_sha256", pattern=HEX64)
+            vrm = slot.text("vrm_sha256", pattern=HEX64)
+            if None not in (sha, index, lev, vrm):
+                slots[sha.lower(), index] = (lev.lower(), vrm.lower())
         if not seen_slots:
             patch.error("patch needs at least one slot")
+    return slots
+
+
+def check_relic_sources(registry_rows, patch_slots, errors):
+    lookup_keys, saphi_media, reviewed_saphi = set(), {}, []
+    for key, track in registry_rows.items():
+        row = Record(track, f"registry.json.tracks.{key}", errors)
+        revisions = list(row.rows("revisions", default=[]))
+        if len(revisions) > MODE_PAIR_MAX_REVISIONS and any("relic_race" in rev.data for rev in revisions):
+            row.error(f"a track with relic_race may list at most {MODE_PAIR_MAX_REVISIONS} revisions")
+        raw_provenance = track.get("provenance")
+        saphi = raw_provenance.get("saphi") if isinstance(raw_provenance, dict) else None
+        track_id = saphi.get("track_id") if isinstance(saphi, dict) else None
+        for revision in revisions:
+            files = revision.data.get("files")
+            if not isinstance(files, dict):
+                continue
+            pins = {}
+            for kind in ("lev", "vrm"):
+                pin = files.get(kind)
+                if isinstance(pin, dict) and isinstance(pin.get("sha256"), str) and type(pin.get("size")) is int:
+                    pins[kind] = (pin["sha256"].lower(), pin["size"])
+            if len(pins) != 2:
+                continue
+            provenance = revision.data.get("provenance")
+            downloads = provenance.get("saphi_downloads") if isinstance(provenance, dict) else None
+            ids = {}
+            if type(track_id) is int and isinstance(downloads, list):
+                for download in downloads:
+                    if not isinstance(download, dict) or type(download.get("download_id")) is not int:
+                        continue
+                    kind = download.get("kind")
+                    if kind not in ("lev", "vrm"):
+                        continue
+                    media_id = download["download_id"]
+                    ids[kind] = media_id
+                    saphi_media.setdefault(media_id, set()).add((track_id, kind, pins[kind]))
+            reviewed = revision.data.get("relic_race")
+            if not isinstance(reviewed, dict):
+                continue
+            patch = reviewed.get("xdelta")
+            if isinstance(patch, dict):
+                sha, slot = patch.get("patch_sha256"), patch.get("bigfile_index")
+                if not isinstance(sha, str) or type(slot) is not int:
+                    continue
+                source = ("xdelta", sha.lower(), slot)
+                if patch_slots.get(source[1:]) != (pins["lev"][0], pins["vrm"][0]):
+                    revision.error("Relic Race patch slot does not match the file hashes in sources.json")
+            elif ids.keys() == {"lev", "vrm"}:
+                source = ("saphi", track_id, ids["lev"], ids["vrm"])
+                reviewed_saphi.append((revision, ids))
+            else:
+                continue
+            lookup = (source, pins["lev"], pins["vrm"])
+            if lookup in lookup_keys:
+                revision.error("duplicate Relic Race source and file pins")
+            lookup_keys.add(lookup)
+    for revision, ids in reviewed_saphi:
+        for media_id in ids.values():
+            if len(saphi_media[media_id]) > 1:
+                revision.error(f"Relic Race Saphi download ID {media_id} has conflicting file identities")
 
 
 def check_origins(root, registry, per_track, errors):
@@ -956,7 +1020,7 @@ def check(root: Path, previous: Path | None = None) -> list[str]:
     check_named(root, registry, digest, identity["track_key_aliases"], errors)
     check_consent(root, registry, errors)
     check_origins(root, registry, per_track, errors)
-    check_sources(root, errors)
+    check_relic_sources(registry_rows, check_sources(root, errors), errors)
     if previous is not None:
         check_freeze(previous, registry, identity, descriptors, errors)
     return errors

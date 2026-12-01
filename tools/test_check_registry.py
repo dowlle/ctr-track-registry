@@ -696,13 +696,55 @@ class CheckerTests(unittest.TestCase):
             (record, None),
             ({**record, "laps": 0}, "laps must be at least 1"),
             ({**record, "targets": {**targets, "gold": 90000}}, "targets must be faster"),
+            ({**record, "xdelta": {"patch_sha256": A, "bigfile_index": 9}}, "patch slot does not match the file hashes"),
             ({**record, "xdelta": {"patch_sha256": "a" * 64, "bigfile_index": -1}}, "bigfile_index must be at least 0"),
         ]
         for value, error in cases:
             with self.subTest(error=error):
                 documents = self.mode_pair_documents()
+                documents["sources.json"] = {
+                    "schema_version": 1, "patches": [{
+                        "file_name": "sample.xdelta", "patch_sha256": A,
+                        "slots": [{"bigfile_index": 17, "lev_sha256": "d" * 64, "vrm_sha256": "e" * 64}],
+                    }],
+                }
                 for track in (documents["registry.json"]["tracks"][0], documents[TRACK_FILE]):
                     track["revisions"][1]["relic_race"] = value
+                write_fixture(self.root, documents)
+                if error is None:
+                    self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+                else:
+                    self.assert_invalid(error, fragment=True)
+
+    def test_reviewed_saphi_relic_race_requires_unique_source_and_pins(self):
+        cases = {
+            "valid": None,
+            "conflicting_media": "Saphi download ID 1208 has conflicting file identities",
+            "duplicate_lookup": "duplicate Relic Race source and file pins",
+            "too_many_revisions": "a track with relic_race may list at most 64 revisions",
+        }
+        for case, error in cases.items():
+            with self.subTest(case=case):
+                documents = self.mode_pair_documents()
+                for track in (documents["registry.json"]["tracks"][0], documents[TRACK_FILE]):
+                    track["provenance"] = {"saphi": {"track_id": 59}}
+                    race, relic = track["revisions"]
+                    relic["relic_race"] = {"laps": 3, "approved_by": "dowlle",
+                        "targets": {"sapphire": 86400, "gold": 48000, "platinum": 36480}}
+                    relic["provenance"] = {"saphi_downloads": [
+                        {"kind": "lev", "download_id": 1208}, {"kind": "vrm", "download_id": 1209}]}
+                    if case == "conflicting_media":
+                        race["provenance"] = {"saphi_downloads": [{"kind": "lev", "download_id": 1208}]}
+                    elif case == "duplicate_lookup":
+                        duplicate = copy.deepcopy(relic)
+                        duplicate.update(revision="1.0-alias", content_id="1" * 64)
+                        track["revisions"].append(duplicate)
+                    elif case == "too_many_revisions":
+                        for index in range(63):
+                            track["revisions"].append({"revision": f"legacy-{index}", "hash_state": "unverified",
+                                                       "content_id": None, "files": {}, "modes": []})
+                if case == "duplicate_lookup":
+                    documents["named_tracks.json"]["tracks"][0]["revisions"].append("1" * 64)
                 write_fixture(self.root, documents)
                 if error is None:
                     self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
