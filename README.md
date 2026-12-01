@@ -44,17 +44,27 @@ someone who worked on it, or remove it. Ask on our
 [Discord server](https://discord.com/invite/HxXy4mKQ5E), or open an issue or a
 pull request here.
 
-Removal is done by hand. Once you ask, your track is marked as withdrawn in
-`consent.json` and the game no longer offers it for download. Some values stay
-in this list after removal, because games that were already made depend on
-them: the track key, the block number and the hashes of its files. A hash
-identifies a file; it contains no part of the track.
+Withdrawal is recorded by hand in `consent.json`. After the game loads the list
+containing the withdrawal and matches it to the track, it stops offering the
+Project Saphi download, even when the author has granted permission for other
+tracks. Players can still import
+their own files and play the track in new and existing rooms. The track key,
+block number and file hashes stay in the registry so rooms can still identify
+the track.
+
+Clients through 0.3.0-alpha7 that support track consent apply withdrawals
+once they know the track key. If the track registry is loading or unavailable,
+those clients can still offer the download based on the author's or Saphi's
+permission. Clients with [Saphi ID support](https://github.com/dowlle/ctr-native-ap/pull/794)
+can apply a withdrawal with that ID as soon as the consent list loads.
 
 ## What a registry entry is
 
 One entry is one custom track. It has:
 
 - a `track_key`, a short permanent identifier such as `baby-t-park`
+- a catalog `state` of `approved`, `named`, `withdrawn` or
+  `source-unavailable`. The client uses `consent.json` for download permission.
 - a display title and credits for the people who made it
 - one or more revisions, each with the SHA-256 of its files and a `content_id`
   derived from them
