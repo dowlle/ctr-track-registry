@@ -688,6 +688,27 @@ class CheckerTests(unittest.TestCase):
         write_fixture(self.root, self.mode_pair_documents())
         self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
 
+    def test_reviewed_relic_race_checks_laps_targets_and_source(self):
+        targets = {"sapphire": 86400, "gold": 48000, "platinum": 36480}
+        record = {"laps": 3, "targets": targets, "approved_by": "dowlle",
+                  "xdelta": {"patch_sha256": "a" * 64, "bigfile_index": 17}}
+        cases = [
+            (record, None),
+            ({**record, "laps": 0}, "laps must be at least 1"),
+            ({**record, "targets": {**targets, "gold": 90000}}, "targets must be faster"),
+            ({**record, "xdelta": {"patch_sha256": "a" * 64, "bigfile_index": -1}}, "bigfile_index must be at least 0"),
+        ]
+        for value, error in cases:
+            with self.subTest(error=error):
+                documents = self.mode_pair_documents()
+                for track in (documents["registry.json"]["tracks"][0], documents[TRACK_FILE]):
+                    track["revisions"][1]["relic_race"] = value
+                write_fixture(self.root, documents)
+                if error is None:
+                    self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+                else:
+                    self.assert_invalid(error, fragment=True)
+
     def test_mode_pairs_refuse_bad_pairs(self):
         targets = {"sapphire": 86400, "gold": 67200, "platinum": 62400}
         cases = [
