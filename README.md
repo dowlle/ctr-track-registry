@@ -79,6 +79,23 @@ The files:
 | `DIGEST.json` | A digest over `registry.json` and `tracks/`, so a build can pin one commit and one digest |
 | `tools/check_registry.py` | The checker CI runs (Python standard library only) |
 
+### Custom AP boxes
+
+A verified revision can include `custom_ap_boxes` in both registry views.
+`kind: layout` means a dedicated authored AP box layout applies to that LEV.
+`kind: partial` means some fallback weapon crate seats have authored AP box
+positions. The positive integer `count` is the number of distinct authored
+positions in the applicable pool. Seed settings and box selection determine
+how many checks appear. A missing field means the audit found no documented
+authored AP positions for that revision.
+
+The audit uses [APWorld main at dab215d8](https://github.com/dowlle/ctr-archipelago-apworld/tree/dab215d8f599bc86785d5896aa9781e26ea9d5d0).
+It covers 40 revisions across 37 courses in this registry. The published
+[0.3.0-alpha7 package](https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-alpha7)
+has authored layouts for five of these revisions. In a merged race and relic
+package, generation selects positions by the primary LEV. The registry counts
+each revision against its own LEV.
+
 Ids are computed from the block, never stored by hand: location ids are
 `35200000 + 200 * block_index + offset` and item ids are
 `35100000 + 5 * block_index + offset`. Room for 10,000 tracks.

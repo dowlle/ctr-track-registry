@@ -74,6 +74,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "ae3103e5828204aefae76d662463bbb2ec978b2f9ffe6ad1d327ece5c13eb0a9",
+      "custom_ap_boxes": {
+        "count": 43,
+        "kind": "layout"
+      },
       "descriptor_schema": null,
       "evidence": {
         "crc32": {
