@@ -296,7 +296,10 @@ class Track:
         mapping = row.text("maps_to", nullable=True, default=None)
         shipped = row.text("shipped_in", nullable=True,
                            default=MISSING if block is not None and mint == "mint" else None)
-        revisions = [Revision.read(rev) for rev in row.rows("revisions")]
+        revision_rows = list(row.rows("revisions"))
+        revisions = [Revision.read(rev) for rev in revision_rows]
+        for revision_row, revision in zip(revision_rows, revisions):
+            check_relic_race(row, revision_row, revision)
         if block is None:
             if state == "named":
                 row.error("state named without a block_index")
@@ -335,6 +338,52 @@ class Track:
             if rev.hash_state == "verified" and rev.revision is not None and rev.lev_hash is not None
             and "ctr_challenge" in rev.modes and None not in rev.modes
         }
+
+
+def check_relic_race(track, row, revision):
+    if "relic_race" not in row.data:
+        return
+    relic = row.object("relic_race")
+    if relic is None:
+        return
+    fields = {"laps", "targets", "approved_by"}
+    relic.exact(fields | ({"xdelta", "source_targets"} & relic.data.keys()))
+    if revision.hash_state != "verified" or not client_indexed(revision) or "relic_race" not in revision.modes:
+        relic.error("Relic Race metadata requires a verified Relic revision with both file pins")
+    check_integer_bounds(relic, "laps", maximum=7)
+    relic.text("approved_by", limit=80)
+    for field in ("targets", "source_targets"):
+        if field == "source_targets" and field not in relic.data:
+            continue
+        targets = relic.object(field)
+        if targets is not None:
+            targets.exact({"sapphire", "gold", "platinum"})
+            times = [check_integer_bounds(targets, tier, maximum=MODE_PAIR_MAX_TICKS)
+                     for tier in ("sapphire", "gold", "platinum")]
+            if None not in times and not times[0] > times[1] > times[2]:
+                targets.error("targets must be faster from sapphire to gold to platinum")
+    if "xdelta" in relic.data:
+        patch = relic.object("xdelta")
+        if patch is not None:
+            patch.exact({"patch_sha256", "bigfile_index"})
+            patch.text("patch_sha256", pattern=HEX64)
+            check_integer_bounds(patch, "bigfile_index", minimum=0, maximum=MAX_BIGFILE_INDEX)
+        return
+    track_provenance = track.object("provenance")
+    saphi = track_provenance.object("saphi") if track_provenance is not None else None
+    if saphi is not None:
+        check_integer_bounds(saphi, "track_id", maximum=100000000)
+    provenance = row.object("provenance")
+    if provenance is None:
+        return
+    downloads = [item for item in provenance.rows("saphi_downloads")
+                 if item.data.get("kind") in ("lev", "vrm")]
+    if sorted(item.data["kind"] for item in downloads) != ["lev", "vrm"]:
+        relic.error("Saphi Relic Race metadata needs one LEV and one VRM download ID")
+    else:
+        ids = [check_integer_bounds(item, "download_id", maximum=100000000) for item in downloads]
+        if None not in ids and ids[0] == ids[1]:
+            relic.error("Saphi LEV and VRM download IDs must be different")
 
 
 def check_mode_pairs(row, revisions):
@@ -686,8 +735,9 @@ def public_patch_page(source):
 
 
 def check_sources(root, errors):
+    slots = {}
     if not (root / "sources.json").exists():
-        return
+        return slots
     doc = load_record(root, "sources.json", errors)
     doc.exact({"schema_version", "patches"})
     if doc.read("schema_version", int) != SCHEMA_VERSION:
@@ -712,10 +762,74 @@ def check_sources(root, errors):
                 if index in seen_slots:
                     slot.error("duplicate bigfile_index within this patch")
                 seen_slots.add(index)
-            slot.text("lev_sha256", pattern=HEX64)
-            slot.text("vrm_sha256", pattern=HEX64)
+            lev = slot.text("lev_sha256", pattern=HEX64)
+            vrm = slot.text("vrm_sha256", pattern=HEX64)
+            if None not in (sha, index, lev, vrm):
+                slots[sha.lower(), index] = (lev.lower(), vrm.lower())
         if not seen_slots:
             patch.error("patch needs at least one slot")
+    return slots
+
+
+def check_relic_sources(registry_rows, patch_slots, errors):
+    lookup_keys, saphi_media, reviewed_saphi = set(), {}, []
+    for key, track in registry_rows.items():
+        row = Record(track, f"registry.json.tracks.{key}", errors)
+        revisions = list(row.rows("revisions", default=[]))
+        if len(revisions) > MODE_PAIR_MAX_REVISIONS and any("relic_race" in rev.data for rev in revisions):
+            row.error(f"a track with relic_race may list at most {MODE_PAIR_MAX_REVISIONS} revisions")
+        raw_provenance = track.get("provenance")
+        saphi = raw_provenance.get("saphi") if isinstance(raw_provenance, dict) else None
+        track_id = saphi.get("track_id") if isinstance(saphi, dict) else None
+        for revision in revisions:
+            files = revision.data.get("files")
+            if not isinstance(files, dict):
+                files = {}
+            pins = {}
+            for kind in ("lev", "vrm"):
+                pin = files.get(kind)
+                if isinstance(pin, dict) and isinstance(pin.get("sha256"), str) and type(pin.get("size")) is int:
+                    pins[kind] = (pin["sha256"].lower(), pin["size"])
+            provenance = revision.data.get("provenance")
+            downloads = provenance.get("saphi_downloads") if isinstance(provenance, dict) else None
+            ids = {}
+            if type(track_id) is int and isinstance(downloads, list):
+                for download in downloads:
+                    if not isinstance(download, dict) or type(download.get("download_id")) is not int:
+                        continue
+                    kind = download.get("kind")
+                    if kind not in ("lev", "vrm"):
+                        continue
+                    media_id = download["download_id"]
+                    ids[kind] = media_id
+                    saphi_media.setdefault(media_id, set()).add((track_id, kind, pins.get(kind)))
+            reviewed = revision.data.get("relic_race")
+            if not isinstance(reviewed, dict) or len(pins) != 2:
+                continue
+            patch = reviewed.get("xdelta")
+            if isinstance(patch, dict):
+                sha, slot = patch.get("patch_sha256"), patch.get("bigfile_index")
+                if not isinstance(sha, str) or type(slot) is not int:
+                    continue
+                source = ("xdelta", sha.lower(), slot)
+                if patch_slots.get(source[1:]) != (pins["lev"][0], pins["vrm"][0]):
+                    revision.error("Relic Race patch slot does not match the file hashes in sources.json")
+            elif ids.keys() == {"lev", "vrm"}:
+                source = ("saphi", track_id, ids["lev"], ids["vrm"])
+                reviewed_saphi.append((revision, ids))
+            else:
+                continue
+            lookup = (source, pins["lev"], pins["vrm"])
+            if lookup in lookup_keys:
+                revision.error("duplicate Relic Race source and file pins")
+            lookup_keys.add(lookup)
+    for revision, ids in reviewed_saphi:
+        for media_id in ids.values():
+            assignments = saphi_media[media_id]
+            owners = {(track_id, kind) for track_id, kind, _ in assignments}
+            file_pins = {pin for _, _, pin in assignments if pin is not None}
+            if len(owners) > 1 or len(file_pins) > 1:
+                revision.error(f"Relic Race Saphi download ID {media_id} has conflicting file identities")
 
 
 def check_origins(root, registry, per_track, errors):
@@ -966,7 +1080,7 @@ def check(root: Path, previous: Path | None = None) -> list[str]:
     check_named(root, registry, digest, identity["track_key_aliases"], errors)
     check_consent(root, registry_rows, errors, previous)
     check_origins(root, registry, per_track, errors)
-    check_sources(root, errors)
+    check_relic_sources(registry_rows, check_sources(root, errors), errors)
     if previous is not None:
         check_freeze(previous, registry, identity, descriptors, errors)
     return errors
