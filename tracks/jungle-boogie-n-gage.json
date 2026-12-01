@@ -79,6 +79,47 @@
         ]
       },
       "revision": "1.0.0"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "5ace80c740eac28d9e86932628b4154ee9b5d7405a776081c29e6322f6fc17ed",
+      "custom_ap_boxes": {
+        "count": 28,
+        "kind": "layout"
+      },
+      "descriptor": null,
+      "descriptor_schema": null,
+      "evidence": {
+        "hashed_on": "2026-12-01",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "verified St Patrick Adventure slot 135 pack and PB mode survey"
+      },
+      "files": {
+        "lev": {
+          "sha256": "ac968f6ce814ecbe67a7efd6e926f4fa7c59803c56e8f05a194156962ec0f906",
+          "size": 810184
+        },
+        "vrm": {
+          "sha256": "73095c1261541884f9046104134c5c0ff2d95b917cfd847cad2cef687b138e0f",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "arcade",
+        "time_trial"
+      ],
+      "provenance": {
+        "xdelta": {
+          "base_disc_sha256": "f780bf2331476aabfc00772fa758b12dd95ebfbc907968132cbd3cdd4e2c07c0",
+          "bigfile_index": 135,
+          "cutter_version": 1,
+          "patch_sha256": "748a18082ca0dbc6ff31321e7a75bfa58c3afac80102363fb1385b32e50196df"
+        }
+      },
+      "revision": "1.0.0-st-patrick-slot-135"
     }
   ],
   "shipped_in": null,
