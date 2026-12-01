@@ -195,7 +195,20 @@
         "time_trial",
         "wumpa"
       ],
-      "revision": "LRG2Pancho"
+      "revision": "LRG2Pancho",
+      "relic_race": {
+        "laps": 3,
+        "targets": {
+          "sapphire": 105600,
+          "gold": 81600,
+          "platinum": 64320
+        },
+        "approved_by": "Lolothesamurai and PanchoPew",
+        "xdelta": {
+          "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+          "bigfile_index": 105
+        }
+      }
     }
   ],
   "shipped_in": null,

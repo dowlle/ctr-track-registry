@@ -56,6 +56,12 @@ into both its `registry.json` row and `tracks/<key>.json` (the exporter does
 not write them, and the freeze check does not protect them). When a supplemental LEV
 becomes a verified registry revision on the same track, remove its redundant
 supplemental entry.
+Carry each revision's reviewed `relic_race` into both files as well.
+It records `laps`, the three `targets` in 960 Hz ticks and `approved_by`.
+An `xdelta` record pins the patch SHA-256 and BIGFILE index. Saphi records
+use the track and both download IDs already listed for the revision.
+When approved times differ from the source, retain the original triple as
+`source_targets`. The client checks both file hashes and sizes before use.
 Keep the aliases targeting mint and built-in entries in `named_tracks.json`.
 Update `DIGEST.json` and `named_tracks.json` from the new
 `tools.check_registry.digest_of(Path("."))` value, then run the freeze check
