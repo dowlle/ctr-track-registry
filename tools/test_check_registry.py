@@ -245,6 +245,18 @@ class CheckerTests(unittest.TestCase):
         self.assertEqual(refresh(self.root, docs["registry.json"], rows, True), [])
         self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
 
+    def test_custom_ap_box_refresh_rejects_stale_revision_identity(self):
+        rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": {"kind": "layout", "count": 1}}]
+        for path, value in ((("block_index",), 1), (("revisions", 0, "files", "lev", "sha256"), A)):
+            with self.subTest(path=path):
+                docs = fixture()
+                mutate(docs, TRACK_FILE, path, value)
+                write_fixture(self.root, docs)
+                before = (self.root / TRACK_FILE).read_bytes()
+                with self.assertRaisesRegex(ValueError, "revision identities must agree"):
+                    refresh(self.root, docs["registry.json"], rows, True)
+                self.assertEqual((self.root / TRACK_FILE).read_bytes(), before)
+
     def test_claimed_revision_without_size_is_valid(self):
         documents = fixture()
         claimed = {"revision": "2.0", "hash_state": "claimed", "content_id": B,

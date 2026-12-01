@@ -935,14 +935,20 @@ def checked_source(root, commit):
     def git(*args):
         return subprocess.check_output(["git", "-C", str(root), *args], text=True).strip()
 
+    if Path(git("rev-parse", "--show-toplevel")).resolve() != root:
+        raise ValueError("use the APWorld repository root")
     if git("rev-parse", "HEAD") != commit or git("status", "--porcelain", "--untracked-files=no"):
         raise ValueError("use a clean APWorld checkout at the full requested commit")
     sys.path.insert(0, str(root))
 
 
-def derive(registry, counts):
+def derive(registry, counts, source):
     # Use the same validated catalog, key aliases and generation paths as the source world.
-    from worlds.ctr import box_spots, content_item_boxes, destinations, track_rulings
+    from worlds.ctr import box_spot_catalog, box_spots, content_item_boxes, destinations, track_rulings
+
+    for module in (box_spot_catalog, box_spots, content_item_boxes, destinations, track_rulings):
+        if Path(module.__file__).resolve().parent != source / "worlds" / "ctr":
+            raise ValueError(f"{module.__name__} was loaded from outside the pinned APWorld")
 
     layout_pins = {(key, pin) for key, entry in box_spots.CUSTOM_FILES.items()
                    for pin in entry["doc"]["track"]["lev_sha256"]}
@@ -1009,6 +1015,12 @@ def derive(registry, counts):
                 seats_shadowed_by_layout=sorted(shadowed))
 
 
+def box_revision_identity(track):
+    return (track["track_key"], track.get("block_index"),
+            [(rev["revision"], rev["hash_state"], rev["content_id"], rev["files"].get("lev"))
+             for rev in track["revisions"]])
+
+
 def refresh(root, registry, rows, write):
     expected = {(row["track_key"], row["revision"]): row[AP_BOX_FIELD] for row in rows}
     differences = []
@@ -1031,6 +1043,8 @@ def refresh(root, registry, rows, write):
     for track in registry["tracks"]:
         detail_path = root / "tracks" / f"{track['track_key']}.json"
         detail = load(detail_path)
+        if not same_json(box_revision_identity(track), box_revision_identity(detail)):
+            raise ValueError(f"{detail_path.name}: revision identities must agree with registry.json")
         track_changed, detail_changed = update(track), update(detail)
         index_changed |= track_changed
         if track_changed or detail_changed:
@@ -1066,15 +1080,16 @@ def refresh_main(argv):
     parser.add_argument("--write", action="store_true", help="update registry and digest files")
     args = parser.parse_args(argv)
     try:
-        checked_source(args.apworld.resolve(), args.commit)
+        source = args.apworld.resolve()
+        checked_source(source, args.commit)
         registry = load(args.registry / "registry.json")
-        report = derive(registry, dict(args.weapon_count))
+        report = derive(registry, dict(args.weapon_count), source)
         rows = report["revisions"]
         report["apworld_commit"] = args.commit
         report["counts"] = dict(Counter((row[AP_BOX_FIELD] or {}).get("kind", "absent") for row in rows))
         report["changed_tracks"] = refresh(args.registry, registry, rows, args.write)
         print(json.dumps(report, indent=2))
-    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+    except (KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"{error}\n")
     return 0
 
