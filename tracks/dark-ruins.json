@@ -135,6 +135,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "66eb9dedb7ea84077a31c7009891aa48c6a8d0f6597f9efb359653b09d977e53",
+      "custom_ap_boxes": {
+        "count": 15,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -182,6 +186,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "d0cfad6e41bb3d68ad3bf9cbcf239e00450d96296e547ebd68c4acd142a6dd6b",
+      "custom_ap_boxes": {
+        "count": 15,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {

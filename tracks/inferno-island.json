@@ -27,6 +27,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "d0d6520aa5feda1a46ff8538fb3b82568b3d66dffbc99e45fef34ea2fd5e2556",
+      "custom_ap_boxes": {
+        "count": 7,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -74,6 +78,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "210f27d55db40060705efad2523d2659f41ca39826215fb683570b589e108329",
+      "custom_ap_boxes": {
+        "count": 7,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -121,6 +129,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "c4c52dd3000c952b1143d4bb01e1e37b90b19d6d5c05cb45eca745a2740c607d",
+      "custom_ap_boxes": {
+        "count": 7,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -178,6 +190,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "73c9fd66879523f6faefb43782c3dcadfa0102661cccf016cc431f77f6efbe8e",
+      "custom_ap_boxes": {
+        "count": 7,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -225,6 +241,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "5f9c0e5e249c7afb66982c439c501149c356d08eec2d6aff1a60518a638ce483",
+      "custom_ap_boxes": {
+        "count": 7,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {

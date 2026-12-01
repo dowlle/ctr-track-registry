@@ -99,8 +99,11 @@ positions in the applicable pool. Seed settings and box selection determine
 how many checks appear. A missing field means the audit found no documented
 authored AP positions for that revision.
 
-The audit uses [APWorld main at dab215d8](https://github.com/dowlle/ctr-archipelago-apworld/tree/dab215d8f599bc86785d5896aa9781e26ea9d5d0).
-It covers 40 revisions across 37 courses in this registry. The published
+The current data audit covers 92 verified revisions across 39 courses, with 91
+dedicated layouts and one partial fallback set. It uses the cross-version authored
+positions and shared race and relic spot selection from
+[APWorld main at 8d253ee5d](https://github.com/dowlle/ctr-archipelago-apworld/commit/8d253ee5db8617a2895f964e6711b7e195450a8d).
+The previous audit covered 41 revisions across 38 courses, with 39 layouts and two partial sets. The published
 [0.3.0-alpha7 package](https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-alpha7)
 has authored layouts for five of these revisions. In a merged race and relic
 package, generation selects positions by the primary LEV. The registry counts

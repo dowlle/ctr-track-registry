@@ -88,6 +88,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "9f3f1464b184a66c0fe80d4f7ba27164206c03501657e693286e89d0ba60168e",
+      "custom_ap_boxes": {
+        "count": 13,
+        "kind": "layout"
+      },
       "descriptor": {
         "content_id": "9f3f1464b184a66c0fe80d4f7ba27164206c03501657e693286e89d0ba60168e",
         "files": {

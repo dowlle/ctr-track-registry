@@ -27,6 +27,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "7269c65fa238d1dad1f3b24490312d3d02c33bc452e5eaa19b488937506ca328",
+      "custom_ap_boxes": {
+        "count": 25,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -74,6 +78,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "19b7ef809ae4924a8521f1572c19b659a6b3b2c51ff0be5a37b63994329debff",
+      "custom_ap_boxes": {
+        "count": 25,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -121,6 +129,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "9bbaa6e074b407f1ad15199ef6aecdfe8ff60721b1d4bc9d420792a19a076b54",
+      "custom_ap_boxes": {
+        "count": 2,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -178,6 +190,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "fbcb6b051f367cca5aa3061843ba4613aadfb8f45fe28aec2851bf7d9709c847",
+      "custom_ap_boxes": {
+        "count": 2,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -225,6 +241,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "bcb582f29e65d9bdcb895dd5810522a27a15447324bfea6296b4468db7475056",
+      "custom_ap_boxes": {
+        "count": 2,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -272,6 +292,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "5671c3d5bf2b20bd99bf29268fc461eca306559e6b072a34837b058d97865254",
+      "custom_ap_boxes": {
+        "count": 2,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -319,6 +343,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "04a4f55f58c95581fb83faf8d0b9362b0c7a2032e3131a7b61bce3fbc2f62eda",
+      "custom_ap_boxes": {
+        "count": 25,
+        "kind": "layout"
+      },
       "descriptor": {
         "content_id": "04a4f55f58c95581fb83faf8d0b9362b0c7a2032e3131a7b61bce3fbc2f62eda",
         "files": {

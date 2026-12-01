@@ -38,6 +38,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "c87e79818be537c261f0d223fe75443c9a728b4675233a5432bf69e287622cd2",
+      "custom_ap_boxes": {
+        "count": 48,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -85,6 +89,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "15416baffd043b0d6386899de2343791ab7d9083ddd92d849d7733a1d6572a70",
+      "custom_ap_boxes": {
+        "count": 48,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -179,6 +187,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "94a58f3526e117412aa2ae136af93c0b2334b45f70e238561bc7dad0ec05b472",
+      "custom_ap_boxes": {
+        "count": 46,
+        "kind": "layout"
+      },
       "descriptor": {
         "content_id": "94a58f3526e117412aa2ae136af93c0b2334b45f70e238561bc7dad0ec05b472",
         "files": {

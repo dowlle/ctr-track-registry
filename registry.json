@@ -222,7 +222,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         },
         {
           "apworld_max": null,
@@ -268,7 +272,11 @@
               }
             ]
           },
-          "revision": "1.0.2"
+          "revision": "1.0.2",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         },
         {
           "apworld_max": null,
@@ -314,7 +322,11 @@
               }
             ]
           },
-          "revision": "1.0.1"
+          "revision": "1.0.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         },
         {
           "apworld_max": null,
@@ -357,6 +369,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 49
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
           }
         },
         {
@@ -728,7 +744,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 23
+          }
         }
       ],
       "shipped_in": null,
@@ -1243,7 +1263,11 @@
               }
             ]
           },
-          "revision": "1.0.1"
+          "revision": "1.0.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 29
+          }
         },
         {
           "apworld_max": null,
@@ -1303,7 +1327,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 26
+          }
         }
       ],
       "shipped_in": null,
@@ -1780,7 +1808,11 @@
               }
             ]
           },
-          "revision": "2.2.0"
+          "revision": "2.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 25
+          }
         },
         {
           "apworld_max": null,
@@ -1826,7 +1858,11 @@
               }
             ]
           },
-          "revision": "2.1.0"
+          "revision": "2.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 25
+          }
         },
         {
           "apworld_max": null,
@@ -1882,7 +1918,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 2
+          }
         },
         {
           "apworld_max": null,
@@ -1928,7 +1968,11 @@
               }
             ]
           },
-          "revision": "2.0.0"
+          "revision": "2.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 2
+          }
         },
         {
           "apworld_max": null,
@@ -1974,7 +2018,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 2
+          }
         },
         {
           "apworld_max": null,
@@ -2020,7 +2068,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 2
+          }
         },
         {
           "apworld_max": null,
@@ -2063,6 +2115,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 25
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 25
           }
         },
         {
@@ -2380,7 +2436,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 35
+          }
         },
         {
           "apworld_max": null,
@@ -3052,7 +3112,11 @@
               }
             ]
           },
-          "revision": "1.2.1"
+          "revision": "1.2.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -3098,7 +3162,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -3187,6 +3255,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 81
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 46
           }
         },
         {
@@ -4073,7 +4145,11 @@
               }
             ]
           },
-          "revision": "1.0.2"
+          "revision": "1.0.2",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
+          }
         },
         {
           "apworld_max": null,
@@ -4119,7 +4195,11 @@
               }
             ]
           },
-          "revision": "1.0.1"
+          "revision": "1.0.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
+          }
         }
       ],
       "shipped_in": null,
@@ -4384,6 +4464,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 33
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 13
           }
         }
       ],
@@ -4687,6 +4771,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 121
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 26
           }
         }
       ],
@@ -4813,7 +4901,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 33
+          }
         },
         {
           "apworld_max": null,
@@ -4869,7 +4961,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 33
+          }
         }
       ],
       "shipped_in": null,
@@ -5391,6 +5487,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 113
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
           }
         }
       ],
@@ -6012,7 +6112,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 7
+          }
         },
         {
           "apworld_max": null,
@@ -6330,7 +6434,11 @@
               }
             ]
           },
-          "revision": "1.3.0"
+          "revision": "1.3.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 7
+          }
         },
         {
           "apworld_max": null,
@@ -6376,7 +6484,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 7
+          }
         },
         {
           "apworld_max": null,
@@ -6432,7 +6544,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 7
+          }
         },
         {
           "apworld_max": null,
@@ -6478,7 +6594,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 7
+          }
         },
         {
           "apworld_max": null,
@@ -6524,7 +6644,11 @@
               }
             ]
           },
-          "revision": "1.0.1"
+          "revision": "1.0.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 7
+          }
         },
         {
           "apworld_max": null,
@@ -6664,7 +6788,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 28
+          }
         },
         {
           "apworld_max": null,
@@ -7993,7 +8121,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
+          }
         }
       ],
       "shipped_in": null,
@@ -8907,7 +9039,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
+          }
         },
         {
           "apworld_max": null,
@@ -9262,7 +9398,11 @@
               }
             ]
           },
-          "revision": "1.0.2"
+          "revision": "1.0.2",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
+          }
         },
         {
           "apworld_max": null,
@@ -9308,7 +9448,11 @@
               }
             ]
           },
-          "revision": "1.0.1"
+          "revision": "1.0.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 19
+          }
         },
         {
           "apworld_max": null,
@@ -9354,7 +9498,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 19
+          }
         },
         {
           "apworld_max": null,
@@ -9916,7 +10064,11 @@
               }
             ]
           },
-          "revision": "1.0.2"
+          "revision": "1.0.2",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         },
         {
           "apworld_max": null,
@@ -9962,7 +10114,11 @@
               }
             ]
           },
-          "revision": "1.0.1"
+          "revision": "1.0.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 18
+          }
         },
         {
           "apworld_max": null,
@@ -10008,7 +10164,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 10
+          }
         },
         {
           "apworld_max": null,
@@ -10051,6 +10211,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 1
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
           }
         },
         {
@@ -10536,7 +10700,11 @@
               }
             ]
           },
-          "revision": "1.0.0-relic"
+          "revision": "1.0.0-relic",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 25
+          }
         }
       ],
       "shipped_in": null,
@@ -10684,7 +10852,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 21
+          }
         }
       ],
       "shipped_in": null,
@@ -11106,7 +11278,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -11152,7 +11328,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -11198,7 +11378,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 39
+          }
         },
         {
           "apworld_max": null,
@@ -11343,7 +11527,11 @@
               }
             ]
           },
-          "revision": "1.3.1"
+          "revision": "1.3.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         }
       ],
       "shipped_in": null,
@@ -11949,7 +12137,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 36
+          }
         }
       ],
       "shipped_in": null,
@@ -12622,8 +12814,8 @@
           },
           "revision": "1.0.0",
           "custom_ap_boxes": {
-            "kind": "partial",
-            "count": 1
+            "kind": "layout",
+            "count": 29
           }
         }
       ],
@@ -12873,6 +13065,10 @@
               "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
               "bigfile_index": 17
             }
+          },
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
           }
         }
       ],
@@ -13280,7 +13476,11 @@
               }
             ]
           },
-          "revision": "1.0.2"
+          "revision": "1.0.2",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 21
+          }
         },
         {
           "apworld_max": null,
@@ -13328,7 +13528,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 26
+          }
         },
         {
           "apworld_max": null,
