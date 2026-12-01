@@ -1,0 +1,48 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "KhaosApache",
+      "role": "track"
+    }
+  ],
+  "display_title": "Oxide's Hot Lap",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "bff8646331d35c694017ed48723d3115e06dd51088a24b2e0eb5d85a65b3aa79",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "patch_import": "Unused level",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "e9c3b0bb1793809a0bf7e396897ddb54058c94e8dc796b3f587d0921d543857c",
+          "size": 133364
+        },
+        "vrm": {
+          "sha256": "a384ffeca9340444a7a0bad7770d6fa778926d1bd48174f5f654d1d0121f664b",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR-OxidesHotLap-V1"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "oxide-s-hot-lap"
+}

@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Street_BB",
+      "role": "track"
+    }
+  ],
+  "display_title": "LEGO Amazon Adventure Alley",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "ce9ac1f9b609d341c6e9ef30d625a1caf5580de9a8d0184eb828efdad9431765",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "c94adf183b02b0625492f57ba6617def315465f80866623531a11eb9208b99a0",
+          "size": 857692
+        },
+        "vrm": {
+          "sha256": "b6b39198bb284e6b32d9b63a4c99a68ce9bd962b7c8af87db140f00aa3758114",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR_King_Kahuka_Cup_V1.0"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "lego-amazon-adventure-alley"
+}

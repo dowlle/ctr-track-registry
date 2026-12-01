@@ -179,6 +179,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "3721745dc996bc769aef69a7bf46d31024bfde43ed6620b47106fb58455e3e36",
+      "custom_ap_boxes": {
+        "count": 48,
+        "kind": "layout"
+      },
       "descriptor": {
         "content_id": "3721745dc996bc769aef69a7bf46d31024bfde43ed6620b47106fb58455e3e36",
         "files": {
@@ -249,6 +253,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "cdb83d78147ab0ee31ca5e10a3a32260595b467a698139e91355ed320a83685b",
+      "custom_ap_boxes": {
+        "count": 48,
+        "kind": "layout"
+      },
       "descriptor_schema": null,
       "evidence": {
         "crc32": {

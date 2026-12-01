@@ -570,6 +570,1292 @@
         }
       ],
       "source_url": "https://ctrcustomtracks.com/vanilla-lake-2/"
+    },
+    {
+      "patch_sha256": "c5c2ac369f6bb26af3976280e4ca599569a33ab0cb49f533a5b274cfaae9c811",
+      "file_name": "HWbots.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "6e797b1645d3c85db4e059eed8929b1eb1affa98a73b52352a30ba367aabfbd6",
+          "vrm_sha256": "2c080806e90cd18c28733018c60b704f4effc6941cb4ed3ccc82cb87e0ccf9a8"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-haunted-woods/"
+    },
+    {
+      "patch_sha256": "92f45c47db30892296cd90a8f445d18ef8039f67179076b4658a6b2e584ac186",
+      "file_name": "HWtimetrial.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "b7dc54940f847e452a91f6582434985a719b1a3e6f4cedb66231e3dd5941c89d",
+          "vrm_sha256": "2c080806e90cd18c28733018c60b704f4effc6941cb4ed3ccc82cb87e0ccf9a8"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "15041446741d52eb998350ec5ccd9618535db386a037e4f0edc8851b7ba88345",
+          "vrm_sha256": "24fa68b56054d94ac6d498b5b560b6169be5ab9d6430fd92f5e2b7c2375e43ef"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "eb3f8613bdfc32919117a49ac557dc53fca1bfe4749a48d2c00fdbfcf51642c6",
+          "vrm_sha256": "b0449d2654ab8079768a78aa654c2dfec3c35c1dc4800d24a007d152ba74a200"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "2cc641844c90d4a6e5f3b78194b7e3f7c33927a6373a56d7d26bac41e08fa401",
+          "vrm_sha256": "dea93858eb716468c812f03b37c5345e0dd637fa67f05ae8417ea139a3b8c752"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-haunted-woods/"
+    },
+    {
+      "patch_sha256": "d0de270204b2eb4e88322c39d4a3d30d6aaa491a2e1af3c9f042620c09e42821",
+      "file_name": "Ancient_Dunes_v6.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "57a46af33dc062aa43cf19841060aa9c1d83493b5496449d295ed6029c32b371",
+          "vrm_sha256": "7fd4c99f23609e31987eb1344ab14281d159503e6f33dc52aa73e2fa54bd0be8"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/ancient-dunes/"
+    },
+    {
+      "patch_sha256": "3329d9de19dfa1c10cf65342c3377f6757955d2bfe70061212f6120c7d235448",
+      "file_name": "Backrooms_A.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "ce51a7fadd70892741baadbda43e00be832b855143f46f8bb15a0d16a51af43d",
+          "vrm_sha256": "b6cce1f56dc64af8e13095f1b342ee912e4659a40a2d2c5527b1ed9430c17a84"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/backrooms-a/"
+    },
+    {
+      "patch_sha256": "85160b544389428a9085264c2aef3a932df826710b204f0df32a04662f0b2f8d",
+      "file_name": "Badgey_Lighthouse.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "468325ceada61d15d463db741263fd73e3374e10e753aa885198d68a69addf5a",
+          "vrm_sha256": "ced7bfc4118ecee4eea3f67982f6391f39d3d1e497c3b25035ce528a0b031165"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/badgey-lighthouse/"
+    },
+    {
+      "patch_sha256": "b9a1d60656391da64e0cd174aee49d4d081f3830542713a3e8ce623c1578a7c2",
+      "file_name": "barin_ruins_n_gage_beta2.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "a5440b0645947ebded7e1c9ff9e417c7c7571cf6c687fe97e87ea407aeeaf6d3",
+          "vrm_sha256": "857fc8ec6972b250d3751affe13f6cd553dfcebea86923714a3fe43cadcdeb82"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "7273c765818464797ac9b4fd5931f9f6d434c156d5ef3bddc73502a0af2725da",
+      "file_name": "BoneYard-RunV1.0.1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "34a54f7529636e16108c0cc8714fbb84d8d224101e1618ff146bc82402e3e6fb",
+          "vrm_sha256": "1309e2a9288a7287ea72f70c8eb0c1013b0f381f004d0cceef6c7348a1533b73"
+        },
+        {
+          "bigfile_index": 246,
+          "lev_sha256": "36ce053b33e0e9f8981032e38727598203ed99d757aafbb9c327f7136fd92569",
+          "vrm_sha256": "90e3883d305bb34c4729ac764b6b51af06d5ec8d2850d228c3f4dde6aae670f4"
+        },
+        {
+          "bigfile_index": 251,
+          "lev_sha256": "b259faccb4071c9b4e0f86339dfe4f642058900b59bd206d62b452a5efcd2287",
+          "vrm_sha256": "f796bf81148c6fea9f4e8379143dde5a2a7006f032cca0bf98b1feb4df144d7b"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "e29d264c674245d7c67a68f20047b20db2dd9e315b893c2e30f08c30dae5b661",
+      "file_name": "Bowsers_Air_Fleet.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "c00f5f2cc258956962ad1bc754caf2db9dba89054a315616c6a930d1654f3743",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/bowsers-air-fleet/"
+    },
+    {
+      "patch_sha256": "d9ad737f68f47d1944a37a70e91f3d7f1ec2c6d3a959b786ff7ab5f821ef9c02",
+      "file_name": "Castle_Route.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "8640fc894265bee2ab6c40b42b830a89a1ce5144e76a8a4bb6111519121f521b",
+          "vrm_sha256": "64eb2cfb7d8b2d6a8d4b3211606c812f81c52a31a8205a6bab79ee9205ccd0be"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/castle-route/"
+    },
+    {
+      "patch_sha256": "e4d64a7b7c382053373bca2f42680bdb738bfa22cfee142b2e6182b41d95ff89",
+      "file_name": "coral_causeway.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "95a0760999ddd21594f6ffee69b9051ea5f80c3d1410ec51db660c9c2c6d4e5a",
+          "vrm_sha256": "e9943f76803f276161e12966408b6c68ae414ab236b3e7e5bbb57f4dfe797bc0"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/coral-causeway/"
+    },
+    {
+      "patch_sha256": "1c2fa34cd9bb8d34893dd1687a077ff231629c7179c0e4af46b45b8012bd5302",
+      "file_name": "CTR_Crow_Forest_V3.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "9679e0bf6d0cc085cec8f706a1b1e0f0c2feda6515650cb55069595e3fdab3dc",
+          "vrm_sha256": "69da3d23e2e7c6c4442553732161056ec6bd8c122e663f4d9bb97f6daee672a3"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "c6ecfe1096d63e1d518004d353a596f615f0bda86b56a44509a406212b6270d6",
+          "vrm_sha256": "3fbea179b4cef0f7d22e796cbbd6123769584b37f928cfaf7423224933b9f561"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "9a90981f5b79404ba19d16ee1a9f031082511be8e27bd99b66416a6fa6fef611",
+      "file_name": "DKRCrescentIslandV1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "aea1e448c9ce709cf392849597a0d4c2a2c0bbe8aa58d8c99a67b63a3b4b3210",
+          "vrm_sha256": "5a995f34219fa7c42307b7c9f4c17cb68a8c920ebaadb4cd8fd7d3530a84bcc3"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-crescent-island/"
+    },
+    {
+      "patch_sha256": "546cd5408ed14f8a3297759f1559f34022419ea8c9174be637db87bf32b63009",
+      "file_name": "ctr-u_PS1_DKR_Fossil_Canyon.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "a22c7c51a34075e21a609e70a1e14fc9dc8c590b7b8bde561ed6fc3d63871110",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-fossil-canyon/"
+    },
+    {
+      "patch_sha256": "ec1f66c4d20d4875a33028b36d62ef3faa46d8c84b3c4e17b4939f6bf2826a92",
+      "file_name": "ctr-u_DKR_Jungle_Falls.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "6117157c072591538472176453a419de174a3a918a2ef4170103abbc53b7468f",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-jungle-falls/"
+    },
+    {
+      "patch_sha256": "d06ee7662e153756a3cf22aaa29406421168687f7aa864180e8c4516797ae021",
+      "file_name": "DKRSpacedustAlleyV1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "e7354304e26d0587ce4cfa16210d46f06e2dca5dec7b4b500876aa8baf17f1ac",
+          "vrm_sha256": "016638d0dcfc4a78597e6a90082ee1e1393d49fe4b1a684fd78be85a3895ca1f"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-spacedust-alley/"
+    },
+    {
+      "patch_sha256": "c6ad24bdecc900cf6ed3dc424f50c67814b8c4fe6559e1875ed080d6f6fd2613",
+      "file_name": "SpacedustAlleyV1.2.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "e7354304e26d0587ce4cfa16210d46f06e2dca5dec7b4b500876aa8baf17f1ac",
+          "vrm_sha256": "016638d0dcfc4a78597e6a90082ee1e1393d49fe4b1a684fd78be85a3895ca1f"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/dkr-spacedust-alley/"
+    },
+    {
+      "patch_sha256": "bb68fb6af6c3c681b38535338d4e944bbd2e2786fba2e0f8a337b9b8b60af770",
+      "file_name": "CTR_Delfino_Square.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "6889c38b83047c91c1841be052349bb6c152d025429081950b7e03a574a1fa0e",
+          "vrm_sha256": "a03cf1a121fba9a8114fa403531313aa6501ac976c797142dc820356c7c2b647"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/ds-delfino-square/"
+    },
+    {
+      "patch_sha256": "dbaec83e0d1c9ef123c84e3c040880e1e64952dc39fc7677093d50a251f407b7",
+      "file_name": "CTR_Desert_Hills.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "26a9b7a7e7722790c73f99c0d191b8e28ade418f4dcf61e6115d39de79721617",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "dd4a79971542582480f1f2ba58ef8243075fdbebf1a2a164a5e118c97ccc08c1",
+      "file_name": "CTR_Desert_Hills_V2.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "cd9989c792314e9ef03dd9b51a17d6359de47c4443275144f6a407e0f5edbf0e",
+          "vrm_sha256": "4ae7321239c4c00a3b0b54292515215008602dd4345df86764724308fbbc64bc"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "b493e9c9c4008d69e62f733c9fb8d822515b41b14352f65b585e570d043daf99",
+      "file_name": "ctr-u_PS1_TrackROM.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "8d66ee8d5eee807f3065c9d10a6a8d08014a6a047410fb57e3a36ce49ab5a29c",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/disneys-hawaii/"
+    },
+    {
+      "patch_sha256": "6cc79a72301fbd56bcaa35300cde99ea51827059b85d8469a28dd38e32343961",
+      "file_name": "DustKeepers.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "1ea0e1c0013d711083bdf237ee28d52f17cbd831960969fc6a5c5cc835f55972",
+          "vrm_sha256": "85664346d257902618759a05a63c4d6460decc7423f3048d0c23bb04652248f8"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "e3110ecd263797f0e6ec4c2d1f4fa0ba7b4c61a14a85d4cfadeb3c796986f8b9",
+      "file_name": "ctr-u_FigureAteFries_v2.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "768b254f1e7384f0d31cc57c51acdcce33875245a731a72dadbfc4541c4dfed8",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/figure-ate-fries/"
+    },
+    {
+      "patch_sha256": "64dd6d4e848e6469afecd928a9bef5d68628c8a3362cae94b68efb214aeeca60",
+      "file_name": "Frozen_Depths_v3.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "8fd4b25ef2a5615ebe845285009244c8e492b4670db8162b5b5db8dc0b669062",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/frozen-depths/"
+    },
+    {
+      "patch_sha256": "728bc071512dd7e2a434de3d4b9c1a9fb6e9c595d987adb353c5e9a4243d20d4",
+      "file_name": "ctr-u_MKDDBabyPark_v2.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "62cb83d0ab31cb4794e27b854850fa41ff463b0ad2fcc2fab88cbf999a5e5c92",
+          "vrm_sha256": "5e5323e2986fa4214f95480a3d7a6441453a7b152795435c6b0ede68cc0690cd"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/gcn-baby-park/"
+    },
+    {
+      "patch_sha256": "d4e2ffa48b6eb6504a4e200a6ccf2ea703dc4731090875b463f9333a09c1990e",
+      "file_name": "GlazedDessert.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "c22269a892780f3c695d76a4954a2af3e4bbd87d1ff423fa50ba349dfbd96b65",
+          "vrm_sha256": "136de88c73899462a6c59b6642c9081ddf71119a0b0aac16899710cddbe36955"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "b34ae117dd4cddb611e4c6c281be77b84d1d5cebab9d93f7486ee349532d0e27",
+      "file_name": "TNT_PS1_TrackROM.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "f8ee3f41ecfcd05dbc0fb99ae1fccdc16a8ed50fe2402dac3c3989b0d61b2ee8",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/high-risk/"
+    },
+    {
+      "patch_sha256": "69ef3f4c945b079bcdd80602589f1db0ccd13962ffb2ada43f2513efdbfb2ed3",
+      "file_name": "TNT_PS1_TrackROM_282_29.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "bb135125160b6a3aa5ca09e9818189e4397e13c6a653ecc7fff43977d2667d04",
+          "vrm_sha256": "c7a13b81b73d17a9aa89833e3c7656de61ebbf61ce9fffff8adf70fe4a40ce4d"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/high-risk/"
+    },
+    {
+      "patch_sha256": "909ab79f603abcc01cf38a6100ef1530cfd17e16e7536099fed7550a375b8e93",
+      "file_name": "NHanced_Holiday_Hills_v1.1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "3d0771501ed2f552e3bd7bd482afe18f3da3ec8e1124f7d8d31cea88b0506bdb",
+          "vrm_sha256": "a6cbac5ed37ad6a2bce760554d644275e3482c370350e81f067b132f208af895"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/holiday-hills/"
+    },
+    {
+      "patch_sha256": "ba194586f3f33a4e4b13e7d12bd13724800260e9e4210e0d1595fed23f33f3ec",
+      "file_name": "HyrcanianForest.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "5563d3dd6ded20ef94ad86b5179f87e8df81efa5964e51ee8e6c2845ff2ba1fe",
+          "vrm_sha256": "f6166245996553277609049dd978d0f5818225855571db57f74026e3f51d4396"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/hyrcanian-forest-2/"
+    },
+    {
+      "patch_sha256": "318eaeca7c8e9b3a8b27c90362bcbd5ceb266e851c09a1303a8b939ef99fe45e",
+      "file_name": "Karting_Maruggio.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "5c660b47071838a095806b3b911941be49619ac9ddffe3095264ac58fc5570ea",
+          "vrm_sha256": "a347a875ebb986f20fd16b5cb341a40b7da911c906bbb1c580807b336e806db1"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/karting-maruggio/"
+    },
+    {
+      "patch_sha256": "6a7850076cf2a83f4d958308ae3d5a4babd128825bd080ef1dcf3270bac57c3a",
+      "file_name": "CTR_Basil_Bat_Lord_Cup.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "10f338c2f51f445ddb444dfb02e9780982a327478a6d305e77a02fd431969eda",
+          "vrm_sha256": "3d4c04bef03599ce293caf9aafd5af9c5e08ba1038a428caaffcc4fd3606faef"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "1f5cb4dc5317fead061c0708e3af9a6a552dd0b27227850c66855e3d64ef8af7",
+          "vrm_sha256": "cdbbb231ca606b537001e13534c8c025af3ceef5bdb1518e0172ad5a98b5f30a"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "2ce9259ed0df2681c6efead7c023b7747441a36b377250202eebc09e7e380f75",
+          "vrm_sha256": "f03fec302a8e5cc43b16a6ceca0351b7ce3b326be596e5669825ffded77d5b07"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "68ecd1c3b9bfd16c92d44f3d612ca2643c968eaa2768d929a9d7d359dda59975",
+          "vrm_sha256": "a5aabb1d702a9675bcc3d54b5a15a3fe3546dbfa052e5b5615b038416289f556"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/lego-basil-bat-lord-cup/"
+    },
+    {
+      "patch_sha256": "6814639ec3ba4e41c5aad8fd394dbb26326f45245ebbe2dffe2f573b8035a9ee",
+      "file_name": "CTR_Captain_Redbeard_Cup_V1.1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "a3a255f1451449aefdb7a593acf24ff686556491c66ec6b25bb72d6564a56688",
+          "vrm_sha256": "7a23f59c20f5462e892a2a016080820e5aee7c2bffb99e88e8f12f70d4ca437c"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "8b2af4f2030567d0690c2ecde8838d282671ee7720923218e310e5b99367d047",
+          "vrm_sha256": "e84515bd6fded7d9ec465f4fc3b07b9e994af13173e9fa77f257a469946753bb"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "f64f03a4b23d03bb5eb0e684105baed7a5fba79abea67d66eaeb72f9d980d026",
+          "vrm_sha256": "f67e46d96c8078fee7a378b47f2f911e8f25203e609afe4f42eed08347c0d161"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "0d76cfff4193149111a6ce70a6af50b940ecdd67fc005fc70757572dd06bbdc4",
+          "vrm_sha256": "623bfefa89345780a4592211b45b5369739cc8b6f5db9c124ce16763cba9d811"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/lego-captain-redbeard-cup/"
+    },
+    {
+      "patch_sha256": "9022b9ba9e5b5b90ff1ddc57ac7221db3ab452d4f9ce1c87162bb3b2d5e523f4",
+      "file_name": "Rocket_Racer_Run.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "3b9ca8ae9c5294bb6cd321aa58270c62c4ac02e3467cc1565a7ccc80edb3f3cc",
+          "vrm_sha256": "0afc12aa779d7aa68b1f830a1a7f86efc1fe75053e95e5b17d3a21b3078284f0"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/lego-rocket-racer-run/"
+    },
+    {
+      "patch_sha256": "76c36fc8e8fc907b155f4c8060d97caa1364c620c153f763995669f6146964ba",
+      "file_name": "CTR_King_Kahuka_Cup_V1.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "b0d5a2b78c2b5d7349dafd047dfc3171c18aae7d3ce9a0678fd791f87ca84919",
+          "vrm_sha256": "f829df4956f07f693c9b560cfb51ddc0d212d15a8e956c7c04099805a2af3ec0"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "3a7d8065c7a37ff7704df793da418ba8a38aa1e745e1dbb7ddc4b4867b681e15",
+          "vrm_sha256": "9eb9db546ccf2350b3720d42e5a7625ceb099ab28e404acebb0ef5ad5f498115"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "822f2761146f98d77b3e1fe06ac12696907206282b9346537ba62f89fed188ea",
+          "vrm_sha256": "daea54586fc5790a6d211baa2f0f8ded1c666875aba65a5476072f69433216d3"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "c94adf183b02b0625492f57ba6617def315465f80866623531a11eb9208b99a0",
+          "vrm_sha256": "b6b39198bb284e6b32d9b63a4c99a68ce9bd962b7c8af87db140f00aa3758114"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/lego-king-kahuka-cup/"
+    },
+    {
+      "patch_sha256": "b71dbe7e57c3a92457ae84513b5fde0f6796dc306168cf04f61746202cd8590e",
+      "file_name": "lightsout.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "5ebdb9f235ba0c07ba5c72b715c949afdd6062fcf3208f45a1c13936ffb529c6",
+          "vrm_sha256": "bdf347843a7b3560e9b3dc7b555f0d639accf9af1e5bf6348961184bb2016d4b"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "15041446741d52eb998350ec5ccd9618535db386a037e4f0edc8851b7ba88345",
+          "vrm_sha256": "24fa68b56054d94ac6d498b5b560b6169be5ab9d6430fd92f5e2b7c2375e43ef"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "eb3f8613bdfc32919117a49ac557dc53fca1bfe4749a48d2c00fdbfcf51642c6",
+          "vrm_sha256": "b0449d2654ab8079768a78aa654c2dfec3c35c1dc4800d24a007d152ba74a200"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "2cc641844c90d4a6e5f3b78194b7e3f7c33927a6373a56d7d26bac41e08fa401",
+          "vrm_sha256": "dea93858eb716468c812f03b37c5345e0dd637fa67f05ae8417ea139a3b8c752"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/lights-out/"
+    },
+    {
+      "patch_sha256": "d3f18d8060b97befd40132d60f4a5f3edf43135afd253086b98f6aa37f13579b",
+      "file_name": "LostCity.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "a885145b871de4136fdb32dfdbbedba5f144c1e69183e16e076faea735f3bcff",
+          "vrm_sha256": "5820cbcca5b49970d5a038a60751e332d143d5745da98113333a0accf1a53288"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/lost-city/"
+    },
+    {
+      "patch_sha256": "8095a498f51d32fe70c295e10d157ad4a3dd0915365b9fad6e207ea7a1f71773",
+      "file_name": "ctr-u_Meteor_Gorge.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "020890a272351d621588f581d63e60dc55c1c90076e5ea007d21cc61ea28c20a",
+          "vrm_sha256": "f5abdf1c332b1e1dd0f4e412ef6a69eb4d8c50d035d9f8c97ebe5f96484f5a00"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/meteor-gorge/"
+    },
+    {
+      "patch_sha256": "65a90d1217c58bfffc30df9a22577beb3b9c8f2378eb9bdcb2f80d475a800093",
+      "file_name": "Millennium_Park_v1.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "004eceb33f597d8257b324303b188c56bdaa9c0ff1f514e45586ba8cd7613034",
+          "vrm_sha256": "55bb42b498bb506778bfbccb180ce73593f4674e487db0578224753ec1d9e6d5"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "1fe3ad51f4d84dd71304ce2ee5ac482263db1ad69b65a3b05bbd7e3509b34715",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "50201b499932b01a7a62a6eb9601d1b7e732b8863f8e1743db5ff07d5f1a0631",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "1f431d47add757c14145d6e40d1f5a6ca23fa9e813bc4887022cc5229ae167da",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        },
+        {
+          "bigfile_index": 246,
+          "lev_sha256": "1ccdbae9fb825e39880b1157eb3c8d59efe5e3243ca45f447c38cff876db1029",
+          "vrm_sha256": "90e3883d305bb34c4729ac764b6b51af06d5ec8d2850d228c3f4dde6aae670f4"
+        },
+        {
+          "bigfile_index": 248,
+          "lev_sha256": "c27422be8aab5f4bc0eed40a597588c7439d7620cde37cb991bc8729677a18b1",
+          "vrm_sha256": "62082591eafe5ab3b6c026f1c5a3bb929e2af44c7394de939cc744397d73e927"
+        },
+        {
+          "bigfile_index": 251,
+          "lev_sha256": "a270fd328855fbf9d47fe640ec1909dd971e03b05584b300423c0ea3dac64bcb",
+          "vrm_sha256": "f796bf81148c6fea9f4e8379143dde5a2a7006f032cca0bf98b1feb4df144d7b"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/millennium-park/"
+    },
+    {
+      "patch_sha256": "713036ed6c55fa4a0fec5d5c9fdfe9a6e8fc572009eb548ca3ff7393ac764ddd",
+      "file_name": "ctr-u_Custom_Collection1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "ee88abe17166755c6ccdb120b099b590d9c371ac1df5cd2120d0af57edae2de1",
+          "vrm_sha256": "a485d5892555aaa1163bd2cc3e672be4ced16f8a14bc9a89e21c7f349e69c122"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "7d93d86e8fd3b57681b8b15a38ab381c8600192b35d3db8bae1f4f07950f0e4f",
+          "vrm_sha256": "5a6331a5dcb2aaf9337c952c43b4dde2ad03eae4a00b47b933f794a603501435"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "0e65985f8d7df37989108291d7296390d83ecce131427e9d06e7d707126d0c5c",
+          "vrm_sha256": "09473099ccb976e97f4459f5d8384d2e0597efe6ccf7572f8403418b9c3b23ce"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "736982024dc32b02d1813d724acd7d7fca36a2cbd639b93d895309ae1795d4c6",
+          "vrm_sha256": "e403d7b8c42268eeeb43cb3ad75a32127d90d71d378c7c4de65444e45391620a"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/panchos-custom-collection-1/"
+    },
+    {
+      "patch_sha256": "a7763913d97610f03a2741eedb658cd79719f17d6ed429d27893ac335e62c8d7",
+      "file_name": "ctr-u_ChocoMountain.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "a99481ef3a0995e3a269923a291766dc14d97bf68d1787b0dda60e05beb6f10b",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/n64-choco-mountain/"
+    },
+    {
+      "patch_sha256": "2a77064bc4616e95be3f1f5072fd73db3a7e0b88c6b53c65317dd47abe7ca363",
+      "file_name": "ctr-u_ChocoMountainV1.5.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "5089bf400f9cc5104705d2b85552ddc6950e5038480e4bcbf9ec0bb7c6bda8f0",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/n64-choco-mountain/"
+    },
+    {
+      "patch_sha256": "60c8c1d4c88bb1ff3bd8461c835676fe611d664712aea0372148292396321b36",
+      "file_name": "N64DKJungleParkway.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "5c600e583d6cf3787fe15bb7187470458998bbc932aaa439f6a0606e3d54828e",
+          "vrm_sha256": "4c700de8522d5e0ded972a4cf1ef3f6dee78229939c16b392909785441c9eb24"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/n64-dk-jungle-parkway/"
+    },
+    {
+      "patch_sha256": "8959491bc06ebb4cfdddf48829cd75ebb1f671f0cb7cd5f59e5e7512ab772145",
+      "file_name": "Koopa_Troopa_Beach_v1.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "aea72720ce0a26888ea761606fa60774336760756e38cd7900236626ab111dc5",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/n64-koopa-troopa-beach/"
+    },
+    {
+      "patch_sha256": "278eb25896c6316b7d0d658a3e20178443457fc0ed4a3dd8788c3e7561960c23",
+      "file_name": "ctr-u_NF_Electron_Avenue_v2.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "5a084774a8da0c2cf7cf2fbd6c3d8ef3a6caa7baf0d2c32cb611bc045cadda43",
+          "vrm_sha256": "281fff454066ac400642c794f57ccb74c06ebf40acf7ba1dc5f7efe612e0181c"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "d244e642ef6299aeb592ec7f11bc223262cf0042e854de933e7abb00df3e6e15",
+      "file_name": "Thunderstruck_NF_v1.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "8d25db44a569c53613caaff2de225fc1ee7bf6e8e44822004f12f55745b3817f",
+          "vrm_sha256": "7435e0b7114e017de349f5a9c7a5fd05cb697164b2f03051b4e5f1ff2807481f"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "c555cda8fda464a6110278839928ebd9203e40d61d9852f1fa369f8cc8d912d1",
+      "file_name": "ThunderStruck_v2.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "2748dc7b4840ccfcfe6ab9c808afbe442dc97f6d385584189d023004f94ecd67",
+          "vrm_sha256": "c2dcf79775da44a6ed4af83d43214bc46ccffb9f2e8cbe184b5ac6036e7ce5d3"
+        },
+        {
+          "bigfile_index": 242,
+          "lev_sha256": "e82b7d213c84ac1bb51d5f49b8b8cf37ba9c4074d4a8bc0df5a8cf1589b0d1eb",
+          "vrm_sha256": "7c3f56e9c2bd8d3e92df915a9d75bb8b5055ac34135f980a280642fc935c8cbe"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/nf-thunderstruck/"
+    },
+    {
+      "patch_sha256": "998f5c456fdde4c71c128c1e2b6a7f0bc232c77e3fbae5a19ffcd37a8a2f657e",
+      "file_name": "ThunderStruck_v2.0_RETRO_FUELED.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "2748dc7b4840ccfcfe6ab9c808afbe442dc97f6d385584189d023004f94ecd67",
+          "vrm_sha256": "c2dcf79775da44a6ed4af83d43214bc46ccffb9f2e8cbe184b5ac6036e7ce5d3"
+        },
+        {
+          "bigfile_index": 242,
+          "lev_sha256": "e82b7d213c84ac1bb51d5f49b8b8cf37ba9c4074d4a8bc0df5a8cf1589b0d1eb",
+          "vrm_sha256": "7c3f56e9c2bd8d3e92df915a9d75bb8b5055ac34135f980a280642fc935c8cbe"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "c8a335c242c7db08ea4407cfa99721bcc131e134aeaea885e50f6c62fe6630d2",
+      "file_name": "TwilightTourV1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "4d3a8e64dc509c00ee50fde140617b3586c862b8f44d555525ab6f7110b2b516",
+          "vrm_sha256": "a9bdf610edd2f8815ab503bc5a20e15de3f79b1316dfdec63575a5faeb3fed57"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "4d3a8e64dc509c00ee50fde140617b3586c862b8f44d555525ab6f7110b2b516",
+          "vrm_sha256": "a9bdf610edd2f8815ab503bc5a20e15de3f79b1316dfdec63575a5faeb3fed57"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "50201b499932b01a7a62a6eb9601d1b7e732b8863f8e1743db5ff07d5f1a0631",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "1f431d47add757c14145d6e40d1f5a6ca23fa9e813bc4887022cc5229ae167da",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        },
+        {
+          "bigfile_index": 242,
+          "lev_sha256": "359e4414526f741c36a17a7dffc1dd2dfaea2daccc25e7cd181065f0598f86bf",
+          "vrm_sha256": "7c3f56e9c2bd8d3e92df915a9d75bb8b5055ac34135f980a280642fc935c8cbe"
+        },
+        {
+          "bigfile_index": 244,
+          "lev_sha256": "4aadd6bc7e62fc9e9eb37ef52b7ce2c53ef958391e81b3813624c95239b5b1e6",
+          "vrm_sha256": "37b8eac03faf869ba5ad565307a508adc2009226220a047c427668327049614c"
+        },
+        {
+          "bigfile_index": 245,
+          "lev_sha256": "52868ec8d14966f239ffc617c9a8c115cf71196e405ebfa7c91c10cbb0b76bc6",
+          "vrm_sha256": "504545d00713adfd6f92a4526237e24fed65773e944feb8998e069f636cdee56"
+        },
+        {
+          "bigfile_index": 246,
+          "lev_sha256": "cb149feb69cff78120d1f9637e207fb437f8d0b753c85ea6d08dfe0214ea3853",
+          "vrm_sha256": "82abb78952567a258b3697e9d83d2cc21998e110b682df2649128e7689fd1b96"
+        },
+        {
+          "bigfile_index": 249,
+          "lev_sha256": "cfc8ff1637cd9460f230576cc675ba06ad42e207c1b1b80f4feb85ecff71b5fe",
+          "vrm_sha256": "f56d9d501e32310b465cae1a700c99406c824e1565505b11ae801d0785b5d56d"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "02ec0e2d097c6868b0a57ad8da8389569ace16ba048567b9a4dfa99ede9a8782",
+      "file_name": "Neighbourhood_Loop.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "ca2fa3601f2064c7f9a45667401d4512a9a6259e5ba404403872e67e0ad096e7",
+          "vrm_sha256": "ab19d45df4043c2b3333c02c22f4407a0f7cd8a1d9b83a696cc82c59c2cce00d"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/neighbourhood-loop/"
+    },
+    {
+      "patch_sha256": "0a73703a79a6e28798e38580228f45820735550c26701f678c701bf61b78ea66",
+      "file_name": "CUSTOM_bOT.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "77ad1aef1a3885d3363016f4276377b6f3503ef228573d16d569b8611fba8757",
+          "vrm_sha256": "1c44b60fbf6b85b2a14b5ea9aab0d50c973cb3190b49365b50b202ef1c8b251a"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "1fe3ad51f4d84dd71304ce2ee5ac482263db1ad69b65a3b05bbd7e3509b34715",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "50201b499932b01a7a62a6eb9601d1b7e732b8863f8e1743db5ff07d5f1a0631",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "1f431d47add757c14145d6e40d1f5a6ca23fa9e813bc4887022cc5229ae167da",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/neon-city/"
+    },
+    {
+      "patch_sha256": "6b9eee91717cae667b35f63d3db34b58bbd12f8569cce868693616918b2b006d",
+      "file_name": "Neon_City.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "77ad1aef1a3885d3363016f4276377b6f3503ef228573d16d569b8611fba8757",
+          "vrm_sha256": "1c44b60fbf6b85b2a14b5ea9aab0d50c973cb3190b49365b50b202ef1c8b251a"
+        },
+        {
+          "bigfile_index": 246,
+          "lev_sha256": "1ccdbae9fb825e39880b1157eb3c8d59efe5e3243ca45f447c38cff876db1029",
+          "vrm_sha256": "90e3883d305bb34c4729ac764b6b51af06d5ec8d2850d228c3f4dde6aae670f4"
+        },
+        {
+          "bigfile_index": 251,
+          "lev_sha256": "a270fd328855fbf9d47fe640ec1909dd971e03b05584b300423c0ea3dac64bcb",
+          "vrm_sha256": "f796bf81148c6fea9f4e8379143dde5a2a7006f032cca0bf98b1feb4df144d7b"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/neon-city/"
+    },
+    {
+      "patch_sha256": "fad80858ad0432b75c8d4c7bc5ddd9df9d4b4e6c7a44b2f746e399e0622960de",
+      "file_name": "North_Pole.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "d3566f2ddc5150fea42e7175017fd8b3aba7e6795070802cc9c80d6e3ca5ab8a",
+          "vrm_sha256": "ad80838bd1e4225d2ceb28a731922bcde73c66d105b5e4726bc69f85ee7b382b"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/north-pole/"
+    },
+    {
+      "patch_sha256": "f6472265ab9adf1452acc3ce833c1bf6d334eca8ec722fb4482d49f6d8043436",
+      "file_name": "CTR-OxidesHotLap-V1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "e9c3b0bb1793809a0bf7e396897ddb54058c94e8dc796b3f587d0921d543857c",
+          "vrm_sha256": "a384ffeca9340444a7a0bad7770d6fa778926d1bd48174f5f654d1d0121f664b"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/oxides-hot-lap/"
+    },
+    {
+      "patch_sha256": "a3ffd4a80b1bf296c8dc486e3f3788627c623d022056b5b2dc45099a10ea7e93",
+      "file_name": "PapuCave2.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "6b791f51bf4ee81dbed041690b0380b53fecfba7cade3b2376314c3849bd5f22",
+          "vrm_sha256": "09f0cbf1867968a0385ea7574dad6a59ecbcafafc55e08a1e017a9bdf39bb715"
+        }
+      ]
+    },
+    {
+      "patch_sha256": "3734b31e437fd069a5e9280930f5becd803851a1111f716beee84e2f21432702",
+      "file_name": "PapuCave V1.0 .xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "77cb05cc35040a3eb5a5f8fdef96ddd356e8951eecf1e8e77422b0119b20782e",
+          "vrm_sha256": "53be893bdd669c6a4db8721274bb4e1df1df08e886c810331102947f4a185e2f"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/papu-cave/"
+    },
+    {
+      "patch_sha256": "ed8112638a1d2ff9ef47c58f46ca33a460e454f59d1cdbe1b71cbab8fe5c492b",
+      "file_name": "Papus_SG_TempleV2.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "f6a4b3cd7b145fb82114b56246d32bb396d8ac1a0b21520e47f594aa3f72516b",
+          "vrm_sha256": "38cf47018eaf0df249377aaeb8587a048c19222892b089d77a27fae20ae5dd9e"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/papus-sg-temple/"
+    },
+    {
+      "patch_sha256": "a72e73c470a31454384841ed87b57003621a819e918723f28a8da9ffbbbee393",
+      "file_name": "CTR-PierPressure-V2.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "7597af634f462d09e8e42da2a1a6c3a29e835d39fc13bfdfe85cc78a56b448e3",
+          "vrm_sha256": "723ec5226d87c44224c8afb2d9e07bc806119f3bc1ee7dd5cfa5c43c5d9b41ff"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/pier-pressure/"
+    },
+    {
+      "patch_sha256": "11669f22bd316515eaf949f506764c2c22699aabe29d2a91e6f219c86fa9509a",
+      "file_name": "ctr_rebuild.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "b7f3d7bcf314ef40d65dc7b3c8efd7e3ca06ebe30223d11c0f94b5becd6fca63",
+          "vrm_sha256": "d6dfa1095d2db2bbe21bea3dce92fb20ed3277b938e42a79dbd20d4f0a1d51c7"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/pinstripes-wild-past/"
+    },
+    {
+      "patch_sha256": "e19d8f77d8095bd009adee39708457f945fc025acea7ee2ba31a578e3c2b67f0",
+      "file_name": "pipedream.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "834cfa28fbcf56cfe43e6f3b6861903878dadef76550d787b640d552a49c2fb0",
+          "vrm_sha256": "7c00a86a42a677cc2919bbbe814d92f842fb0482c9c1518eb57d40593d5df791"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/pipe-dream/"
+    },
+    {
+      "patch_sha256": "ca46e81afe9ba863648908f76e585df5beed70319f91892be144a0e2d799769c",
+      "file_name": "ctr-u_PS1_PipePlayground.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "87f416ec29a93f16013f7497de35c0832c13712aaf94695b6597d309e37edf80",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/pipe-playground/"
+    },
+    {
+      "patch_sha256": "f6eec13953f5749cde9f18cef742eb1085568b7a2dabe80af2efc66f1fbfa740",
+      "file_name": "ctr_Pista_Fanelli_TrackROM.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "ec6d233f54025b0763bcdb2305c56856e1c2b3f34fd9e7a54a1096d4e9765b48",
+          "vrm_sha256": "4bf9aee5d59206b53311ae2d161b575990705dba148930d4f1e68c6d311ac309"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/pista-fanelli/"
+    },
+    {
+      "patch_sha256": "54fbc63e1dcb72fa36834b1fae35e463ae26ecebc6f96c8141484b23f84f9580",
+      "file_name": "plumbing_problem.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "72f1500f83d6127ee5969d904620806f21bc625fa9b72988efc035a03dbb3b90",
+          "vrm_sha256": "95a3e62aeec1bbd3c7178e2ef6cad6e5866ed4c16651c764d8a9e3bcb46bafd2"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/plumbing-problem/"
+    },
+    {
+      "patch_sha256": "c10dd23d48cdffa002e668b1c6422a2cd66fde7cc094fa87b21c88da7a6a15e6",
+      "file_name": "PrehistoricPathwaysV1_0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "3a6235806dd64ad956a84cdb968d498c10668dcc92a40f74c1f9e8ea56f62f84",
+          "vrm_sha256": "ecafe7ebd6058d5b150c4136294edadc5243bfa1be39e9a83dcd1be230af0e01"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/prehistoric-pathways/"
+    },
+    {
+      "patch_sha256": "0ceaf3ccce0873f5b0e52ad1d8a94ee88409caaa32ede412cda065fc5d21af2a",
+      "file_name": "ctr-u_Purple_CityV4.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "204b4a803dbf7ef78280bc29292806f96dc820bc9d77a6787f8d20dd568afeaa",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/purple-city/"
+    },
+    {
+      "patch_sha256": "8eec79bdcba4171fc5157b2bebe2b647d0654616a100db98fd33993c1f2fd347",
+      "file_name": "Roc_Observatory_V2.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "20576dcd3f777402c3c39e7532ccbd71b2a2f3368d813bfcbb479cd1300810f3",
+          "vrm_sha256": "5213fa17eed09a53e342e6475c0114c05e4abc559aee178ad675669b40bcbb63"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/roc-observatory/"
+    },
+    {
+      "patch_sha256": "b107c2fd0c508a132242e62620c827d54a5cc3edcf6a70e2de2b889195da2983",
+      "file_name": "RideTheRapids.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "0ee8ceb4cc8a47eafb1e50b9d1c515f2553d88c3d991348a0d3575956a4edb0e",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/ride-the-rapids/"
+    },
+    {
+      "patch_sha256": "6e2911d1c71dfba3198f46b2318e032ba5cedde2a74cd128a9ffa2e8e625ca4d",
+      "file_name": "ctr-u_RoyalRuins_v1.1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "5f2d7349a6708f6a18a3db3f14ddb78916cc2fb6660d6ff89f085d56cf85a0d4",
+          "vrm_sha256": "c041d2b1baef3d77296042a4bb7a3fc0fa137c4afc031ef9ed13a63a070b52cf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/royal-ruins/"
+    },
+    {
+      "patch_sha256": "93a8b31457359a1858d5edc434753c805dd460df295fc5ed2d699a98f8d6484e",
+      "file_name": "ctr_rebuild_283_29.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "ea23f5ccc58f8693cbbc2cb63e37a0c79b2e2ac773ac4c8ed254460c45b00853",
+          "vrm_sha256": "ca734b4bcb8329ce1f4e94255ce5677f0519a35eda7330c9c406bcdc6ad54218"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "0b17903b5dea2de8a7a9e357cb7abd8abda7d8a3b4f00f5f7e429fe789cb1a97",
+          "vrm_sha256": "d41472041a06e924541e5f4bd66aedfab42ec4021cf69867a5969264ac86dc04"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "e3a7f584367a7cca6358f1c5e934433df191836aecbdde9b5099bfbe2bd4487c",
+          "vrm_sha256": "95ed5e347b2d8d677baf833f70c41e359f88c5c3b3ffd5bf5b912eec0c97c1ba"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "d3f90e05548b47f4818f0012a31795905d9e7aa664494c31b82440ed2a7f2d44",
+          "vrm_sha256": "baeb22b31837f366da7e923da57d0f2502f12d6415ff99b0a299897dabb4c419"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/snes-donut-plains-1/"
+    },
+    {
+      "patch_sha256": "52354fd7cdf2ce85a444f1dfaa8124b598a2cece89ced17810db6979629889e2",
+      "file_name": "MushroomCup.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "dd94b7300264ec992ac3c9dcf51ee4ca8e3f827d38021ecfe756ea731dc0788a",
+          "vrm_sha256": "f56e0db876a256ddf19aa1b6ac23a03d2f00ad1281b551b4e8bb97f8ebc7f8a6"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "706f23e5f27caece46a70302a958638963109fd8d2bd5de0c108ec0ffb9064ce",
+          "vrm_sha256": "2a79e7063cb3de2ee32d1056c3cbb460083c1ca67f5b7314bc7b303b16e4c4bb"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "31ec9137ff8ca7dec98127ed45531dd0bb71e683a1e71f2245a60a1184a9e525",
+          "vrm_sha256": "3caf8691b775e17388539f9bb406c9c8d52295d5139a16abcea220b10c5fda70"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "374748852add510646ca178ace9705f65977d8d0286c52029325a3c52885a868",
+          "vrm_sha256": "c7107f8aa8222f9df22b54284d901e39a3aa1d72bfc9e5d852321d0bebc237f3"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/snes-mushroom-cup/"
+    },
+    {
+      "patch_sha256": "40f83dce10e3b7a7e7c014aa4e0824301277e49faa3353d382f65d68d1aa4dd9",
+      "file_name": "MC3.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "6ab9c9dd7d374029d2638239e5fed80fd92e2d037ba95d6a6268ae2af4572889",
+          "vrm_sha256": "c1b4c3a96bdcaa8fbac32c2819ee94755d3bec46429decce5f1d9233499bb1a7"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "1fe3ad51f4d84dd71304ce2ee5ac482263db1ad69b65a3b05bbd7e3509b34715",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "50201b499932b01a7a62a6eb9601d1b7e732b8863f8e1743db5ff07d5f1a0631",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "1f431d47add757c14145d6e40d1f5a6ca23fa9e813bc4887022cc5229ae167da",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/snes-mario-circuit-3/"
+    },
+    {
+      "patch_sha256": "84b8a57b242d326a8929b5a3b35490279f365855107efe77779c2b63917d6b27",
+      "file_name": "Sampa_Run.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "e2c6eaa5687a6b323011c74f0858baaa0228275aeabd279dc7c47c2ec3696a6f",
+          "vrm_sha256": "871ed1079a7dcf4fee16528c84a29fd027219421d2c747c279e36fe9664959b5"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/sampa-run/"
+    },
+    {
+      "patch_sha256": "3c8498ae81846a62c23db653e7d7180251af3f7f30d2b8668fed404301638b30",
+      "file_name": "SharkRound.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "0aeba6a5828b57c9e6e4a1406457a8ffd6797ede9288d0e737b6a9a1d641a1b8",
+          "vrm_sha256": "d5b89695066a8bf4b30c027e0b97a3d4c0184a9b1b435cf558d633abc67e0acd"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/shark-round/"
+    },
+    {
+      "patch_sha256": "5c0b103a06e551158795dc7d69fdc1c4ad8d4654ec39ec215bb7ce440fc83b7d",
+      "file_name": "ctr_SnowfallKeep1.0.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "80130ec6bc90bc8eb5a1f379a0a2f1666fd3dc180e3c3e84d7eeb6e28f9b2757",
+          "vrm_sha256": "d25acdcff97e0f0f726c223216d51ba537d962e788e92e021353c5513bcc1a4f"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/snowfall-keep/"
+    },
+    {
+      "patch_sha256": "cca0643d6c41666163f3d01b120ea0debf744c99e3565e5230b3227ac864651e",
+      "file_name": "Space_Labs.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "262bc77013b08ccc92abfc814c5d0147a4020f7506e620703d7a0ce84ba1ac20",
+          "vrm_sha256": "c67e0028d1b964495b9af7f82a8d9b2dd300c3a7a9d8439ead6d5f0b5e2bdc50"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/space-labs/"
+    },
+    {
+      "patch_sha256": "3211703d0654c11d6ec8ded8987fe31c05a71e567f25ac6ad65908a742456c05",
+      "file_name": "The Lab.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "178cfc70ad88c344b74745de1dcd6c56f14474e1686d2a3d5056c47017357c41",
+          "vrm_sha256": "63c94b3cf401e39676c4eb44b4fe243c71631e2b9b07ee3101e8f83b1dbe9ab2"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/the-lab/"
+    },
+    {
+      "patch_sha256": "4343f2ffaa013b23ed525d0deab6a0a0d1b85ad7f4b5dedc4f7c2b155e382d90",
+      "file_name": "ctr-u_TileTrauma_EmuOnly.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "197db9d0a60e4443d686ab289a624dc77a95908317820c2f4e1e5be7901d5713",
+          "vrm_sha256": "006fec82507e57db28788fe38a2b648ff44be512b497809d85f00054a52d33f9"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/tile-trauma/"
+    },
+    {
+      "patch_sha256": "480fd25a4b99875d3faaf1a0ad1d7f77cbcc4ebbd84ddf32855a3e63a3743d4a",
+      "file_name": "TowersReturns.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "67df41b2837a8ad04ee8aff2f88c90a13b55868744c800aeb33071df91eaba76",
+          "vrm_sha256": "f418f91bb374c73cf3b884c32a5cd4663e970db827662c01ff107d4d754b7afd"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "1fe3ad51f4d84dd71304ce2ee5ac482263db1ad69b65a3b05bbd7e3509b34715",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "50201b499932b01a7a62a6eb9601d1b7e732b8863f8e1743db5ff07d5f1a0631",
+          "vrm_sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "1f431d47add757c14145d6e40d1f5a6ca23fa9e813bc4887022cc5229ae167da",
+          "vrm_sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/towers/"
+    },
+    {
+      "patch_sha256": "1fa6ef4104d4956249fd28adbb0ef4ce844473b5f75115bb81aea29030fd9210",
+      "file_name": "towersbots.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "ddd22abae88c77927d2831022c5f431963b8f0ad7d65d7a6df9e4ff3a26bdfe1",
+          "vrm_sha256": "669d5e448ff3b75f63966949005660a3344e2bfe0c66154440d67fdafcf78e81"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/towers/"
+    },
+    {
+      "patch_sha256": "f3056775173a97efaaedf6a3b353898ffae9633392de5582969e46d23833cd93",
+      "file_name": "nhanced_collection_1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "616d1da8dfbbf62c5097d356d9ab19668c9ce0eea6da6f4f1d295fada8014f49",
+          "vrm_sha256": "f374c69574f112534e4f1c5602e761ced3bb9745035bcf7c5ad2279eaa59db99"
+        },
+        {
+          "bigfile_index": 27,
+          "lev_sha256": "a06325c25166bf8864602fd14dd73b30c1c06421ff5daa3f70b1c4124d8e1c9d",
+          "vrm_sha256": "45e87114adb046c54c3760ddc2ef4510a7d3ebfbd4626447382a72655bc1b16e"
+        },
+        {
+          "bigfile_index": 29,
+          "lev_sha256": "7cda63eab37c83a36582922a53f97ab7aa8b0d659b693d115493879aa9f48fea",
+          "vrm_sha256": "6841f5ef38fd95795a7270e757ef101f38f800f574d3b66aa760e5e916d8a325"
+        },
+        {
+          "bigfile_index": 31,
+          "lev_sha256": "68f05e7e0e0b9a3ad0d3d6100c7dd493664a8e5e10bdaab30b9299b7e209c3d3",
+          "vrm_sha256": "19e4324791fbfc9c95efcf0498c1285b9261e3e5cb38abb36559563a6af5f305"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/n-hanced-collection-1/"
+    },
+    {
+      "patch_sha256": "0fa6ee83d87f340f729eb1573d828a0172c55d735004ad7e2d0e0af60cdf4df6",
+      "file_name": "Village-Of-all-beginnings.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "f61d942b609f60008c4260dbf497cd658d11e0d5cf2aff26a3d4f924f8eed8d6",
+          "vrm_sha256": "82ea8b02f8afff2284833daaba1df0d83edcd6aa4f193afe012b01fc325ee0d3"
+        },
+        {
+          "bigfile_index": 245,
+          "lev_sha256": "1f15043eff4d4b8e88e70795aae6bfb337c2998ac09733e4e97734027b5c6024",
+          "vrm_sha256": "308be5bf1870d4b6293319940a0ef3f4c0250887dfd8d49625aaaac6390a042f"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/village-of-all-beginnings/"
+    },
+    {
+      "patch_sha256": "a3b59033ee54d68983f665ad51115e9ae284b06bacfced3af0593d7536772b43",
+      "file_name": "Village-Of-all-beginnings_no_tomba.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "f61d942b609f60008c4260dbf497cd658d11e0d5cf2aff26a3d4f924f8eed8d6",
+          "vrm_sha256": "82ea8b02f8afff2284833daaba1df0d83edcd6aa4f193afe012b01fc325ee0d3"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/village-of-all-beginnings/"
+    },
+    {
+      "patch_sha256": "4efe02bf44f929ca990b395cac187395467ca6aabb4f66a1ce6fb16ece936fc4",
+      "file_name": "WRONG_WAY.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 221,
+          "lev_sha256": "7e9debe1230dfe71545cc051fc89493fafc1f72b58e1445471e257b76e2047ca",
+          "vrm_sha256": "669d5e448ff3b75f63966949005660a3344e2bfe0c66154440d67fdafcf78e81"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/wrong-way/"
+    },
+    {
+      "patch_sha256": "61002cd127bce84823960ea39b2700e117d6915342c6976daeafcceecee282ca",
+      "file_name": "CTR-WeaversSpeedway-V3.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "392a00015e44d1cb847ed1d18b8f550eaaabd179a4be8e89544407ef3bcb9764",
+          "vrm_sha256": "723ec5226d87c44224c8afb2d9e07bc806119f3bc1ee7dd5cfa5c43c5d9b41ff"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/weavers-speedway/"
+    },
+    {
+      "patch_sha256": "211d86ba6816c5106c3f02e2fa8e61ad65a092130381a8e69c2405bc77f0de4b",
+      "file_name": "CTR-WeaversSpeedway-V4.1.xdelta",
+      "slots": [
+        {
+          "bigfile_index": 25,
+          "lev_sha256": "092075cde9bb5419659438f08a64a8e1e6267aa2b31c063ab4bf34a8c6d2f684",
+          "vrm_sha256": "76fed3ed695927abecdb3e3425d4d5f43dfa14014889d0747a35def7184266c9"
+        }
+      ],
+      "source_url": "https://ctrcustomtracks.com/weavers-speedway/"
     }
   ]
 }

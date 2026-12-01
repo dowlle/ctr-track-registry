@@ -249,6 +249,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "9cf03bb8d60c7c675c25bbbc97e269e5cadccb91ab40bfce7072ed7558a045b6",
+      "custom_ap_boxes": {
+        "count": 48,
+        "kind": "layout"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -298,6 +302,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "45801941c37035b0ea04e3355d3eabe7bda26ad8967626c4f7e8b39a610c526f",
+      "custom_ap_boxes": {
+        "count": 46,
+        "kind": "layout"
+      },
       "descriptor_schema": null,
       "evidence": {
         "crc32": {
@@ -341,6 +349,33 @@
         ]
       },
       "revision": "1.3.0"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "23a3fe35992061340b6314d032414e9a107e698ca655f2aee88b1f0a336915f5",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "ee88abe17166755c6ccdb120b099b590d9c371ac1df5cd2120d0af57edae2de1",
+          "size": 663056
+        },
+        "vrm": {
+          "sha256": "a485d5892555aaa1163bd2cc3e672be4ced16f8a14bc9a89e21c7f349e69c122",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ctr-u_Custom_Collection1"
     }
   ],
   "shipped_in": null,

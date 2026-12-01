@@ -380,7 +380,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         }
       ],
       "shipped_in": null,
@@ -553,7 +557,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 23
+          }
         }
       ],
       "shipped_in": null,
@@ -633,7 +641,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 23
+          }
         },
         {
           "apworld_max": null,
@@ -889,6 +901,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "fdb7cbd0378a36570b6f46538904c1d02536710d1549a4a856d66685b54dbfa1",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "616d1da8dfbbf62c5097d356d9ab19668c9ce0eea6da6f4f1d295fada8014f49",
+              "size": 783616
+            },
+            "vrm": {
+              "sha256": "f374c69574f112534e4f1c5602e761ced3bb9745035bcf7c5ad2279eaa59db99",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "nhanced_collection_1"
         }
       ],
       "shipped_in": null,
@@ -964,7 +1003,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         }
       ],
       "shipped_in": null,
@@ -1120,7 +1163,11 @@
               }
             ]
           },
-          "revision": "1.0.2"
+          "revision": "1.0.2",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 29
+          }
         },
         {
           "apworld_max": null,
@@ -1316,7 +1363,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 38
+          }
         },
         {
           "apworld_max": null,
@@ -1432,7 +1483,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 10
+          }
         }
       ],
       "shipped_in": null,
@@ -1957,6 +2012,56 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "fc24eb2b90cbede96cf4fd6124e397960b6785a60ff54831b58f0041d4aed874",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "c56547e6",
+              "vrm": "15cf8515"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "9201064be9731919a0b86590af2801f902c0c8704520521900e84faf17ecc06d",
+              "size": 1286996
+            },
+            "vrm": {
+              "sha256": "7a172ccfc83c94225387e787df1854238c0ec34a93c6a1e5fbf8975b629c6aed",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "c56547e6",
+                "download_id": 952,
+                "kind": "lev"
+              },
+              {
+                "crc32": "15cf8515",
+                "download_id": 951,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "2.3.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 27
+          }
         }
       ],
       "shipped_in": null,
@@ -2042,7 +2147,38 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 18
+          }
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "9a0e863b022397ec81a64a8dd9a5ad1429691056e04f583b774149171786793b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "374748852add510646ca178ace9705f65977d8d0286c52029325a3c52885a868",
+              "size": 1070456
+            },
+            "vrm": {
+              "sha256": "c7107f8aa8222f9df22b54284d901e39a3aa1d72bfc9e5d852321d0bebc237f3",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "MushroomCup"
         }
       ],
       "shipped_in": null,
@@ -2241,7 +2377,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 43
+          }
         }
       ],
       "shipped_in": null,
@@ -3030,7 +3170,11 @@
               }
             ]
           },
-          "revision": "1.3.1"
+          "revision": "1.3.1",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -3078,7 +3222,38 @@
               }
             ]
           },
-          "revision": "1.3.0"
+          "revision": "1.3.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 46
+          }
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "23a3fe35992061340b6314d032414e9a107e698ca655f2aee88b1f0a336915f5",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ee88abe17166755c6ccdb120b099b590d9c371ac1df5cd2120d0af57edae2de1",
+              "size": 663056
+            },
+            "vrm": {
+              "sha256": "a485d5892555aaa1163bd2cc3e672be4ced16f8a14bc9a89e21c7f349e69c122",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_Custom_Collection1"
         }
       ],
       "shipped_in": null,
@@ -3154,7 +3329,38 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 24
+          }
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "be490ec315c8d7c21804e0300552d1a9f334a8ed959ad48df6b4c3bede578d88",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "0e65985f8d7df37989108291d7296390d83ecce131427e9d06e7d707126d0c5c",
+              "size": 532448
+            },
+            "vrm": {
+              "sha256": "09473099ccb976e97f4459f5d8384d2e0597efe6ccf7572f8403418b9c3b23ce",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_Custom_Collection1"
         }
       ],
       "shipped_in": null,
@@ -3442,6 +3648,100 @@
             ]
           },
           "revision": "1.1.2-time-trial"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "f1e8d5f2d2aa786fc663c5c287cc165baa8ad730e7495ce821f19aa966ae7739",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "6f306e5b",
+              "vrm": "9b480449"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "159d5d68805d6d2d8926642bf329f751c4c44d5fd3c41a1ea88992b17259e8b3",
+              "size": 234156
+            },
+            "vrm": {
+              "sha256": "40ad28fc816f57f3de5cef3dd92099d498a7277a18fef5bc5f37ef8c2016413b",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "ring_rally"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "6f306e5b",
+                "download_id": 1217,
+                "kind": "lev"
+              },
+              {
+                "crc32": "9b480449",
+                "download_id": 1218,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.1.1"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5a28abac716189eedbe0e6c32aeb0e5e74ae3ff570b787109d12376b58aee9c9",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "4c2d4a9e",
+              "vrm": "0cfa0bcf"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "4625894b44460185d8e6c101a731a9d75318e54ad1905727449d4e3c4867e4df",
+              "size": 239580
+            },
+            "vrm": {
+              "sha256": "accaeaf9257b2955e04141953d11322969dd139ecf8c1b60f9d385a7ef778f0f",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "relic_race"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "4c2d4a9e",
+                "download_id": 1215,
+                "kind": "lev"
+              },
+              {
+                "crc32": "0cfa0bcf",
+                "download_id": 1216,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.1.1-relic"
         }
       ],
       "shipped_in": null,
@@ -3593,7 +3893,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
+          }
         },
         {
           "apworld_max": null,
@@ -3959,7 +4263,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
+          }
         },
         {
           "apworld_max": null,
@@ -4155,7 +4463,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
+          }
         }
       ],
       "shipped_in": null,
@@ -4241,7 +4553,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 39
+          }
         },
         {
           "apworld_max": null,
@@ -4347,7 +4663,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 33
+          }
         },
         {
           "apworld_max": null,
@@ -4820,6 +5140,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "c086e1280786d022c755052fadc269eedd611ce7390466d77da4785795ad109b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "8fd4b25ef2a5615ebe845285009244c8e492b4670db8162b5b5db8dc0b669062",
+              "size": 372952
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Frozen_Depths_v3.0"
         }
       ],
       "shipped_in": null,
@@ -4898,7 +5245,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 15
+          }
         },
         {
           "apworld_max": null,
@@ -5114,41 +5465,6 @@
         {
           "apworld_max": null,
           "apworld_min": null,
-          "content_id": null,
-          "descriptor_schema": null,
-          "evidence": {},
-          "files": {},
-          "hash_state": "pending",
-          "modes": [],
-          "provenance": {
-            "saphi_downloads": [
-              {
-                "crc32": "54394b44",
-                "download_id": 647,
-                "kind": "lev"
-              },
-              {
-                "crc32": "6ab1d083",
-                "download_id": 648,
-                "kind": "vrm"
-              },
-              {
-                "crc32": "46af577d",
-                "download_id": 644,
-                "kind": "vrm"
-              },
-              {
-                "crc32": "96ff1fbd",
-                "download_id": 643,
-                "kind": "lev"
-              }
-            ]
-          },
-          "revision": "1.1.0"
-        },
-        {
-          "apworld_max": null,
-          "apworld_min": null,
           "content_id": "2ac8e63262c9d27f6ca6f0a4a57a2d967f0a84426ce2b3c8718604c705a4cda4",
           "descriptor_schema": null,
           "evidence": {
@@ -5249,7 +5565,57 @@
               }
             ]
           },
-          "revision": "2.0.0"
+          "revision": "2.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 27
+          }
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "e252a72437d54041fc66af9400a34b6e8a766834c3d3c441c06bf22cb9813933",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "54394b44",
+              "vrm": "6ab1d083"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "c09b56940f31f342e006c7c40b81dfbe33453edafc4274d74f360c0717bd0fa6",
+              "size": 641788
+            },
+            "vrm": {
+              "sha256": "cb9467b60920a326043d375e1531914280550a3a3f0a604ecc777bea59e40250",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "54394b44",
+                "download_id": 647,
+                "kind": "lev"
+              },
+              {
+                "crc32": "6ab1d083",
+                "download_id": 648,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.1.0-time-trial"
         }
       ],
       "shipped_in": null,
@@ -5582,7 +5948,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 21
+          }
         }
       ],
       "shipped_in": null,
@@ -5745,6 +6115,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "6763abec27f0aca23c6687a2dfb7db92f9f2a9bafd1db7d4741d9aa0e580d22b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "3d0771501ed2f552e3bd7bd482afe18f3da3ec8e1124f7d8d31cea88b0506bdb",
+              "size": 805084
+            },
+            "vrm": {
+              "sha256": "a6cbac5ed37ad6a2bce760554d644275e3482c370350e81f067b132f208af895",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "NHanced_Holiday_Hills_v1.1"
         }
       ],
       "shipped_in": null,
@@ -6064,7 +6461,11 @@
               }
             ]
           },
-          "revision": "1.3.0-full"
+          "revision": "1.3.0-full",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 25
+          }
         }
       ],
       "shipped_in": null,
@@ -6151,6 +6552,46 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5ace80c740eac28d9e86932628b4154ee9b5d7405a776081c29e6322f6fc17ed",
+          "descriptor_schema": null,
+          "evidence": {
+            "hashed_on": "2026-12-01",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "verified St Patrick Adventure slot 135 pack and PB mode survey"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ac968f6ce814ecbe67a7efd6e926f4fa7c59803c56e8f05a194156962ec0f906",
+              "size": 810184
+            },
+            "vrm": {
+              "sha256": "73095c1261541884f9046104134c5c0ff2d95b917cfd847cad2cef687b138e0f",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "time_trial"
+          ],
+          "provenance": {
+            "xdelta": {
+              "base_disc_sha256": "f780bf2331476aabfc00772fa758b12dd95ebfbc907968132cbd3cdd4e2c07c0",
+              "bigfile_index": 135,
+              "cutter_version": 1,
+              "patch_sha256": "748a18082ca0dbc6ff31321e7a75bfa58c3afac80102363fb1385b32e50196df"
+            }
+          },
+          "revision": "1.0.0-st-patrick-slot-135",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 28
+          }
         }
       ],
       "shipped_in": null,
@@ -6283,6 +6724,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "f9840be91a34203bbd2065ebd9fa61f5fe3fe6ba43ad9776246090b0a4e6c657",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "7cda63eab37c83a36582922a53f97ab7aa8b0d659b693d115493879aa9f48fea",
+              "size": 897696
+            },
+            "vrm": {
+              "sha256": "6841f5ef38fd95795a7270e757ef101f38f800f574d3b66aa760e5e916d8a325",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "nhanced_collection_1"
         }
       ],
       "shipped_in": null,
@@ -6781,6 +7249,60 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "9b5aeebbd4eaf8cd98fa223117b365a1e7335246af7a4d819f6f61318c93787e",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "e3a7f584367a7cca6358f1c5e934433df191836aecbdde9b5099bfbe2bd4487c",
+              "size": 301400
+            },
+            "vrm": {
+              "sha256": "95ed5e347b2d8d677baf833f70c41e359f88c5c3b3ffd5bf5b912eec0c97c1ba",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr_rebuild_283_29"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "54ab394dbf1f5ae6d33da66a9b4a6cdeffdd1d3078bf8e2b435cd0cd7b289140",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "dd94b7300264ec992ac3c9dcf51ee4ca8e3f827d38021ecfe756ea731dc0788a",
+              "size": 561788
+            },
+            "vrm": {
+              "sha256": "f56e0db876a256ddf19aa1b6ac23a03d2f00ad1281b551b4e8bb97f8ebc7f8a6",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "MushroomCup"
         }
       ],
       "shipped_in": null,
@@ -7022,24 +7544,58 @@
           "provenance": {
             "saphi_downloads": [
               {
-                "crc32": "00a0277a",
-                "download_id": 709,
-                "kind": "vrm"
-              },
+                "crc32": "a36bca04",
+                "download_id": 394,
+                "kind": "sca"
+              }
+            ]
+          },
+          "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "d4c06dbb55ae0fb0d40553a132af985656756f615dbaa4a69c8e6315ed2cfa90",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "ab8e83ce",
+              "vrm": "00a0277a"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "d1b54abf41ca68a407373d191dbebd08fe36088a8dc141c754fca9df1c1deb8f",
+              "size": 2322976
+            },
+            "vrm": {
+              "sha256": "4545393b03c86995e9c7fd6c4dfa230e647d70c8def72dbbaa802da0268275ef",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "relic_race",
+            "ring_rally"
+          ],
+          "provenance": {
+            "saphi_downloads": [
               {
                 "crc32": "ab8e83ce",
                 "download_id": 708,
                 "kind": "lev"
               },
               {
-                "crc32": "5bdde07d",
-                "download_id": 151,
+                "crc32": "00a0277a",
+                "download_id": 709,
                 "kind": "vrm"
-              },
-              {
-                "crc32": "b987d14b",
-                "download_id": 150,
-                "kind": "lev"
               }
             ]
           },
@@ -7048,22 +7604,48 @@
         {
           "apworld_max": null,
           "apworld_min": null,
-          "content_id": null,
+          "content_id": "a8cefc8a029c9bd18c55eba5d96b3981ae2421c65efc9e1539a73633de9f6675",
           "descriptor_schema": null,
-          "evidence": {},
-          "files": {},
-          "hash_state": "pending",
-          "modes": [],
+          "evidence": {
+            "crc32": {
+              "lev": "b987d14b",
+              "vrm": "5bdde07d"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a4bfafc6e1be30ff29d439a23e6c9427278e50aedfe7b767fca49fd8665eb859",
+              "size": 2225788
+            },
+            "vrm": {
+              "sha256": "5ad103efe40d44d91216ff9d8034870df59a090e3edbd09c830690f555fbc239",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
           "provenance": {
             "saphi_downloads": [
               {
-                "crc32": "a36bca04",
-                "download_id": 394,
-                "kind": "sca"
+                "crc32": "b987d14b",
+                "download_id": 150,
+                "kind": "lev"
+              },
+              {
+                "crc32": "5bdde07d",
+                "download_id": 151,
+                "kind": "vrm"
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.1.0-time-trial"
         }
       ],
       "shipped_in": null,
@@ -7225,7 +7807,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
+          }
         },
         {
           "apworld_max": null,
@@ -7367,7 +7953,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 24
+          }
         },
         {
           "apworld_max": null,
@@ -7533,7 +8123,57 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "partial",
+            "count": 4
+          }
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "bebf9a6a2740a09571b3b213c315f6fe9f8f3e66322c1f2a669f74b7a3589982",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "5f848788",
+              "vrm": "88007ed7"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "7ddbd88c8988202c79ec38d6399ff2b82090ef0003f4c872000f38a290c2094c",
+              "size": 1597364
+            },
+            "vrm": {
+              "sha256": "fa1393b52210617661b3d35facedfaf06b8343610785351ddfa0193fcb134b36",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "5f848788",
+                "download_id": 931,
+                "kind": "lev"
+              },
+              {
+                "crc32": "88007ed7",
+                "download_id": 932,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.2.0"
         }
       ],
       "shipped_in": null,
@@ -7792,6 +8432,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "29f5338d0e5de892c7a04b2375cbe18111bcdaec56cee34d37a09835ba4d1dda",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "f6a4b3cd7b145fb82114b56246d32bb396d8ac1a0b21520e47f594aa3f72516b",
+              "size": 536780
+            },
+            "vrm": {
+              "sha256": "38cf47018eaf0df249377aaeb8587a048c19222892b089d77a27fae20ae5dd9e",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Papus_SG_TempleV2"
         }
       ],
       "shipped_in": null,
@@ -8193,7 +8860,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
+          }
         }
       ],
       "shipped_in": null,
@@ -8283,7 +8954,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 42
+          }
         }
       ],
       "shipped_in": null,
@@ -8576,7 +9251,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 20
+          }
         }
       ],
       "shipped_in": null,
@@ -8709,6 +9388,55 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "f6736bc3326cab7ca3d333f92836a0a6f504fa3963018a485cd90be26954d02a",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "895314c4",
+              "vrm": "6c5b60bf"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ffcb9ef0e74c34186704e0d0980a71f619448eff6c4beb41a823b46e86b8843a",
+              "size": 1225428
+            },
+            "vrm": {
+              "sha256": "09a12399aae2b1a641e08f37ce89d3e381066488ec14143289e49cd38b9ba747",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "relic_race",
+            "ring_rally"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "895314c4",
+                "download_id": 1299,
+                "kind": "lev"
+              },
+              {
+                "crc32": "6c5b60bf",
+                "download_id": 1300,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.1.1"
         }
       ],
       "shipped_in": null,
@@ -9193,7 +9921,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 34
+          }
         }
       ],
       "shipped_in": null,
@@ -9274,41 +10006,6 @@
         {
           "apworld_max": null,
           "apworld_min": null,
-          "content_id": null,
-          "descriptor_schema": null,
-          "evidence": {},
-          "files": {},
-          "hash_state": "pending",
-          "modes": [],
-          "provenance": {
-            "saphi_downloads": [
-              {
-                "crc32": "6d619225",
-                "download_id": 724,
-                "kind": "vrm"
-              },
-              {
-                "crc32": "27c22512",
-                "download_id": 723,
-                "kind": "lev"
-              },
-              {
-                "crc32": "b53df371",
-                "download_id": 718,
-                "kind": "vrm"
-              },
-              {
-                "crc32": "d1d61e8c",
-                "download_id": 717,
-                "kind": "lev"
-              }
-            ]
-          },
-          "revision": "1.2.4"
-        },
-        {
-          "apworld_max": null,
-          "apworld_min": null,
           "content_id": "cfaf92794436435bce1b54a2af7eee408bbec3d89f37d3809f52b3793adc6c3e",
           "descriptor_schema": null,
           "evidence": {
@@ -9351,6 +10048,100 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "0b12eeb2c37a3840d6811bc655975c57c93fc695d2f8bb9d58c6c84695fa9e89",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "d1d61e8c",
+              "vrm": "b53df371"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "c6a3f63d190e3e52ba6b0dcf0bff2daff01b9abfed270cd029eaa878617d849b",
+              "size": 1757892
+            },
+            "vrm": {
+              "sha256": "7369e75489086a708115037c3b0f398eacfe0d99bc56e3eb91edb7b09966d22a",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "ring_rally"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "d1d61e8c",
+                "download_id": 717,
+                "kind": "lev"
+              },
+              {
+                "crc32": "b53df371",
+                "download_id": 718,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.2.4"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "7c74efaab245362c74dd6fe36bae7438234c658f34bce7b3aa056e8f75f21981",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "27c22512",
+              "vrm": "6d619225"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "e9dd31ad94bc2d3e3ddc933f8703900810e13dd35a130dba08f2997197ee55c0",
+              "size": 1779312
+            },
+            "vrm": {
+              "sha256": "79eb75d3a15b88ee2de52306e97283ca31a136750d4a95227a231ecac1364c41",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "relic_race"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "27c22512",
+                "download_id": 723,
+                "kind": "lev"
+              },
+              {
+                "crc32": "6d619225",
+                "download_id": 724,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.2.4-relic"
         }
       ],
       "shipped_in": null,
@@ -9516,7 +10307,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 25
+          }
         },
         {
           "apworld_max": null,
@@ -9649,7 +10444,11 @@
               }
             ]
           },
-          "revision": "1.2.0"
+          "revision": "1.2.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 24
+          }
         },
         {
           "apworld_max": null,
@@ -9786,7 +10585,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 41
+          }
         },
         {
           "apworld_max": null,
@@ -10233,7 +11036,11 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -10281,7 +11088,11 @@
               }
             ]
           },
-          "revision": "1.3.0"
+          "revision": "1.3.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         },
         {
           "apworld_max": null,
@@ -10566,6 +11377,60 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "3db8b177e325b79498e9d0ee8f370b99e287c32887b6526ac9d06cccc2c5dcb6",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "67df41b2837a8ad04ee8aff2f88c90a13b55868744c800aeb33071df91eaba76",
+              "size": 906368
+            },
+            "vrm": {
+              "sha256": "f418f91bb374c73cf3b884c32a5cd4663e970db827662c01ff107d4d754b7afd",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Towers Returns"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "fc0f7c09addd747dfffcf5a1228aba898495cab745937a373e353aaa10903dc8",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "lev_verification": "patched or out-of-range pointer target (slot 0x16de08)",
+            "level": "hash-only",
+            "patch_import": "Slot skipped by native importer",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ddd22abae88c77927d2831022c5f431963b8f0ad7d65d7a6df9e4ff3a26bdfe1",
+              "size": 1589144
+            },
+            "vrm": {
+              "sha256": "669d5e448ff3b75f63966949005660a3344e2bfe0c66154440d67fdafcf78e81",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [],
+          "provenance": {},
+          "revision": "Towers Bots"
         }
       ],
       "shipped_in": null,
@@ -10698,6 +11563,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "24fb40d9ed1f5f4467d1842ef459424567124c89ad5ea2d9fd638d31190564b5",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a06325c25166bf8864602fd14dd73b30c1c06421ff5daa3f70b1c4124d8e1c9d",
+              "size": 576300
+            },
+            "vrm": {
+              "sha256": "45e87114adb046c54c3760ddc2ef4510a7d3ebfbd4626447382a72655bc1b16e",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "nhanced_collection_1"
         }
       ],
       "shipped_in": null,
@@ -10777,7 +11669,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 36
+          }
         },
         {
           "apworld_max": null,
@@ -11014,6 +11910,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "c3517954036794e276703fb05e21b48dad33f677e614431cfa63de1add3ae66b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "68f05e7e0e0b9a3ad0d3d6100c7dd493664a8e5e10bdaab30b9299b7e209c3d3",
+              "size": 900404
+            },
+            "vrm": {
+              "sha256": "19e4324791fbfc9c95efcf0498c1285b9261e3e5cb38abb36559563a6af5f305",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "nhanced_collection_1"
         }
       ],
       "shipped_in": null,
@@ -11100,6 +12023,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "fd37c4e4593e3da19d2be38e07cf6d29e30d1cf8ee42ab3f8e26ce69d6ad46f1",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "0b17903b5dea2de8a7a9e357cb7abd8abda7d8a3b4f00f5f7e429fe789cb1a97",
+              "size": 313604
+            },
+            "vrm": {
+              "sha256": "d41472041a06e924541e5f4bd66aedfab42ec4021cf69867a5969264ac86dc04",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr_rebuild_283_29"
         }
       ],
       "shipped_in": null,
@@ -11282,6 +12232,33 @@
             ]
           },
           "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5671e6c57fbfb1018a7ccf97050659091609c38e49b534b98ac92981cd40c500",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "eb3f8613bdfc32919117a49ac557dc53fca1bfe4749a48d2c00fdbfcf51642c6",
+              "size": 992712
+            },
+            "vrm": {
+              "sha256": "b0449d2654ab8079768a78aa654c2dfec3c35c1dc4800d24a007d152ba74a200",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "HWtimetrial"
         }
       ],
       "shipped_in": null,
@@ -11361,7 +12338,11 @@
               }
             ]
           },
-          "revision": "1.1.0"
+          "revision": "1.1.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 30
+          }
         },
         {
           "apworld_max": null,
@@ -11421,7 +12402,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "partial",
+            "count": 1
+          }
         }
       ],
       "shipped_in": null,
@@ -11769,6 +12754,33 @@
             "time_trial"
           ],
           "revision": "LRG2Pancho"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "8741e5075f22206b0c99735134520a5b8c5d93dbf2f92379d6b52487bf1c5ec8",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "736982024dc32b02d1813d724acd7d7fca36a2cbd639b93d895309ae1795d4c6",
+              "size": 315032
+            },
+            "vrm": {
+              "sha256": "e403d7b8c42268eeeb43cb3ad75a32127d90d71d378c7c4de65444e45391620a",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_Custom_Collection1"
         }
       ],
       "shipped_in": null,
@@ -11846,7 +12858,11 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 38
+          }
         }
       ],
       "shipped_in": null,
@@ -11856,15 +12872,48 @@
     {
       "ap_name": null,
       "block_index": null,
-      "credits": [],
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
       "display_title": "LEGO Alien Rally Asteroid",
       "links": {},
       "maps_to": null,
       "mint_status": "mint",
       "provenance": {},
-      "revisions": [],
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "979feda86e7dd8d92c693c51f6c9de27f0cd1be5f0844bab95620d296e6fa2b7",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "68ecd1c3b9bfd16c92d44f3d612ca2643c968eaa2768d929a9d7d359dda59975",
+              "size": 1309444
+            },
+            "vrm": {
+              "sha256": "a5aabb1d702a9675bcc3d54b5a15a3fe3546dbfa052e5b5615b038416289f556",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Basil_Bat_Lord_Cup"
+        }
+      ],
       "shipped_in": null,
-      "state": "source-unavailable",
+      "state": "approved",
       "track_key": "lego-alien-rally-asteroid"
     },
     {
@@ -11950,7 +12999,11 @@
               }
             ]
           },
-          "revision": "1.0.3"
+          "revision": "1.0.3",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 26
+          }
         },
         {
           "apworld_max": null,
@@ -11997,6 +13050,100 @@
             ]
           },
           "revision": "1.0.2"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "55d8c0258b49783f56795aec73fd83ceaa3e764939ad5d202fe160c56a59b7cf",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "b11ac493",
+              "vrm": "055619c1"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "52f446ecde445dcd686afa7ae946349175902ac169399d7c33bf0c568a669e9a",
+              "size": 1574468
+            },
+            "vrm": {
+              "sha256": "b1d341511428420d99c414a19f4c6460d0b6aa2a9e7f1f907ce15116780d49c8",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "b11ac493",
+                "download_id": 928,
+                "kind": "lev"
+              },
+              {
+                "crc32": "055619c1",
+                "download_id": 929,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "d9377dd1f0b7783e1fce75bcd5e2638c144c5834b93150b081cfefa65b58a321",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "10447da5",
+              "vrm": "54b7d252"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "b359dde497b08418e99d304bf1b13144515463d22bce92391168f3906b32c0da",
+              "size": 1559248
+            },
+            "vrm": {
+              "sha256": "b6bea0968ff76fbc7a3fcff70de2829142aa7f5759e3b78d42ef018e7fa5bb6e",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "relic_race"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "10447da5",
+                "download_id": 933,
+                "kind": "lev"
+              },
+              {
+                "crc32": "54b7d252",
+                "download_id": 934,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.0.1"
         }
       ],
       "shipped_in": null,
@@ -12074,26 +13221,3838 @@
               }
             ]
           },
-          "revision": "1.0.0"
+          "revision": "1.0.0",
+          "custom_ap_boxes": {
+            "kind": "layout",
+            "count": 48
+          }
         }
       ],
       "shipped_in": null,
       "state": "named",
       "track_key": "acropolis"
+    },
+    {
+      "ap_name": "Hellenic Hijinx",
+      "block_index": 92,
+      "credits": [
+        {
+          "name": "Late_One",
+          "role": "track"
+        }
+      ],
+      "display_title": "Hellenic Hijinx",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {
+        "saphi": {
+          "category": "community",
+          "track_id": 124,
+          "url": "https://www.projectsaphi.com/tracks/124"
+        }
+      },
+      "review": {
+        "reviewed_at": null,
+        "superseded_by": null
+      },
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "3f87e5b64b25c757c7388980bbbb01478e6663059f8241904a06918f7589b12c",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "813781fc",
+              "vrm": "0de42dd5"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ad2a1085529153866fa11e182f9517f4c1d9848a65c0ce27ab32dd1c7f0869b9",
+              "size": 1634060
+            },
+            "vrm": {
+              "sha256": "f751a73c6da278e1b7a0f6d8ba9034342b165f55fbad46bed1253079e66e7904",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "relic_race",
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "813781fc",
+                "download_id": 914,
+                "kind": "lev"
+              },
+              {
+                "crc32": "0de42dd5",
+                "download_id": 915,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "2.0.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "d4cbb9f0fa2832cb586a411c3b2f9f54aef6b1247e46e0be44c156e432ca4e3b",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "8150c9aa",
+              "vrm": "bf0453b7"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "428e72224f2cb60881f3aafaa172faf737fdb59addde765461c07f941b43da55",
+              "size": 1688020
+            },
+            "vrm": {
+              "sha256": "2bd30e045ed1a7c0fcdee4010d0e9109c556f58df66483ba0ed4f2d3c534b410",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "relic_race",
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "8150c9aa",
+                "download_id": 917,
+                "kind": "lev"
+              },
+              {
+                "crc32": "bf0453b7",
+                "download_id": 918,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "2.0.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "named",
+      "track_key": "hellenic-hijinx"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Papu_persia",
+          "role": "track"
+        }
+      ],
+      "display_title": "Papu Cave 2",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {
+        "saphi": {
+          "category": "community",
+          "track_id": 127,
+          "url": "https://www.projectsaphi.com/tracks/127"
+        }
+      },
+      "review": {
+        "reviewed_at": null,
+        "superseded_by": null
+      },
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "d693bb70be1ec4c7ec464030d9bf9c562cd7650574b3d03eea3fbdf7c2ada131",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "351acf32",
+              "vrm": "afc6cb0d"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "6b791f51bf4ee81dbed041690b0380b53fecfba7cade3b2376314c3849bd5f22",
+              "size": 2442760
+            },
+            "vrm": {
+              "sha256": "09f0cbf1867968a0385ea7574dad6a59ecbcafafc55e08a1e017a9bdf39bb715",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "351acf32",
+                "download_id": 946,
+                "kind": "lev"
+              },
+              {
+                "crc32": "afc6cb0d",
+                "download_id": 947,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.0.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "papu-cave-2"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "Arcade",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {
+        "saphi": {
+          "category": "community",
+          "track_id": 134,
+          "url": "https://www.projectsaphi.com/tracks/134"
+        }
+      },
+      "review": {
+        "reviewed_at": null,
+        "superseded_by": null
+      },
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5762d1fa3483e8e6174e16ce31f5a0aba0f35b2c779479bf6e43f5063c2d6704",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "9eeaffc8",
+              "vrm": "4adb5ff1"
+            },
+            "hashed_on": "2026-11-30",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "Project Saphi download"
+          },
+          "files": {
+            "lev": {
+              "sha256": "d8ba6ec4e96c6febb11aaf2814d12e23be69af0ef0b473874d2c22195b573c8a",
+              "size": 386728
+            },
+            "vrm": {
+              "sha256": "0e57258141dc8e1ba065af4b738d481d918ddb86faecfcc520813f2a60a7a8bd",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "crystal_challenge"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "9eeaffc8",
+                "download_id": 1275,
+                "kind": "lev"
+              },
+              {
+                "crc32": "4adb5ff1",
+                "download_id": 1276,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.0.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "arcade"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        },
+        {
+          "name": "MisterM",
+          "role": "track"
+        }
+      ],
+      "display_title": "Haunted Woods",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "462fc6d6d888cf418188b22c94da1d89fb44d53084b76f6456810035b1d66307",
+          "descriptor_schema": null,
+          "evidence": {
+            "arcade_headless": "Seven AI racers finished three laps",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "6e797b1645d3c85db4e059eed8929b1eb1affa98a73b52352a30ba367aabfbd6",
+              "size": 699348
+            },
+            "vrm": {
+              "sha256": "2c080806e90cd18c28733018c60b704f4effc6941cb4ed3ccc82cb87e0ccf9a8",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "HWbots"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "ff4f6c6b36e82f11a7723a93b7ab6ece25242607058513ca5397ff756f38a0f0",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "b7dc54940f847e452a91f6582434985a719b1a3e6f4cedb66231e3dd5941c89d",
+              "size": 687136
+            },
+            "vrm": {
+              "sha256": "2c080806e90cd18c28733018c60b704f4effc6941cb4ed3ccc82cb87e0ccf9a8",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "HWtimetrial"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "haunted-woods"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Mnesiq",
+          "role": "track"
+        }
+      ],
+      "display_title": "Ancient Dunes",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "a3ffe892cbec750a433f0edc94c5f67b110b5116cb678718519e3fbd41fca388",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "57a46af33dc062aa43cf19841060aa9c1d83493b5496449d295ed6029c32b371",
+              "size": 542376
+            },
+            "vrm": {
+              "sha256": "7fd4c99f23609e31987eb1344ab14281d159503e6f33dc52aa73e2fa54bd0be8",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Ancient_Dunes_v6"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "ancient-dunes"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Alenex",
+          "role": "track"
+        }
+      ],
+      "display_title": "Backrooms A",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "6f3b0956ed48e57bc89c0ef97589bdaeb92c168fec7ec85202bd30a0ada3da03",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ce51a7fadd70892741baadbda43e00be832b855143f46f8bb15a0d16a51af43d",
+              "size": 633432
+            },
+            "vrm": {
+              "sha256": "b6cce1f56dc64af8e13095f1b342ee912e4659a40a2d2c5527b1ed9430c17a84",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Backrooms_A"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "backrooms-a"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Stingray",
+          "role": "track"
+        }
+      ],
+      "display_title": "Badgey Lighthouse",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "0c04f368ee625f1144e43cb149cc5542e15a182af803fc7e49a576bf48e716f4",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "468325ceada61d15d463db741263fd73e3374e10e753aa885198d68a69addf5a",
+              "size": 301772
+            },
+            "vrm": {
+              "sha256": "ced7bfc4118ecee4eea3f67982f6391f39d3d1e497c3b25035ce528a0b031165",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Badgey_Lighthouse"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "badgey-lighthouse"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Anfrost",
+          "role": "track"
+        }
+      ],
+      "display_title": "Barin Ruins N-Gage",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "0a213695ea5b86c2ae7f8b1da25f98fcb0952fe6f5c5dafd147c978a9d3f74f6",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a5440b0645947ebded7e1c9ff9e417c7c7571cf6c687fe97e87ea407aeeaf6d3",
+              "size": 819948
+            },
+            "vrm": {
+              "sha256": "857fc8ec6972b250d3751affe13f6cd553dfcebea86923714a3fe43cadcdeb82",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "barin_ruins_n_gage_beta2"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "n-gage-barin-ruins"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Hiden",
+          "role": "track"
+        }
+      ],
+      "display_title": "Boneyard Run",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "8245a99631179a42a673d61f481ba62d5febb09aae70fc2b0781d6f08c032a08",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "34a54f7529636e16108c0cc8714fbb84d8d224101e1618ff146bc82402e3e6fb",
+              "size": 965996
+            },
+            "vrm": {
+              "sha256": "1309e2a9288a7287ea72f70c8eb0c1013b0f381f004d0cceef6c7348a1533b73",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "BoneYard-RunV1.0.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "boneyard-run"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "LittleBigHamm",
+          "role": "track"
+        }
+      ],
+      "display_title": "Bowser's Air Fleet",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "a273620fff62dc2f270ece5793674f0a0b37d77002bb0d7e14e83992ae1cb8c8",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "c00f5f2cc258956962ad1bc754caf2db9dba89054a315616c6a930d1654f3743",
+              "size": 409620
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Bowsers_Air_Fleet"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "bowser-s-air-fleet"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "MisterM",
+          "role": "track"
+        }
+      ],
+      "display_title": "Castle Route",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "1c1e4f0cc4b2b58b0c37a933d7613a7346c22385a664cbef40f82a5068e958a0",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "8640fc894265bee2ab6c40b42b830a89a1ce5144e76a8a4bb6111519121f521b",
+              "size": 580684
+            },
+            "vrm": {
+              "sha256": "64eb2cfb7d8b2d6a8d4b3211606c812f81c52a31a8205a6bab79ee9205ccd0be",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Castle_Route"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "castle-route"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Justin Zimmermann",
+          "role": "track"
+        }
+      ],
+      "display_title": "Coral Causeway",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "cea5c9ed52a95d341a95111aae8d1b12f4e360529f3a34a8dcf02888dc7f81cd",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "95a0760999ddd21594f6ffee69b9051ea5f80c3d1410ec51db660c9c2c6d4e5a",
+              "size": 1352328
+            },
+            "vrm": {
+              "sha256": "e9943f76803f276161e12966408b6c68ae414ab236b3e7e5bbb57f4dfe797bc0",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "coral_causeway"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "coral-causeway"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "EarlGrey",
+          "role": "track"
+        }
+      ],
+      "display_title": "Crow Forest",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "80e0002edb0839554294c0f4abda9e7e9565ecdf0402de5e329775701c13ba46",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "9679e0bf6d0cc085cec8f706a1b1e0f0c2feda6515650cb55069595e3fdab3dc",
+              "size": 1162804
+            },
+            "vrm": {
+              "sha256": "69da3d23e2e7c6c4442553732161056ec6bd8c122e663f4d9bb97f6daee672a3",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "3.0 Day"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "78ca70141c38e6661ea5143369617f87bf6cee4438552b730e946801aa08fa99",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "c6ecfe1096d63e1d518004d353a596f615f0bda86b56a44509a406212b6270d6",
+              "size": 1156356
+            },
+            "vrm": {
+              "sha256": "3fbea179b4cef0f7d22e796cbbd6123769584b37f928cfaf7423224933b9f561",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "3.0 Sunset"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "2c0d51ebdb97d2f73dea9385ea3a77cee7eea449cc641baec160b8e631d33f23",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "1f431d47add757c14145d6e40d1f5a6ca23fa9e813bc4887022cc5229ae167da",
+              "size": 656712
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Millennium_Park_v1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "crow-forest"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Metal Star",
+          "role": "track"
+        }
+      ],
+      "display_title": "DKR Crescent Island",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "2bc8da1d14b86188ab11c4f6229b4ce4cc30ef404f3ef4e64e8b29e5283d6aa2",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "aea1e448c9ce709cf392849597a0d4c2a2c0bbe8aa58d8c99a67b63a3b4b3210",
+              "size": 399948
+            },
+            "vrm": {
+              "sha256": "5a995f34219fa7c42307b7c9f4c17cb68a8c920ebaadb4cd8fd7d3530a84bcc3",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "DKRCrescentIslandV1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "dkr-crescent-island"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "DKR Fossil Canyon",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "721a82ca754f8c7d34a780a1e12d8c4d724d5b19872096bbf5bd397c20279c34",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a22c7c51a34075e21a609e70a1e14fc9dc8c590b7b8bde561ed6fc3d63871110",
+              "size": 299568
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_PS1_DKR_Fossil_Canyon"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "dkr-fossil-canyon"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "DKR Jungle Falls",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "894b9debf16db23fdc5f28b078c75a12a0d112bb2dfa2b9593b2d803ef3429d9",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "6117157c072591538472176453a419de174a3a918a2ef4170103abbc53b7468f",
+              "size": 316928
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_DKR_Jungle_Falls"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "dkr-jungle-falls"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Metal Star",
+          "role": "track"
+        }
+      ],
+      "display_title": "DKR Spacedust Alley",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "abe755de51f9df3bd648d52b6179c4c5af276374a47256e77cd5d726bf240c04",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "e7354304e26d0587ce4cfa16210d46f06e2dca5dec7b4b500876aa8baf17f1ac",
+              "size": 859036
+            },
+            "vrm": {
+              "sha256": "016638d0dcfc4a78597e6a90082ee1e1393d49fe4b1a684fd78be85a3895ca1f",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "1.0 / 1.2"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "dkr-spacedust-alley"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "EarlGrey",
+          "role": "track"
+        }
+      ],
+      "display_title": "DS Delfino Square",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "651cfe31d2654d2c76ae430d66274f06b52039be69cba17e0c7ae746086b2761",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "6889c38b83047c91c1841be052349bb6c152d025429081950b7e03a574a1fa0e",
+              "size": 937236
+            },
+            "vrm": {
+              "sha256": "a03cf1a121fba9a8114fa403531313aa6501ac976c797142dc820356c7c2b647",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Delfino_Square"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "ds-delfino-square"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "EarlGrey",
+          "role": "track"
+        }
+      ],
+      "display_title": "DS Desert Hills",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "3e2a9aadd919bfc5d9d1eada7472312f99883822cdd92dbdf9e2dca2af4b4a88",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "26a9b7a7e7722790c73f99c0d191b8e28ade418f4dcf61e6115d39de79721617",
+              "size": 747492
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Desert_Hills"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "30830e73250654e12771b728a7d8de7eb548f81df2a3561ab9ba3252bd0bf403",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "cd9989c792314e9ef03dd9b51a17d6359de47c4443275144f6a407e0f5edbf0e",
+              "size": 566344
+            },
+            "vrm": {
+              "sha256": "4ae7321239c4c00a3b0b54292515215008602dd4345df86764724308fbbc64bc",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Desert_Hills_V2.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "ds-desert-hills"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "Disney's Hawaii",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "d9554ef896f8cc436c0eade1a3a6229e3f2164e1b9d6e0842dcb972e28d87c1c",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "8d66ee8d5eee807f3065c9d10a6a8d08014a6a047410fb57e3a36ce49ab5a29c",
+              "size": 355128
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_PS1_TrackROM"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "disneys-hawaii"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "robthefryman",
+          "role": "track"
+        }
+      ],
+      "display_title": "Figure Ate Fries",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "9f1ed406b2ca9caef17e724930405e0cfd5bf3cd658a11208e3a33d0dd043f2d",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "768b254f1e7384f0d31cc57c51acdcce33875245a731a72dadbfc4541c4dfed8",
+              "size": 103948
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_FigureAteFries_v2.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "figure-ate-fries"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "robthefryman",
+          "role": "track"
+        }
+      ],
+      "display_title": "GCN Baby Park",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "1175fbce54422c76842e96afa0a799207ff9304793b3a09ee43a0352158a5cd1",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "patch_import": "Unsupported patch compression",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "62cb83d0ab31cb4794e27b854850fa41ff463b0ad2fcc2fab88cbf999a5e5c92",
+              "size": 593700
+            },
+            "vrm": {
+              "sha256": "5e5323e2986fa4214f95480a3d7a6441453a7b152795435c6b0ede68cc0690cd",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_MKDDBabyPark_v2.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "gcn-baby-park"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "TNT",
+          "role": "track"
+        }
+      ],
+      "display_title": "High Risk",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "23af39a58888ecfcf311157f29cc6e67cc4f52e9c58211a8508a31a0aae378a4",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "f8ee3f41ecfcd05dbc0fb99ae1fccdc16a8ed50fe2402dac3c3989b0d61b2ee8",
+              "size": 498972
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "TNT_PS1_TrackROM"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5ea4abd8cba6852a7acf9b6d51ed051f770088f115c488048620d880f8a8c942",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "bb135125160b6a3aa5ca09e9818189e4397e13c6a653ecc7fff43977d2667d04",
+              "size": 994056
+            },
+            "vrm": {
+              "sha256": "c7a13b81b73d17a9aa89833e3c7656de61ebbf61ce9fffff8adf70fe4a40ce4d",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "TNT_PS1_TrackROM_282_29"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "high-risk"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Papu_persia",
+          "role": "track"
+        },
+        {
+          "name": "Late_One",
+          "role": "track"
+        }
+      ],
+      "display_title": "Hyrcanian Forest",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "ba5cf2b9bdb3cc2cf3da8843393ebd9827617be64e20a1c3287b97acdc01f722",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "lev_verification": "checkpoint chain does not cycle",
+            "level": "hash-only",
+            "patch_import": "Slot skipped by native importer",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "5563d3dd6ded20ef94ad86b5179f87e8df81efa5964e51ee8e6c2845ff2ba1fe",
+              "size": 1926580
+            },
+            "vrm": {
+              "sha256": "f6166245996553277609049dd978d0f5818225855571db57f74026e3f51d4396",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [],
+          "provenance": {},
+          "revision": "HyrcanianForest"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "hyrcanian-forest"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Alenex",
+          "role": "track"
+        }
+      ],
+      "display_title": "Karting Maruggio",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "8b35dc8a592b1ed905846a76eeed50d211e7d419ad7b4da681e671e9af6e148e",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "5c660b47071838a095806b3b911941be49619ac9ddffe3095264ac58fc5570ea",
+              "size": 1102684
+            },
+            "vrm": {
+              "sha256": "a347a875ebb986f20fd16b5cb341a40b7da911c906bbb1c580807b336e806db1",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Karting_Maruggio"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "karting-maruggio"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Knightmare-athon",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "acbfdb2ef03508df2391e44f59597aa872efed6a7d6b0bd666ef91f8bd0ce9ed",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "10f338c2f51f445ddb444dfb02e9780982a327478a6d305e77a02fd431969eda",
+              "size": 942200
+            },
+            "vrm": {
+              "sha256": "3d4c04bef03599ce293caf9aafd5af9c5e08ba1038a428caaffcc4fd3606faef",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Basil_Bat_Lord_Cup"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-knightmare-athon"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Pirate Skull Pass",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "7af1440677da8cfc7eaef3a572c9a5223a6e64c1494e37397e05605965ed28e4",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "1f5cb4dc5317fead061c0708e3af9a6a552dd0b27227850c66855e3d64ef8af7",
+              "size": 1323832
+            },
+            "vrm": {
+              "sha256": "cdbbb231ca606b537001e13534c8c025af3ceef5bdb1518e0172ad5a98b5f30a",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Basil_Bat_Lord_Cup"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-pirate-skull-pass"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Adventure Temple Trail",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "50ed227d1e2f92e215e8754d68293b6229203e571bb8ce005c116224d74a81e8",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "2ce9259ed0df2681c6efead7c023b7747441a36b377250202eebc09e7e380f75",
+              "size": 1135144
+            },
+            "vrm": {
+              "sha256": "f03fec302a8e5cc43b16a6ceca0351b7ce3b326be596e5669825ffded77d5b07",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Basil_Bat_Lord_Cup"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-adventure-temple-trail"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Imperial Grand Prix",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "97aec1db48740fd8ad95f144c8f93037ac589497d779c7e835ab788e245ed2f6",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a3a255f1451449aefdb7a593acf24ff686556491c66ec6b25bb72d6564a56688",
+              "size": 1571000
+            },
+            "vrm": {
+              "sha256": "7a23f59c20f5462e892a2a016080820e5aee7c2bffb99e88e8f12f70d4ca437c",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-imperial-grand-prix"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Dark Forest Dash",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5e6edde6de268f4c06aff69ffed2b0e16d8d25c1ec83ac227bad4e77077b53e5",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "8b2af4f2030567d0690c2ecde8838d282671ee7720923218e310e5b99367d047",
+              "size": 1404864
+            },
+            "vrm": {
+              "sha256": "e84515bd6fded7d9ec465f4fc3b07b9e994af13173e9fa77f257a469946753bb",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-dark-forest-dash"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Magma Moon Marathon",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "82ecd4ba1238855306946546dc7eb852e0020a8c36d707ff715eec446f001a07",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "f64f03a4b23d03bb5eb0e684105baed7a5fba79abea67d66eaeb72f9d980d026",
+              "size": 1196316
+            },
+            "vrm": {
+              "sha256": "f67e46d96c8078fee7a378b47f2f911e8f25203e609afe4f42eed08347c0d161",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-magma-moon-marathon"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Desert Adventure Driveway",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "1a596fa34acbfc5736c8148f579c6d5c37b21626dd0a01e1e1d485373ccbea8b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "0d76cfff4193149111a6ce70a6af50b940ecdd67fc005fc70757572dd06bbdc4",
+              "size": 1094120
+            },
+            "vrm": {
+              "sha256": "623bfefa89345780a4592211b45b5369739cc8b6f5db9c124ce16763cba9d811",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-desert-adventure-driveway"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Rocket Racer Run",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "03c75c9d141267f82b07da1765c3d33c1961a9a01c5a4697ccca03053774201f",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "3b9ca8ae9c5294bb6cd321aa58270c62c4ac02e3467cc1565a7ccc80edb3f3cc",
+              "size": 817876
+            },
+            "vrm": {
+              "sha256": "0afc12aa779d7aa68b1f830a1a7f86efc1fe75053e95e5b17d3a21b3078284f0",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Rocket_Racer_Run"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-rocket-racer-run"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Tribal Island Trial",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "39b2f9e1d3464ed404a85b73ed1477fe39c71536cdc8c9e7594488ca2a7eb17a",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "b0d5a2b78c2b5d7349dafd047dfc3171c18aae7d3ce9a0678fd791f87ca84919",
+              "size": 1236896
+            },
+            "vrm": {
+              "sha256": "f829df4956f07f693c9b560cfb51ddc0d212d15a8e956c7c04099805a2af3ec0",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_King_Kahuka_Cup_V1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-tribal-island-trial"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Royal Knight's Raceway",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "0db4789258337de987b70f8ce2e45551026c3b0912d1c35cc3652b84b176ae84",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "3a7d8065c7a37ff7704df793da418ba8a38aa1e745e1dbb7ddc4b4867b681e15",
+              "size": 926648
+            },
+            "vrm": {
+              "sha256": "9eb9db546ccf2350b3720d42e5a7625ceb099ab28e404acebb0ef5ad5f498115",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_King_Kahuka_Cup_V1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-royal-knights-raceway"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Ice Planet Pathway",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "335bbc54d70f16f772001efded01d0d4ce90439ee0d08d4bbb31691621b3eb9a",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "822f2761146f98d77b3e1fe06ac12696907206282b9346537ba62f89fed188ea",
+              "size": 1269480
+            },
+            "vrm": {
+              "sha256": "daea54586fc5790a6d211baa2f0f8ded1c666875aba65a5476072f69433216d3",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_King_Kahuka_Cup_V1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-ice-planet-pathway"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Street_BB",
+          "role": "track"
+        }
+      ],
+      "display_title": "LEGO Amazon Adventure Alley",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "ce9ac1f9b609d341c6e9ef30d625a1caf5580de9a8d0184eb828efdad9431765",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "c94adf183b02b0625492f57ba6617def315465f80866623531a11eb9208b99a0",
+              "size": 857692
+            },
+            "vrm": {
+              "sha256": "b6b39198bb284e6b32d9b63a4c99a68ce9bd962b7c8af87db140f00aa3758114",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR_King_Kahuka_Cup_V1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lego-amazon-adventure-alley"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lockheart",
+          "role": "track"
+        }
+      ],
+      "display_title": "Lost City",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "2c4d3b389d5b48b5fff9b7e5fd1db903559332320a075255f660e90a41833d76",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a885145b871de4136fdb32dfdbbedba5f144c1e69183e16e076faea735f3bcff",
+              "size": 1232144
+            },
+            "vrm": {
+              "sha256": "5820cbcca5b49970d5a038a60751e332d143d5745da98113333a0accf1a53288",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "LostCity"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "lost-city"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "Meteor Gorge",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "cf60b0dc57e95e297af15f75c76beba9e0309e538e51ea2524d60c8c5965077b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "020890a272351d621588f581d63e60dc55c1c90076e5ea007d21cc61ea28c20a",
+              "size": 683600
+            },
+            "vrm": {
+              "sha256": "f5abdf1c332b1e1dd0f4e412ef6a69eb4d8c50d035d9f8c97ebe5f96484f5a00",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_Meteor_Gorge"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "meteor-gorge"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lockheart",
+          "role": "track"
+        }
+      ],
+      "display_title": "Millennium Park",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "c48f15d1373abed3af88da82b76189b15230a1ee66c15df055110629195ebe49",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "004eceb33f597d8257b324303b188c56bdaa9c0ff1f514e45586ba8cd7613034",
+              "size": 857152
+            },
+            "vrm": {
+              "sha256": "55bb42b498bb506778bfbccb180ce73593f4674e487db0578224753ec1d9e6d5",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Millennium_Park_v1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "millennium-park"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "LittleBigHamm",
+          "role": "track"
+        }
+      ],
+      "display_title": "Ride the Rapids",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "c1d93ec4fc933d231b241258802e98eb9a93b454bf37f60a3244bbec7f21076a",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "1fe3ad51f4d84dd71304ce2ee5ac482263db1ad69b65a3b05bbd7e3509b34715",
+              "size": 494588
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Millennium_Park_v1.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "14dd42460a4e2a6c299836d05d9f6be1d2b9112e7790109ed1f3de27ae71540e",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "0ee8ceb4cc8a47eafb1e50b9d1c515f2553d88c3d991348a0d3575956a4edb0e",
+              "size": 491920
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "RideTheRapids"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "ride-the-rapids"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "Mushroom Valley",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "cb25a9c3e60f6bb4596559cb3d4431863d1549346540193ad179f79529e67a91",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "7d93d86e8fd3b57681b8b15a38ab381c8600192b35d3db8bae1f4f07950f0e4f",
+              "size": 606128
+            },
+            "vrm": {
+              "sha256": "5a6331a5dcb2aaf9337c952c43b4dde2ad03eae4a00b47b933f794a603501435",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_Custom_Collection1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "mushroom-valley"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "N64 Choco Mountain",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "750480fe92df86cc1ea5ca8e5a2fb6b1335e5af59ed7043dbbeb430ded947bb6",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a99481ef3a0995e3a269923a291766dc14d97bf68d1787b0dda60e05beb6f10b",
+              "size": 250860
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_ChocoMountain"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "f2d16e8d690e9bab022707e698aba0496ac6915a236454c6c3371718bb6e95cd",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "5089bf400f9cc5104705d2b85552ddc6950e5038480e4bcbf9ec0bb7c6bda8f0",
+              "size": 250112
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_ChocoMountainV1.5"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "n64-choco-mountain"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Metal Star",
+          "role": "track"
+        }
+      ],
+      "display_title": "N64 DK Jungle Parkway",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5491ff4ba6652134d3640cc6cae4dbb3f0f8a72dca63c991c38d8f86502bf023",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "5c600e583d6cf3787fe15bb7187470458998bbc932aaa439f6a0606e3d54828e",
+              "size": 604492
+            },
+            "vrm": {
+              "sha256": "4c700de8522d5e0ded972a4cf1ef3f6dee78229939c16b392909785441c9eb24",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "N64DKJungleParkway"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "n64-dk-jungle-parkway"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Anfrost",
+          "role": "track"
+        }
+      ],
+      "display_title": "N64 Koopa Troopa Beach",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "7adaa9a3bf67f9ee5b4ca78b220b7f317f955161afc3c553deec50aa272ede81",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "aea72720ce0a26888ea761606fa60774336760756e38cd7900236626ab111dc5",
+              "size": 553168
+            },
+            "vrm": {
+              "sha256": "1adc2977370ddb1c216da5a053d688d4b9d0eaddd7880fd3c85dfef7d1a763bf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Koopa_Troopa_Beach_v1.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "n64-koopa-troopa-beach"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "robthefryman",
+          "role": "track"
+        },
+        {
+          "name": "Anfrost",
+          "role": "track"
+        }
+      ],
+      "display_title": "NF Electron Avenue",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "0ffeb4e7fb66bc4717a62c31f2e0c6d7a6b40f7a97eed0bf8c5cc3319a21beeb",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "5a084774a8da0c2cf7cf2fbd6c3d8ef3a6caa7baf0d2c32cb611bc045cadda43",
+              "size": 1091276
+            },
+            "vrm": {
+              "sha256": "281fff454066ac400642c794f57ccb74c06ebf40acf7ba1dc5f7efe612e0181c",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_NF_Electron_Avenue_v2.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "nf-electron-avenue"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Anfrost",
+          "role": "track"
+        }
+      ],
+      "display_title": "NF Thunderstruck",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "e123cbb56256a9529ecbe898953791b16082d6b0d3bc5b529ed78005cb339fc5",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "8d25db44a569c53613caaff2de225fc1ee7bf6e8e44822004f12f55745b3817f",
+              "size": 3772244
+            },
+            "vrm": {
+              "sha256": "7435e0b7114e017de349f5a9c7a5fd05cb697164b2f03051b4e5f1ff2807481f",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Thunderstruck_NF_v1.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "091eb7455b790609c8c920f3d1fae1772b6422d3aeb25c0e9ffe3e8d107efee7",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "2748dc7b4840ccfcfe6ab9c808afbe442dc97f6d385584189d023004f94ecd67",
+              "size": 1036620
+            },
+            "vrm": {
+              "sha256": "c2dcf79775da44a6ed4af83d43214bc46ccffb9f2e8cbe184b5ac6036e7ce5d3",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ThunderStruck_v2.0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "nf-thunderstruck"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Randomii666",
+          "role": "track"
+        }
+      ],
+      "display_title": "Twilight Tour",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "a06339a420af2f2660dd09bac74e08773deeb8b8c93b3756f4f867343330eb38",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "4d3a8e64dc509c00ee50fde140617b3586c862b8f44d555525ab6f7110b2b516",
+              "size": 1253760
+            },
+            "vrm": {
+              "sha256": "a9bdf610edd2f8815ab503bc5a20e15de3f79b1316dfdec63575a5faeb3fed57",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "TwilightTourV1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "twilight-tour"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Alenex",
+          "role": "track"
+        }
+      ],
+      "display_title": "Neighbourhood Loop",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "490e05f2b5f52dd35ac2e17add653e66b950be3cec2f3c0828f34e96df163b7e",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ca2fa3601f2064c7f9a45667401d4512a9a6259e5ba404403872e67e0ad096e7",
+              "size": 1135248
+            },
+            "vrm": {
+              "sha256": "ab19d45df4043c2b3333c02c22f4407a0f7cd8a1d9b83a696cc82c59c2cce00d",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Neighbourhood_Loop"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "neighbourhood-loop"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lockheart",
+          "role": "track"
+        }
+      ],
+      "display_title": "Neon City",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "2ba0bd1ad761f76670456ac166c1bd2d9643f93a737463805c00d43efdc87ecf",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "77ad1aef1a3885d3363016f4276377b6f3503ef228573d16d569b8611fba8757",
+              "size": 1054032
+            },
+            "vrm": {
+              "sha256": "1c44b60fbf6b85b2a14b5ea9aab0d50c973cb3190b49365b50b202ef1c8b251a",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CUSTOM_bOT"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "neon-city"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "KhaosApache",
+          "role": "track"
+        }
+      ],
+      "display_title": "Oxide's Hot Lap",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "bff8646331d35c694017ed48723d3115e06dd51088a24b2e0eb5d85a65b3aa79",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "patch_import": "Unused level",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "e9c3b0bb1793809a0bf7e396897ddb54058c94e8dc796b3f587d0921d543857c",
+              "size": 133364
+            },
+            "vrm": {
+              "sha256": "a384ffeca9340444a7a0bad7770d6fa778926d1bd48174f5f654d1d0121f664b",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR-OxidesHotLap-V1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "oxide-s-hot-lap"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "KhaosApache",
+          "role": "track"
+        }
+      ],
+      "display_title": "Pier Pressure",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "abecf657f26b411021e224b5ae0003db2eb2da6c0ca83ceb1f1cbcb167b1121a",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "7597af634f462d09e8e42da2a1a6c3a29e835d39fc13bfdfe85cc78a56b448e3",
+              "size": 311320
+            },
+            "vrm": {
+              "sha256": "723ec5226d87c44224c8afb2d9e07bc806119f3bc1ee7dd5cfa5c43c5d9b41ff",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR-PierPressure-V2"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "pier-pressure"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "Pinstripe's Wild Past",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "1a4dce3e7041de0aa3ef9a3cf78418b45f1e55fab82dc079255104716685e78c",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "b7f3d7bcf314ef40d65dc7b3c8efd7e3ca06ebe30223d11c0f94b5becd6fca63",
+              "size": 553140
+            },
+            "vrm": {
+              "sha256": "d6dfa1095d2db2bbe21bea3dce92fb20ed3277b938e42a79dbd20d4f0a1d51c7",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr_rebuild"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "pinstripe-s-wild-past"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Niika",
+          "role": "track"
+        }
+      ],
+      "display_title": "Pipe Dream",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "f0391ba10c986c8f855d9322e9973452a260461a1607e1f809191f3121a92841",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "834cfa28fbcf56cfe43e6f3b6861903878dadef76550d787b640d552a49c2fb0",
+              "size": 277192
+            },
+            "vrm": {
+              "sha256": "7c00a86a42a677cc2919bbbe814d92f842fb0482c9c1518eb57d40593d5df791",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "pipedream"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "pipe-dream"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "Pipe Playground",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "e081c5a4c025a488f9eda5a4de535f8ba6868050ca73a8f9eef89d392716b3f8",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "patch_import": "Unused level",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "87f416ec29a93f16013f7497de35c0832c13712aaf94695b6597d309e37edf80",
+              "size": 774040
+            },
+            "vrm": {
+              "sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_PS1_PipePlayground"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "pipe-playground"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Alenex",
+          "role": "track"
+        }
+      ],
+      "display_title": "Pista Fanelli",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "650d193384f5be42909b0956342fcccb231ed61614498a68b8a034c42f3c0c5a",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ec6d233f54025b0763bcdb2305c56856e1c2b3f34fd9e7a54a1096d4e9765b48",
+              "size": 1299188
+            },
+            "vrm": {
+              "sha256": "4bf9aee5d59206b53311ae2d161b575990705dba148930d4f1e68c6d311ac309",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr_Pista_Fanelli_TrackROM"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "pista-fanelli"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Justin Zimmermann",
+          "role": "track"
+        }
+      ],
+      "display_title": "Plumbing Problem",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "1e9e16e031facfde5bbe98eeac9f26fd73aae4aaa3bbbefd4cca686520a88015",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "72f1500f83d6127ee5969d904620806f21bc625fa9b72988efc035a03dbb3b90",
+              "size": 974904
+            },
+            "vrm": {
+              "sha256": "95a3e62aeec1bbd3c7178e2ef6cad6e5866ed4c16651c764d8a9e3bcb46bafd2",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "plumbing_problem"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "plumbing-problem"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "LittleBigHamm",
+          "role": "track"
+        }
+      ],
+      "display_title": "Prehistoric Pathways",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "c5618d88da4008431bb48dfac9d8c91d50c6e569d7e8ee8e49fbfbf404d0697b",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "3a6235806dd64ad956a84cdb968d498c10668dcc92a40f74c1f9e8ea56f62f84",
+              "size": 492312
+            },
+            "vrm": {
+              "sha256": "ecafe7ebd6058d5b150c4136294edadc5243bfa1be39e9a83dcd1be230af0e01",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "PrehistoricPathwaysV1_0"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "prehistoric-pathways"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "PanchoPew",
+          "role": "track"
+        }
+      ],
+      "display_title": "Purple City",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "83e7e8a0068d96db2944d5700e60051aef47b3281d25d76369c075a04695d472",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "204b4a803dbf7ef78280bc29292806f96dc820bc9d77a6787f8d20dd568afeaa",
+              "size": 428432
+            },
+            "vrm": {
+              "sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_Purple_CityV4"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "purple-city"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "RipperRooTMUF",
+          "role": "track"
+        }
+      ],
+      "display_title": "ROC Observatory",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "c4ffbc7069e4428151f6f3f9077db46d9af47632b14c278afc8ee837ba8cd489",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "patch_import": "Unused level",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "20576dcd3f777402c3c39e7532ccbd71b2a2f3368d813bfcbb479cd1300810f3",
+              "size": 2182584
+            },
+            "vrm": {
+              "sha256": "5213fa17eed09a53e342e6475c0114c05e4abc559aee178ad675669b40bcbb63",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Roc_Observatory_V2"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "roc-observatory"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Carp Joe",
+          "role": "track"
+        }
+      ],
+      "display_title": "Royal Ruins",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "0ad117bae908c7e905504c207ab31162d1ed2923d2b54cc0b7eb8796dad879ec",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "5f2d7349a6708f6a18a3db3f14ddb78916cc2fb6660d6ff89f085d56cf85a0d4",
+              "size": 453464
+            },
+            "vrm": {
+              "sha256": "c041d2b1baef3d77296042a4bb7a3fc0fa137c4afc031ef9ed13a63a070b52cf",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr-u_RoyalRuins_v1.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "royal-ruins"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "SNES Donut Plains 1",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "05700620391ce43376e74311ecd814111918bf08b535a7f7635fd9bd75b01881",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "ea23f5ccc58f8693cbbc2cb63e37a0c79b2e2ac773ac4c8ed254460c45b00853",
+              "size": 580684
+            },
+            "vrm": {
+              "sha256": "ca734b4bcb8329ce1f4e94255ce5677f0519a35eda7330c9c406bcdc6ad54218",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr_rebuild_283_29"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "snes-donut-plains-1"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "SNES Rainbow Road",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "f5ec7d516bccaf905bf24d613bef4c3ab56d7e8b4f844ca739456a094bc4f7ca",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "d3f90e05548b47f4818f0012a31795905d9e7aa664494c31b82440ed2a7f2d44",
+              "size": 124860
+            },
+            "vrm": {
+              "sha256": "baeb22b31837f366da7e923da57d0f2502f12d6415ff99b0a299897dabb4c419",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "ctr_rebuild_283_29"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "snes-rainbow-road"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "SNES Koopa Beach 1",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "99eedb31a9a85298d9c6ba0d1da760cbb8df54132cc00250270394f4385ad4ad",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "706f23e5f27caece46a70302a958638963109fd8d2bd5de0c108ec0ffb9064ce",
+              "size": 917624
+            },
+            "vrm": {
+              "sha256": "2a79e7063cb3de2ee32d1056c3cbb460083c1ca67f5b7314bc7b303b16e4c4bb",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "MushroomCup"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "snes-koopa-beach-1"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "SNES Ghost Valley 2",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "741f0372accc7234ec7de63722b19ae03e33617114d5d56ec9395c5900bec7a7",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "31ec9137ff8ca7dec98127ed45531dd0bb71e683a1e71f2245a60a1184a9e525",
+              "size": 165040
+            },
+            "vrm": {
+              "sha256": "3caf8691b775e17388539f9bb406c9c8d52295d5139a16abcea220b10c5fda70",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "MushroomCup"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "snes-ghost-valley-2"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "SNES Mario Circuit 3",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "e607a51bc1b2612297260bcbe3b938453d3cfcad057b8467b873414e77b0377d",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "6ab9c9dd7d374029d2638239e5fed80fd92e2d037ba95d6a6268ae2af4572889",
+              "size": 1033956
+            },
+            "vrm": {
+              "sha256": "c1b4c3a96bdcaa8fbac32c2819ee94755d3bec46429decce5f1d9233499bb1a7",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "MC3"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "snes-mario-circuit-3"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "LittleHelper",
+          "role": "track"
+        }
+      ],
+      "display_title": "Shark Round",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "81ec918d867ef284aabae32033ef24799b6447a7ece6455de5dd68a378ac6471",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "0aeba6a5828b57c9e6e4a1406457a8ffd6797ede9288d0e737b6a9a1d641a1b8",
+              "size": 347432
+            },
+            "vrm": {
+              "sha256": "d5b89695066a8bf4b30c027e0b97a3d4c0184a9b1b435cf558d633abc67e0acd",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "SharkRound"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "shark-round"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "CTR-tools Team",
+          "role": "track"
+        }
+      ],
+      "display_title": "Tile Trauma",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "8da92f735fe5084e6387530f5b4b06f22fb308b165ca7aa6ced08e1c08f66700",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "lev_verification": "navigation frame range invalid",
+            "level": "hash-only",
+            "patch_import": "Slot skipped by native importer",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "197db9d0a60e4443d686ab289a624dc77a95908317820c2f4e1e5be7901d5713",
+              "size": 40796
+            },
+            "vrm": {
+              "sha256": "006fec82507e57db28788fe38a2b648ff44be512b497809d85f00054a52d33f9",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [],
+          "provenance": {},
+          "revision": "ctr-u_TileTrauma_EmuOnly"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "2d8406d465f3ead6bf242e90cd7aaf1c3d1538947035945047fd1bddf45971f3",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "c208eb94ad7e25579d6060a284a950357471a1fa33c111622905562e0b419939",
+              "size": 40776
+            },
+            "vrm": {
+              "sha256": "006fec82507e57db28788fe38a2b648ff44be512b497809d85f00054a52d33f9",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Loose files"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "tile-trauma"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "Lolothesamurai",
+          "role": "track"
+        }
+      ],
+      "display_title": "Village Of All Beginnings",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "5e30997c181b19926f81e3aa9c8fd8c6d37283eb91b6ff1bade2adda32c702b9",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "f61d942b609f60008c4260dbf497cd658d11e0d5cf2aff26a3d4f924f8eed8d6",
+              "size": 434700
+            },
+            "vrm": {
+              "sha256": "82ea8b02f8afff2284833daaba1df0d83edcd6aa4f193afe012b01fc325ee0d3",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Village-Of-all-beginnings"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "village-of-all-beginnings"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "LittleHelper",
+          "role": "track"
+        },
+        {
+          "name": "EarlGrey",
+          "role": "track"
+        }
+      ],
+      "display_title": "WRONG WAY",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "e9c9e1ff5ba3cdb07ac929c0032feee0fa1d40fbe506f638c13c429f55bae890",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "7e9debe1230dfe71545cc051fc89493fafc1f72b58e1445471e257b76e2047ca",
+              "size": 126936
+            },
+            "vrm": {
+              "sha256": "669d5e448ff3b75f63966949005660a3344e2bfe0c66154440d67fdafcf78e81",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "WRONG_WAY"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "wrong-way"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "KhaosApache",
+          "role": "track"
+        }
+      ],
+      "display_title": "Weaver's Speedway",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "af12757a9ffce01e29ed5941315f2588e881b5ee96d9b56325c6f8eacc6f2dd7",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "392a00015e44d1cb847ed1d18b8f550eaaabd179a4be8e89544407ef3bcb9764",
+              "size": 220008
+            },
+            "vrm": {
+              "sha256": "723ec5226d87c44224c8afb2d9e07bc806119f3bc1ee7dd5cfa5c43c5d9b41ff",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR-WeaversSpeedway-V3"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "ddf5a6316541805bdd28e16ce128946b8f55fd40e3cc6e6a81d282701b459a86",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "092075cde9bb5419659438f08a64a8e1e6267aa2b31c063ab4bf34a8c6d2f684",
+              "size": 291968
+            },
+            "vrm": {
+              "sha256": "76fed3ed695927abecdb3e3425d4d5f43dfa14014889d0747a35def7184266c9",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "CTR-WeaversSpeedway-V4.1"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "weaver-s-speedway"
+    },
+    {
+      "ap_name": null,
+      "block_index": null,
+      "credits": [
+        {
+          "name": "RipperRooTMUF",
+          "role": "track"
+        }
+      ],
+      "display_title": "Nuke Reactor",
+      "links": {},
+      "maps_to": null,
+      "mint_status": "mint",
+      "provenance": {},
+      "revisions": [
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "7d0947cf7130a7b0f80211b4af06e095db9bb4287cd00551101aa3a8bd69f3ba",
+          "descriptor_schema": null,
+          "evidence": {
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "verifier": "CTR native LEV verifier"
+          },
+          "files": {
+            "lev": {
+              "sha256": "a02938c7f9d516f91b4fca149fb0304e3cc1b3e1cb2d368b434d41bea9cfa912",
+              "size": 517376
+            },
+            "vrm": {
+              "sha256": "b6d4f072c3b9c2382fc9aece0e2bae676bcb4e6c2396589a8afce6c32c67b962",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "time_trial"
+          ],
+          "provenance": {},
+          "revision": "Loose files"
+        }
+      ],
+      "shipped_in": null,
+      "state": "approved",
+      "track_key": "nuke-reactor"
     }
   ],
   "patch_lev_keys": {
     "2ac59189d36c51c18dc02c59071f3e7019f0d8084d7d0136481c37d463b1a26e": "lego-alien-rally-asteroid",
     "65ab90d0024aae57ac09f23932f7bf46e5b6b4640a4fb5d16a214a36063a15a8": "coco-park-2025",
     "7a090016795b459c3c5029e160e62108ef3931dce712576cdfae0f221203aaf7": "drive-thru-danger",
-    "7ddbd88c8988202c79ec38d6399ff2b82090ef0003f4c872000f38a290c2094c": "north-pole",
-    "9201064be9731919a0b86590af2801f902c0c8704520521900e84faf17ecc06d": "chasqui-rally",
-    "a4bfafc6e1be30ff29d439a23e6c9427278e50aedfe7b767fca49fd8665eb859": "matsuri",
-    "af764b90d10fa952aac4502c89c5f0466dd4afdbaee7c3a65279624dfeb18aa2": "coco-park-2025",
-    "c09b56940f31f342e006c7c40b81dfbe33453edafc4274d74f360c0717bd0fa6": "green-hill-raceway",
-    "c6a3f63d190e3e52ba6b0dcf0bff2daff01b9abfed270cd029eaa878617d849b": "space-labs",
-    "d1b54abf41ca68a407373d191dbebd08fe36088a8dc141c754fca9df1c1deb8f": "matsuri",
-    "e9dd31ad94bc2d3e3ddc933f8703900810e13dd35a130dba08f2997197ee55c0": "space-labs"
+    "af764b90d10fa952aac4502c89c5f0466dd4afdbaee7c3a65279624dfeb18aa2": "coco-park-2025"
   },
   "track_key_aliases": {
     "boss-race-2": "gossamer-s-castle",
@@ -12139,90 +17098,164 @@
     "057dd56849b562cdac237a3f07409de3b7d3b6fdb0d732da8dc7c33e1ae999e5": "tizi-challenge",
     "096fecaef0ffc6686fc2fb32d0824dd0a806e07a9bc9d557f60b2b7b17873af1": "arabian-heights-day",
     "0b67127cc6b2baefea00e154dd35e829d54dd5f262d126c9b1312ee742120f17": "neonstadion",
+    "0b97902d432298c9e1843f727465a1a93499e80453d22db04f6337f20afd5aa4": "haunted-woods",
     "0ba3451757acbf78bcdc669609db5b6a52326a52f62f12252f2b8309788ab359": "vanilla-lake-2",
+    "0c49e29e5444f738a0e2d65e9552291d0f67217b1a13fe1580ca9921a25eea86": "nf-thunderstruck",
+    "0ea75b0b5db7eebc2cbca48545ae78882d060f0c169a5aa4170d6c7c446eb906": "lego-tribal-island-trial",
     "0ec90ade609618f1307ff5db0089db14aeb00df6396bfa20d63781ef380ad13b": "big-forest",
     "0fbcb50275d27da575bb895de509becb7a5b0d211c2484f7c732404431e62135": "hangtime-harbor",
+    "10722a36a3081c7aed06b95df5aeb501dbb4a3e8c226efec17103a200d55861f": "dkr-spacedust-alley",
+    "10c6426d86c8b3f382b77b4477ad4bad3e83c4b168c4d04fdb4f532fc6481386": "crow-forest",
     "1121484d9ca4875ef244fb6ca6d60ea0dae51a27ed91e8daa7d2840968693b58": "lava-lane",
     "118d253ca9d85c87cef008c90b0591101c9189779cb5b213beef9e21b3d12806": "arabian-heights-night",
     "11bfd691844b2dcd10f5cb1cbfa35005bdc8c2a8ef146acd43c04c4bb857bbcc": "cubic-circuit",
     "132da1bab5216fef9be53cab6163bb8581df0d112d46d69570cc8bb4a286c3a6": "dreamy-heights",
+    "1385505316c02c313b0790b1aa19709842b946c64e26fa870a109a0249f16db3": "village-of-all-beginnings",
+    "15db4f3a53646b8192f59ae2884dc3f12be59b2d98957b63a08bd78f3cc7cca7": "high-risk",
+    "1634fdecea61b164f55126ae2ac819cb10d5d437910fab132f568e34a90cfdca": "weaver-s-speedway",
+    "181894a824a262af488c9dd1a6b4d9f917b8270b051d0800bfa878f723b10f34": "neighbourhood-loop",
     "182f1768b776f0a0bf5d6c3cd423507cf442b3234ba0601c11624d689126c273": "assembly-lane-n-gage",
+    "1bcfc2d5305866d9db899c6582126020d2cf549c913c1e935c41be5ab758f823": "snes-rainbow-road",
     "1d2a671283c116c80164dbd8a58e7bdcd784ca68d73c42f170a7df04bdacf37f": "dust-keepers",
     "1e42026f78031885c9a3770ad256afa479de4a77dab7aecc0bb7a049deceeccb": "glazed-dessert",
     "1ebae4a0ecdd787e377fa6fc8f25e27803ff0aa95cbb64a76d1048b301a31eee": "skull-cave",
+    "1fe51903679f9735118a5f72bc101cbf730db3df5fdd2f5c7cd49da94f740c10": "lego-amazon-adventure-alley",
+    "21770cafa4fef89f2462691995ce32edacf144dee6d35cb01791f6115941ba8a": "badgey-lighthouse",
     "21b43d32409006b47dcc27691f8df5102ad396bd133738f23c4bddefcff1a158": "country-speedway",
+    "2224043952f7d836f6ada3b4c5879ac721f49c7a9de26c1ad32e173a1e65588f": "prehistoric-pathways",
+    "222a92bf45e465b54c6098511f93d9a1acdfde43b82a884603ab79a0cc242a1d": "coral-causeway",
     "2249278419507cf7034ca274aa1ca68a2976c0ae95bb0144286dc66b19f23dd9": "inferno-island",
     "243341db701943346359693303668d92ad89cfe8b8f803a992dcfefcc5a06285": "dark-ruins",
+    "266c4ed8981f9bf22a673bd5d540f091b62ccad4504a5fcc6aed2832070bb653": "snes-donut-plains-1",
+    "26c28fcbc4ef633bb2ecb99f40fbcdd0db04b7121a5dfe65d6b1c542b17859d6": "n64-choco-mountain",
+    "28230386daf101861b72004377527f0c0782aae12c581292afb8333b328df443": "dkr-crescent-island",
     "2b7fb1cec249fcd1225b71024436cf80c1cd51f0fcde00f155bc1e971390e885": "redrock-ravine",
     "2c7f644f5f907ff323f8824bd4d9ae868e73a1d950435cbb74530c4c4033b017": "deep-sea-driving-n-gage",
+    "329c74aecfad9e8bd884f65c0952fe34ad7d50570f0bf2eec59994007b3fff90": "crow-forest",
+    "3393f748d7c6a9f568f5802a69396a7a6d30b95639ff64cba8116242588fe92d": "ds-desert-hills",
     "3785157a42cb51e4d73af428613d514a4aa57f174fd712866692ddc4ab63a04d": "dk-pass",
+    "37df54e72b10e57f2258823f38562a3aef1bbca800f4b5025828b0224f09232e": "lego-magma-moon-marathon",
     "38dce2ac78afddcfc9c49cc66591c0854a0a42b07ba3c4128d9c767510f46822": "draculas-castle",
     "3970e3d83cedcf8a62ed162dfe4718e0096f00b4b93ce905062a3d27a1745c51": "out-of-time-n-gage",
     "39eafe6a57e4e7440528f845fdac6f9da15bc502e603f33a9ccb88a05cbac346": "choco-island-2",
+    "3a7f6530b4da4aea5919b5c3cc31581791cd0800bc76445253db0ebb51d30685": "roc-observatory",
+    "3aeffea00df70e8d288275fc4f60c693e6e1d4203c44531ae87a07e6f18a4bd9": "mario-circuit-1",
     "3c24159597f9a11be9f926a84b13f9dfac38f636d788c3806686d52f25958f97": "glacier-lagoon",
+    "3c28e4a610aaac68de36a3b77b254918b0b5e080bc37b0c5359b4ef782133e2e": "ursa-glacier",
     "3d5a467d4f04f88d494ef35148739f0283165c192715b4a8a9a8e1605e2fcb91": "toasty-terrace",
     "3eb4a88efca5cb8e2530e0baebb9406d4e22beb4769ae7af39df9423012c0cb1": "the-dairy-track",
+    "3ed289131fe72661530f78acf8fceece8f93550d9bc41e0ddc6f9e7e1c89f13c": "boneyard-run",
     "3f60de9eec674946fb0a3ce3c4d35b4d2c9991f68c60b3123e4188d53a48afee": "yoshi-circuit",
     "3fcb3ffa03ed8568b3c72b3454acf44af8aee9e36f0f70982d95bbbe6d5748fe": "crystal-caves",
+    "41534fb8b9bbde6c5bc7a0243e55891cc071c5ff85695975d081e24a13655c46": "pipe-playground",
+    "423b01ad9e068dfd371b63de06f404152f2a01ba995f9485e8ea6c1da76ae4c6": "nf-thunderstruck",
     "425f0b5ed8499801b426218baa409ab81e8824e42d7113f3f48f46765b947333": "diwali",
+    "439de271729a5c95539241891407475d0a35711ab5b35a73f3d329ebd5a7ff8b": "purple-city",
+    "4428a6eca218f001b31f9683b2e9b063079f3b6cdfb03706fe5f47fdf04ff67d": "n64-koopa-troopa-beach",
+    "45f599dfbc16105325c04bf6a6c76dada1f8307cbc887f18a23879ec2e682e4f": "plumbing-problem",
     "469a0a6ff194ac4ac1a6e8b9ea5ab426dbec8ca7df598b3248de6ba5c49e9ee6": "lava-lane",
     "478e502fe662a0c83ada572ac1a916f001deeabe12aac6790738b0c751f101e5": "arcane-garden",
     "47b980beaf04c626e5d76906e6271344e1da2a1c9aef63f3826abb7761702c4b": "yoshi-circuit",
+    "484162782efd401138fe1a6a7686401730e3264029a5319eff4909bc27a973d8": "royal-ruins",
     "48416492100526227c3ed335a06b29665b14eb2c011a17bc9970da45b8f561aa": "space-labs",
+    "48c75213f0b8c3bf9c6d47650376fbb39780dee4299e210a709ed4de6b90307f": "tribal-trials",
+    "4b10ea6d95bad9171cba2b098c2a57b8305b3354f925cb00e5df5ab97717429b": "lego-adventure-temple-trail",
+    "4cc902c8ce37444e5d223ad539251eeb4e970f2ca7228db2550cee7b708c9148": "ds-delfino-square",
     "4e3300b5156309f7e3021b1889b3e800618ad54bea76d2e7f9380f37f435b971": "coco-park-2025",
+    "52d2dfe6eeae0a74bf1443d44cd601c916227a7f4c0aaa0116a888f7a983b7b5": "nf-electron-avenue",
     "5346755dd339f1b260d439560e82bae2182a41ecfe628e6ed76a798471ef1ca8": "dark-ruins",
+    "547abe6f676157aa88c570da1afbcbf45e49ecd101b07dd498dedb1521a89d9c": "karting-maruggio",
+    "54e4d342de36f01384f751c49846fd56491531ba7ddc786cb669271b976967fa": "snes-mario-circuit-3",
+    "56054748609f152c4d8389870a134e20f44326dc3eb6f48476f41fec1b8d8036": "n64-choco-mountain",
+    "57e1bacdc5a424179b6ab247c5935ba568b48018ad3b1243006099513e597b69": "nuke-reactor",
     "5972fbc7c0dbf1fd30b66705301e1dd880239c9ff33f2ece910525da4aa37ed2": "sewer-baby-park",
     "5a5b40151e136d8506ae37836a761d8b5f6add86a101bd91a36196dee7c1ce55": "android-alley-n-gage",
     "5c2413a69e0b5ef24b393b0a53b013817093da60e85229dd2ff57498aa45ae9c": "tomb-temple",
+    "5c59d0d438b79f4e268caaa0f99ee0a5d21911d31aba357b60742e776a0cb9c2": "kong-dungeon",
     "5cdecd8b9f1646f931262031547e2302b1421ada253e38a7281a1a5d6dcb65cf": "snowy-valley",
+    "5dce205dda8c30c7ff9bc81dc71231c1886eb70c845c164cbd432ee082e4d76f": "holiday-hills",
     "5e97e23ec655628609d4fff672e6daf5865e248e54aee3c6e3cd51f2e45668d5": "haven-stadium-reverse",
     "5f8310960feb482acf3a0c0aa16a837e34b49a193f6d58ccd8a5fcb2d5241da2": "snowy-valley",
     "5f907102f15e19014c5a4bacfe6ee98b7fd42cf3e91ee4b1849be9abdf0412ac": "north-pole",
     "601497281fd338514a67d2666c650ca9823b1426d626896d9bce18d4fea2a570": "chasqui-rally",
+    "61bf9ee789450e6453a9e2f815b87a5566bbfa1d5c1f82f5d07fdf680155d9a9": "weaver-s-speedway",
+    "61ea22927fef23223a3f992872ad233e8bdb1783b8687d7adc495592eae1db89": "shark-round",
     "62223586d88fb12c3f8a613adeab34248d214392f375bdc0b0b39c5a2dc719b6": "matsuri",
+    "63e98eac9016338f0a605a2259ba0e25abebae2fa0e1196930d143e2b1dbe1ae": "lego-imperial-grand-prix",
     "6423dfa00c45a2a022174bc8a5ff73a9e5765606859897156374208bce665388": "neonstadion",
+    "65df17100cbffe742d0ae862dfcd741c86f85ee705686733987c74260458e9cf": "mushroom-valley",
+    "6650d030daa63c64cff8fdb92a343659572901fe41c3a20570d947da575affea": "mario-circuit-1",
+    "665bd2b5ff40283f0e6ee83e3cdccb9fe3fc0cb91119e749494c906c0e47e45e": "gcn-baby-park",
+    "67ac62d8401727478e2c67f06b9367d0423201104d4edc727b0952aff4ba4d56": "pinstripe-s-wild-past",
     "67f56733bae9c62e675515fa5d132c5e343ab42e67b9ec16523e6590e6295b1d": "gossamer-s-castle",
     "6d1bfa1400e185135916d1b7f481be502c5eae51fec3e85ba87718e078d8c76b": "mario-circuit-1",
     "6da80fe80046a1d08a8681a6a157f0b169332e63e584f79389d20341abbe033f": "pepsi-city",
     "6e9dfd96c1b5d4a625c6091c5907202b0b2b065d009195844b015d485bf27b27": "haven-stadium",
+    "706cd064de18b8c70e210a6a63ad80ca038ff0e2c290568f0cb57b9deb89b3ef": "crow-forest",
     "70b0b2ac7bdeebc1869b7eb8beb34a3e74546ce5251b878a2276cd2a7576e695": "snowy-valley",
+    "73ba894291b012acad05c64a07446f7283ab4c8063af85d54b4de7fb0fa2a180": "backrooms-a",
+    "73e3e00b66483182baec479c413d9473a724433264133ba57cccd8d9f0e857ad": "castle-route",
+    "740ab93ead788464210fca2b21f8778673f643db8504941feed308a2840a51de": "snes-koopa-beach-1",
     "7600b80ad03fed412d74ceff7cbcfa02e4d430f927fd1f326c9bda48df738019": "drive-thru-danger",
     "77c9b1e27cd64e595b3f0bc82ee1625e68b3d0d03ec7a24655100c89b5f8ffaa": "toasty-terrace",
     "79bbc2ddfb7d21cf68decf6c4af87c87741b583e56a2e41874dccefb23a13556": "draculas-castle",
     "7b809b4e6732126aaa38194ca9171177b6b50ac1a15fa62349cbbbbfd5af928e": "ursa-glacier",
     "7ca7128107f5ee29aed6d7868f94258eb328714e0472aa1fd8eccd74c897bc5d": "specter-station",
     "7cf2487886364a201b33425358dc1ad049f2884dc6f01795f92bf88403f1f746": "mario-circuit-2",
+    "7d02a00471bed34a6e4ee5dfa1a289cba9b5ac8944eb4c88866258badc4d09cb": "lego-pirate-skull-pass",
+    "7d4ad53dbd3b7782487dc27ef85b08266c0d10cdc157ed12ec8993e31a4713a6": "pista-fanelli",
     "807b98737ea6397079c1170e33c35d1baf0ce895ed330b33acf1db4783b55ce5": "snes-bowser-s-castle-2",
     "8152db69c9baacba6b88955ae44cdbeec54410456d8666600cec0427d725c28f": "neon-paradise",
+    "81c25209e9cd0c0a854822826a4e9778526a016f4d8461df0204564a0f95dcb6": "choco-island-2",
     "824a46ac32e47a0dc435ae6de6bc02277660dbf7bb462d673d5c38b4d17cbfdb": "cubic-circuit",
     "82c288e13dc89e7f64c83c712c32df98fdf72b27d3ce8bce031777056eab8901": "space-labs",
     "8448632ec0dd2bf66ee4c93178776d4b994663d4667567d451278eeaeb7ea1cf": "cursed-trial-roulette",
+    "84c7385c9d5c9178bc25dee2501820130f89d7fbea9140b297f2f1c129439d25": "snes-ghost-valley-2",
+    "861de043a311595eb39f17068e608c255ced19d8b39d2bdad2510d8b79c8a136": "twilight-tour",
     "86a4898f0a2cc97c2584179db5f8e7ca168894de6798450932a1106e80d8af44": "lava-lane",
+    "89324ae68ee1c4fe0df3317fb8d1f34b2d4092d950f4da1076f4b99c246876d5": "vanilla-lake-2",
     "8b5e911d1b276f284c566f0803ef03c8d6c1356a1809dce427357989b99ecd46": "garden-speedway",
+    "8f485edc030731af10c6e8ac3848129864b520ae0f1f7e20afcb4708cfea53be": "papu-s-sg-temple",
+    "8fb6de9395bc6db30d838cd4cb849eeee36362d9c020b6c5d5154b0a043c65ca": "n64-dk-jungle-parkway",
     "902dbd5b92d83437236e297f46962c9e31c2b71cb9f316eea401a8a9fa32cf99": "super-snocross-2",
+    "927b3cdf29b27a7aeb0bde9bbc4df922ac97a008c6c778f01f6311a5e51c33a1": "lego-rocket-racer-run",
     "97a805b1bac4c7bbc151773f7edf89544624c936bad419f00a2d24ea3f6b4d03": "arctic-alleyway",
     "9b1bb4554fc65bb54aa4897dea982f0aa50eb6d781402b338f87ad4b19acb518": "hasty-hedges",
     "9c8c44b9b32d10aba1113d598e69f076426bd92d58f9ed5994d6c6a10d183f39": "acid-lake",
     "9d04bcb66eac9467c8fc55c441cc0b03ab64289a15ba2cb78bd3852c4454abad": "mario-circuit-1",
+    "9ee18695b5bd3caf571df84c399aa64e1486ba52d8cf66ea2e4138fd0e1b0a7e": "ds-desert-hills",
     "9f5ab2eb35d1e9a37d52a061a6d39f5b6453adbf502000d2da86adf355f35bd2": "papu-cave",
+    "a005f16170b98693e9ffb03892a3b447074d3e97bff1560f9f8441a07b500a45": "ancient-dunes",
+    "a048b808f3811dc76189f665a800291239da67d7ec22c74fc8f803f918106e80": "lego-knightmare-athon",
+    "a277e52bb2db6be5293df0dc17187942fffbd2dfda777c21841e2c83219a42d5": "lego-desert-adventure-driveway",
     "a2d1385ec01c9b7d037ec8e0ce6f2a792bf9456f116355f16e9c38393d55a395": "chasqui-rally",
     "a5341b58b356ccdbc53f8e967f623ef8ddff09abc13a7e22714f0d5beaa94e3a": "tomb-temple",
     "a59f4c1a4617efe5115cda2f90cf5317255074888e1a1613fade158b4484aafe": "chasqui-rally",
     "a6957d3bd86b8a328e301c3d40a1520a1d3f99d3d1f712e7d9aa9057d74e9783": "country-speedway",
+    "a6a458f40bcc10b276874250ad74e161bfd4434ef9b7b92c8886eafd3b499ed4": "lego-dark-forest-dash",
     "a82ca49eff3a215f6206f5ff0122e6949480ec5171b6c86f796978bcf6c7f5f6": "yoshi-circuit-legacy",
+    "a845a08d28bc604e136e5d2be292eafbef66c8a25b5fbe65a89105a3f2e734d7": "wrong-way",
     "aa612893e14e3c807b5c9a554650aacee8f180ed9052f7c61800ea4af6094884": "namek",
+    "aa6d0666f381bc337e5e398424e5c48e953b7e4bca9d97636e6ce3f49e05788d": "pier-pressure",
     "af30fa1e8b161d5ef7718fed72c23074a5febb9e10ae174579f4fbcb83d16a06": "inferno-island",
     "af90e5fe3ddce6479c318bdc5e97a392912e7f4e7a467dda46fbd14548444d76": "matsuri",
     "b0a6ed7ab8dc2f0abfa67553c0d4660325fa53dd8f8486a3f80497543f384bda": "north-pole",
     "b0fa3d484a8350d7001f0629538ebfa0005b5c8819ddbdb812f910ff4aa1e686": "sunset-vista",
+    "b196798f0cab1cfe4d69829f6021aa3f5d35468a96aba4669511019f0f9d9745": "neon-city",
+    "b1eacfd73dfc5928804c3fa279709dc9cb3f1f9d50800a64c115304121e71e48": "meteor-gorge",
+    "b39b8e3471f348b04da360d47794ae833d3e2b8edd33d6648908f801f9f36916": "dkr-jungle-falls",
     "b4f6186319b1cfa63abb8d3a31815ec7abd223ffc5450bdbe4cbe29b882c2d7d": "chasqui-rally",
+    "b526f611b6345cb062359491ff94efa31360414e2d4a6e9e1c33e4abefb4d368": "lego-ice-planet-pathway",
     "b749fb2ed041fdfba6d82d7e33454478783b382c435630e5a5aec487f3aca167": "wario-stadium",
     "b75c09bc082f84e3492e80d1b5e9909b0f79ff40719db019f05a5bca998b845b": "lego-alien-rally-asteroid",
     "b9a20ce5b0f1bfd0c54a34e197ec303123117975d93aa0beee79647268d848f4": "holiday-hills",
     "bc46ed8412efb81965853aa76d70adf516337e76d20ae416fad41bcf62ad2416": "ds-rainbow-road",
+    "bd7be5b063b3ab12cece0a8fd1f49cdbfa48822385fb28bc4357166418eef03c": "lego-alien-rally-asteroid",
     "bf07e459b4c58b582d12dd70d75aa6249bc9699935b3e6a06b14f195b2a13b1a": "ancient-lake",
     "c118a442d3b6a380b1a078a7027b60048eb023d08098c90a16121ce8d3595eb3": "lights-out",
+    "c183b79ed9b49525c254a84a52830e0b61f6dac4857968f6e2243c39ea2babd9": "pipe-dream",
     "c44af230f874692927e6117827b527b30f7a22414fef5e8f713eca0e665c44ff": "green-hill-raceway",
+    "c4a8cef0f8998831e3cd304b9d14f63b9f567cf6c71708a7bfb80ba025f76509": "ride-the-rapids",
     "c84c208ec4197e03e707aa24b9d8418ab09f5477ad54c26ecde0edfb3215eb3f": "skater-s-retreat",
     "c8cdf5a1a12749e894b351072b4e9f911cb5517bea57392b32bc6c1b7f3c7c57": "green-hill-raceway",
     "c9fdbba0e40d4107fb59add84831a6c544c9883089b865991e9eb9f8a7a39ed5": "jungle-boogie-n-gage",
@@ -12231,27 +17264,42 @@
     "cd47fc60132426ca4795cec3f12876256659955d22fce73256db2ba677dfdd85": "lava-lane",
     "cf15b24a93f57eb958afb60169c0e77f07818e376da0aeaebdbd31a67fb63f0b": "coco-park-2025",
     "cf88d367009e4dd8ffa5e5fc8db10d4adf6b4d5065921e4891b28f5207ce4ab3": "baby-t-park",
+    "d1d90427a8de0cf6444bc0ad6a21487c0d17934d073e061ebfd23c9075379aa8": "millennium-park",
     "d24553537eec7cd9cc713d5d52761542d4e931461c2813a75d729b8fabe641fd": "sampa-run",
+    "d2aa9fc4a58d29ea2765e4703c909e0651091e9968ec19aff4951413ac44f25a": "figure-ate-fries",
     "d3a1cb43dcfe16b8fbdf75538000f654112f7165a9e0d92499e6edb59d9249dc": "cortex-vortex",
     "d526267f76b91cca83a58bc11e00ff8a314cfb2be02992366d6412e0b9569d53": "redrock-ravine",
     "d5b928b61d397b143bf2b85d39e66d62c953f5df984aad8141ea2ab33817c451": "snowfall-keep",
+    "d6c30bc8818c6782c55eef5f9cc429a3401ee443443ed872e454de866f53658d": "ride-the-rapids",
+    "d6ec6b8d3fcb3ad4bece86e554fc74c746c79f56f1bac6c0ebbba9e0e83d59ab": "tile-trauma",
+    "d842ec62c22cfde063345994a3a3b5d9150c9a23d7b24edbeac12ff9a4323062": "high-risk",
     "d89cf945ecf02bea326639b5bf4bacd2d0b5d3a4c36a14148190dbae0a86ff75": "tv-world",
     "d96d8ef681e6336633d93a63d2c5c2090fd3954afd1c7d2f236adb2b989c01da": "towers",
     "da5b50380a5d80952cd4f3cc516b9291edce8de69db5c25877facb9ec496333b": "bowser-castle-1",
+    "db5ee7da46e3f4167ba43ed4b9292191d989754224871ce0e222971c0f7c8a1e": "towers",
     "dd2ccb7aa8b7d3f7215cf5ae57458fc8329f52389eb5ef3ea90e81e5bb0d377b": "cortex-vortex",
+    "dde3bfa133e44bad54fd8285139d6ce5e5ea81429cc2eaddf12a0bb26e86f9b7": "lego-royal-knights-raceway",
     "def4a5a5a68afb1f0d800a12c12841204b253b3eb24bd5515c153b0b0fa0f111": "haven-stadium",
     "e262446ba387ac28bd8439102b387da88b4403df72796e7175d190743bf23fb7": "sunken-sprint",
+    "e43cc5ba037d67de58e9231876ab034ea2cffc9c6c55f3d887bcd5977606bd63": "oxide-s-hot-lap",
     "e48839cf92c8ef6d072074310e40e6a9a6936f09b8220d04a14659f5906c7008": "inferno-island",
     "e4b3059bda7cb09a1606a18dfd757b008351845d3c66c620c74d2491e26c8b13": "breeze-harbor",
+    "e56afa1dd747d6fa6ea914ef052fc6e55b30c0bcffa17bffde1e62add46039f6": "bowser-s-air-fleet",
     "e6a48c0a61d3e5bb55d70a5d499214a1c6be893e7288553c9f9a199dc91f5c34": "papu-s-sg-temple",
     "e6fb88e8e2a88731b19f1a0848f67b7126262ccc7a5130457802d70e51db4b35": "the-lab",
     "e8ea1e3cda988f711a4ea09e396e4b854b3739000efc6df3255602d45d5b1793": "royal-raceway",
+    "e9a0f0c2d83836e58cc36b33678d1a919359881434323f5e902a0a35f8010132": "dkr-fossil-canyon",
+    "e9a25c7e9d0fcf91957fdd6d51fc67b4adc0c92a0a0bf29b6aa39520ea2fe6c7": "crystal-caves",
     "f163aa19a76619f03b89cf7c4339ad613a181430c049d18b7e4f4f95399e7438": "the-dairy-track",
     "f2b212780a4421df6c625a9aa3765351d401b1502e8aad6743d8567b01662245": "chasqui-rally",
     "f3205bfa8a1664d41a37969b96a95ccc79e3630b3069b857c854c2bfea74ce3b": "super-snocross-2",
     "f41851b0bab407f9ea0c1900934a79a93bba6db2368ae92cad37eee10240f1cf": "kong-dungeon",
+    "f5356ea99c64cfdeac2fd65c4b22a80bc5e730940327b1b69b3beab8152e0308": "n-gage-barin-ruins",
     "f69ba86bad9c149f3ee8c1c4adfee8c7cfa42bc1dbfd911ce048ddfd364fd0b0": "frozen-depths",
     "f8394f64a4e8aba8722493af0b199cf9f715cc0e9b78ec4206cb3fc6111f62dc": "wumpa-world",
-    "fcf9c4fb4a0c0d42f4b76ca75387361ec4b6c186e9384e9296de43e338669318": "coco-park-2025"
+    "f8a69f499c49decec8b891e272353efe8a9f508e5fa3a5e4ef9feeb61db5b755": "country-speedway",
+    "f8f1b89a7e8c512e4687e9f9b52833dd649984514989f63a1ec31f0d485027ac": "lost-city",
+    "fcf9c4fb4a0c0d42f4b76ca75387361ec4b6c186e9384e9296de43e338669318": "coco-park-2025",
+    "fe0bbb88c9b9cb32845d8d8131cb5dd208baf5b9547cf8a11abb90dc6b54255c": "disneys-hawaii"
   }
 }

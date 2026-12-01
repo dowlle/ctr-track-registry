@@ -60,3 +60,12 @@ Keep the aliases targeting mint and built-in entries in `named_tracks.json`.
 Update `DIGEST.json` and `named_tracks.json` from the new
 `tools.check_registry.digest_of(Path("."))` value, then run the freeze check
 against the previous checkout before opening the export PR.
+
+Carry `custom_ap_boxes` into both records for each unchanged verified revision. Match the track key and exact LEV hash. Use the refresh tool when changing the APWorld source snapshot.
+
+### Refreshing custom AP box metadata
+
+1. Check out the full APWorld source commit in a clean clone and use a Python environment set up for that source. Review the [indexed spot files and their sources](https://github.com/dowlle/ctr-archipelago-apworld/tree/main/worlds/ctr/data/box_spots) and check changes to the generation paths before refreshing.
+2. Run `python tools/check_registry.py refresh-custom-ap-boxes . APWORLD_CHECKOUT APWORLD_COMMIT` from the registry checkout. Supply `--weapon-count LEV_SHA256=COUNT` for each requested fallback pin, using the native LEV verifier's measured count on those exact bytes. The JSON report lists every revision, out-of-registry pins and sparse seats superseded by a layout.
+3. Check newly covered and removed rows against the APWorld report. For merged mode pairs, the primary LEV selects the seed's layout in both modes. A relic revision receives its own metadata only when its LEV is independently covered.
+4. Repeat with `--write` to update both registry views and their digest. Run the freeze check and update the audited source commit in the README. Keep the report with the change evidence.

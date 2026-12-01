@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Anfrost",
+      "role": "track"
+    }
+  ],
+  "display_title": "Barin Ruins N-Gage",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "0a213695ea5b86c2ae7f8b1da25f98fcb0952fe6f5c5dafd147c978a9d3f74f6",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "a5440b0645947ebded7e1c9ff9e417c7c7571cf6c687fe97e87ea407aeeaf6d3",
+          "size": 819948
+        },
+        "vrm": {
+          "sha256": "857fc8ec6972b250d3751affe13f6cd553dfcebea86923714a3fe43cadcdeb82",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "barin_ruins_n_gage_beta2"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "n-gage-barin-ruins"
+}

@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Street_BB",
+      "role": "track"
+    }
+  ],
+  "display_title": "LEGO Desert Adventure Driveway",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "1a596fa34acbfc5736c8148f579c6d5c37b21626dd0a01e1e1d485373ccbea8b",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "0d76cfff4193149111a6ce70a6af50b940ecdd67fc005fc70757572dd06bbdc4",
+          "size": 1094120
+        },
+        "vrm": {
+          "sha256": "623bfefa89345780a4592211b45b5369739cc8b6f5db9c124ce16763cba9d811",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "CTR_Captain_Redbeard_Cup_V1.1"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "lego-desert-adventure-driveway"
+}

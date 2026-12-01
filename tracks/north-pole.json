@@ -84,6 +84,10 @@
       "apworld_max": null,
       "apworld_min": null,
       "content_id": "b9b1b75e369a083a524a99da9cb82d5b0f40bfb0f43cff20c06bda33dbd9b296",
+      "custom_ap_boxes": {
+        "count": 4,
+        "kind": "partial"
+      },
       "descriptor": null,
       "descriptor_schema": null,
       "evidence": {
@@ -130,6 +134,52 @@
         ]
       },
       "revision": "1.1.0"
+    },
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "bebf9a6a2740a09571b3b213c315f6fe9f8f3e66322c1f2a669f74b7a3589982",
+      "descriptor_schema": null,
+      "evidence": {
+        "crc32": {
+          "lev": "5f848788",
+          "vrm": "88007ed7"
+        },
+        "hashed_on": "2026-11-30",
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "saphi_crc32_verified": true,
+        "verifier": "Project Saphi download"
+      },
+      "files": {
+        "lev": {
+          "sha256": "7ddbd88c8988202c79ec38d6399ff2b82090ef0003f4c872000f38a290c2094c",
+          "size": 1597364
+        },
+        "vrm": {
+          "sha256": "fa1393b52210617661b3d35facedfaf06b8343610785351ddfa0193fcb134b36",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {
+        "saphi_downloads": [
+          {
+            "crc32": "5f848788",
+            "download_id": 931,
+            "kind": "lev"
+          },
+          {
+            "crc32": "88007ed7",
+            "download_id": 932,
+            "kind": "vrm"
+          }
+        ]
+      },
+      "revision": "1.2.0"
     }
   ],
   "shipped_in": null,

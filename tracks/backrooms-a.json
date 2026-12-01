@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "Alenex",
+      "role": "track"
+    }
+  ],
+  "display_title": "Backrooms A",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "6f3b0956ed48e57bc89c0ef97589bdaeb92c168fec7ec85202bd30a0ada3da03",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "ce51a7fadd70892741baadbda43e00be832b855143f46f8bb15a0d16a51af43d",
+          "size": 633432
+        },
+        "vrm": {
+          "sha256": "b6cce1f56dc64af8e13095f1b342ee912e4659a40a2d2c5527b1ed9430c17a84",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "Backrooms_A"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "backrooms-a"
+}

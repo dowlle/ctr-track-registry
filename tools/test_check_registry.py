@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 from check_change import snapshot, verify_change
-from check_registry import check_consent, digest_of, main
+from check_registry import check_consent, digest_of, main, refresh
 
 A = "a" * 64
 B = "b" * 64
@@ -336,6 +336,80 @@ class CheckerTests(unittest.TestCase):
 
     def test_valid_registry_and_freeze(self):
         self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+
+    def test_custom_ap_boxes_is_optional_and_must_match_detail(self):
+        for kind, count in (("layout", 48), ("partial", 1)):
+            with self.subTest(kind=kind):
+                docs = fixture()
+                boxes = {"kind": kind, "count": count}
+                docs["registry.json"]["tracks"][0]["revisions"][0]["custom_ap_boxes"] = boxes
+                docs[TRACK_FILE]["revisions"][0]["custom_ap_boxes"] = dict(boxes)
+                write_fixture(self.root, docs)
+                self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+                docs[TRACK_FILE]["revisions"][0]["custom_ap_boxes"]["count"] += 1
+                write_fixture(self.root, docs)
+                self.assert_invalid("entry must match registry.json", fragment=True)
+
+    def test_custom_ap_boxes_rejects_malformed_values(self):
+        valid = {"kind": "layout", "count": 1}
+        cases = [None, [], {}, {"kind": "layout"}, {"count": 1},
+                 dict(valid, kind="weapon"), dict(valid, kind=[]), dict(valid, extra=1)]
+        cases += [dict(valid, count=count) for count in (0, -1, True, 1.5, "1", None)]
+        for boxes in cases:
+            with self.subTest(boxes=boxes):
+                docs = fixture()
+                docs["registry.json"]["tracks"][0]["revisions"][0]["custom_ap_boxes"] = boxes
+                docs[TRACK_FILE]["revisions"][0]["custom_ap_boxes"] = boxes
+                write_fixture(self.root, docs)
+                self.assert_invalid("registry.json.tracks[0].revisions[0].custom_ap_boxes", fragment=True)
+
+    def test_custom_ap_boxes_requires_verified_lev(self):
+        docs = fixture()
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["revisions"][0].update(hash_state="claimed", modes=[],
+                                         custom_ap_boxes={"kind": "partial", "count": 1})
+        write_fixture(self.root, docs)
+        self.assert_invalid("custom_ap_boxes requires a verified LEV", fragment=True)
+
+    def test_custom_ap_box_refresh_repairs_interrupted_digest_update(self):
+        docs = fixture()
+        boxes = {"kind": "partial", "count": 1}
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["revisions"][0]["custom_ap_boxes"] = boxes
+        write_fixture(self.root, docs, keep_digest=True)
+        rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": boxes}]
+        self.assertEqual(refresh(self.root, docs["registry.json"], rows, True), [])
+        self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+
+    def test_custom_ap_box_refresh_keeps_digest_readable_on_write_failure(self):
+        docs = fixture()
+        write_fixture(self.root, docs, keep_digest=True)
+        digest_path = self.root / "DIGEST.json"
+        original = digest_path.read_bytes()
+        rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": None}]
+
+        def interrupted_write(path, _value, **_kwargs):
+            path.write_bytes(b'{"digest":')
+            raise OSError("interrupted write")
+
+        with patch.object(Path, "write_text", autospec=True, side_effect=interrupted_write):
+            with self.assertRaisesRegex(OSError, "interrupted write"):
+                refresh(self.root, docs["registry.json"], rows, True)
+        self.assertEqual(digest_path.read_bytes(), original)
+        self.assertEqual(refresh(self.root, docs["registry.json"], rows, True), [])
+        self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+
+    def test_custom_ap_box_refresh_rejects_stale_revision_identity(self):
+        rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": {"kind": "layout", "count": 1}}]
+        for path, value in ((("block_index",), 1), (("revisions", 0, "files", "lev", "sha256"), A)):
+            with self.subTest(path=path):
+                docs = fixture()
+                mutate(docs, TRACK_FILE, path, value)
+                write_fixture(self.root, docs)
+                before = (self.root / TRACK_FILE).read_bytes()
+                with self.assertRaisesRegex(ValueError, "revision identities must agree"):
+                    refresh(self.root, docs["registry.json"], rows, True)
+                self.assertEqual((self.root / TRACK_FILE).read_bytes(), before)
 
     def test_claimed_revision_without_size_is_valid(self):
         documents = fixture()

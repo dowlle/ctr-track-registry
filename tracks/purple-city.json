@@ -1,0 +1,47 @@
+{
+  "ap_name": null,
+  "block_index": null,
+  "credits": [
+    {
+      "name": "PanchoPew",
+      "role": "track"
+    }
+  ],
+  "display_title": "Purple City",
+  "links": {},
+  "maps_to": null,
+  "mint_status": "mint",
+  "provenance": {},
+  "revisions": [
+    {
+      "apworld_max": null,
+      "apworld_min": null,
+      "content_id": "83e7e8a0068d96db2944d5700e60051aef47b3281d25d76369c075a04695d472",
+      "descriptor_schema": null,
+      "evidence": {
+        "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+        "level": "hash-only",
+        "verifier": "CTR native LEV verifier"
+      },
+      "files": {
+        "lev": {
+          "sha256": "204b4a803dbf7ef78280bc29292806f96dc820bc9d77a6787f8d20dd568afeaa",
+          "size": 428432
+        },
+        "vrm": {
+          "sha256": "154af0cc3faec6b292ae2d92014e3f445636d0c1df3a21ced75038c8a8dec24b",
+          "size": 458808
+        }
+      },
+      "hash_state": "verified",
+      "modes": [
+        "time_trial"
+      ],
+      "provenance": {},
+      "revision": "ctr-u_Purple_CityV4"
+    }
+  ],
+  "shipped_in": null,
+  "state": "approved",
+  "track_key": "purple-city"
+}
