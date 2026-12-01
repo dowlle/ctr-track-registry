@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 from check_change import snapshot, verify_change
-from check_registry import digest_of, main, refresh
+from check_registry import check_consent, digest_of, main, refresh
 
 A = "a" * 64
 B = "b" * 64
@@ -119,6 +119,142 @@ def run(root, previous=None):
 
 
 class CheckerTests(unittest.TestCase):
+    def test_saphi_track_withdrawal_keeps_its_named_block(self):
+        docs = fixture()
+        provenance = {"saphi": {"track_id": 123}}
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["provenance"] = provenance
+        write_fixture(self.previous, docs)
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["state"] = "withdrawn"
+        listing = docs["consent.json"]["tracks"][0]
+        listing["client_listing"]["status"] = "withdrawn"
+
+        for candidate, error in (
+            (None, "a new Saphi withdrawal needs its saphi_track_id"),
+            (456, "saphi_track_id must uniquely match"),
+            (True, "saphi_track_id"),
+            (123, None),
+        ):
+            with self.subTest(saphi_track_id=candidate):
+                listing.pop("saphi_track_id", None)
+                if candidate is not None:
+                    listing["saphi_track_id"] = candidate
+                write_fixture(self.root, docs)
+                status, output = run(self.root, self.previous)
+                if error is None:
+                    self.assertEqual(status, 0, output)
+                else:
+                    self.assertEqual(status, 1, output)
+                    self.assertIn(error, output)
+
+        listing["client_listing"]["status"] = "granted"
+        write_fixture(self.root, docs)
+        self.assert_invalid("saphi_track_id is only for a declined or withdrawn track", fragment=True)
+
+    def test_only_an_existing_key_only_withdrawal_can_keep_omitting_the_id(self):
+        docs = fixture()
+        summary = docs["registry.json"]["tracks"][0]
+        detail = docs[TRACK_FILE]
+        for track in (summary, detail):
+            track["provenance"] = {"saphi": {"track_id": 123}}
+        listing = docs["consent.json"]["tracks"][0]
+        listing["client_listing"]["status"] = "withdrawn"
+        write_fixture(self.previous, docs)
+        write_fixture(self.root, docs)
+        self.assertEqual(run(self.root)[0], 0)
+        self.assertEqual(run(self.root, self.previous)[0], 0)
+
+        for track in (summary, detail):
+            track["provenance"]["saphi"]["track_id"] = 456
+        write_fixture(self.root, docs)
+        self.assert_invalid("a new Saphi withdrawal needs its saphi_track_id", fragment=True)
+        for track in (summary, detail):
+            track["provenance"]["saphi"]["track_id"] = 123
+
+        listing["saphi_track_id"] = 123
+        write_fixture(self.previous, docs)
+        del listing["saphi_track_id"]
+        write_fixture(self.root, docs)
+        self.assert_invalid("a new Saphi withdrawal needs its saphi_track_id", fragment=True)
+
+    def test_withdrawal_can_change_consent_alone(self):
+        docs = fixture()
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["provenance"] = {"saphi": {"track_id": 123}}
+        write_fixture(self.previous, docs)
+        listing = docs["consent.json"]["tracks"][0]
+        listing["client_listing"]["status"] = "withdrawn"
+        listing["saphi_track_id"] = 123
+        write_fixture(self.root, docs)
+        for name in set(docs) - {"consent.json"}:
+            self.assertEqual((self.root / name).read_bytes(), (self.previous / name).read_bytes())
+        self.assertEqual(run(self.root, self.previous)[0], 0)
+
+        other = copy.deepcopy(docs[TRACK_FILE])
+        other.update(track_key="other", block_index=None, ap_name=None, state="approved")
+        docs["registry.json"]["tracks"].append(other)
+        docs["tracks/other.json"] = other
+        write_fixture(self.root, docs)
+        self.assert_invalid("saphi_track_id must uniquely match", fragment=True)
+        del listing["saphi_track_id"]
+        write_fixture(self.root, docs)
+        self.assert_invalid("this track's Saphi ID matches more than one registry track", fragment=True)
+
+    def test_withdrawal_keys_fit_in_the_client(self):
+        for size in (64, 65):
+            with self.subTest(size=size):
+                key = "a" * size
+                consent = fixture()["consent.json"]
+                row = consent["tracks"][0]
+                row.update(track_key=key, saphi_track_id=123)
+                row["client_listing"]["status"] = "withdrawn"
+                (self.root / "consent.json").write_text(json.dumps(consent), encoding="utf-8")
+                errors = []
+                check_consent(self.root, {key: {"provenance": {"saphi": {"track_id": 123}}}}, errors)
+                if size == 64:
+                    self.assertEqual(errors, [])
+                else:
+                    self.assertEqual(len(errors), 1)
+                    self.assertIn("a track refusal needs a track_key of at most 64 bytes", errors[0])
+
+    def test_registration_rejects_a_long_key_sharing_a_short_keys_prefix(self):
+        docs = fixture()
+        for size in (64, 65):
+            key = "a" * size
+            track = copy.deepcopy(docs[TRACK_FILE])
+            track.update(track_key=key, block_index=None, ap_name=None, state="approved",
+                         provenance={"saphi": {"track_id": size}})
+            docs["registry.json"]["tracks"].append(track)
+            docs[f"tracks/{key}.json"] = track
+        write_fixture(self.root, docs)
+        self.assert_invalid("registry.json.tracks[2].track_key: expected 1 to 64", fragment=True)
+
+    def test_author_count_matches_the_native_reader(self):
+        consent = fixture()["consent.json"]
+        consent["tracks"] = []
+        authors = [
+            {"saphi_author_id": aid, "name": f"Fixture Author {aid}",
+             "client_listing": {"status": "granted", "scope": "all_saphi_tracks", "on": "2024-02-29",
+                                "evidence": "https://example.org/decision"}}
+            for aid in range(1, 4098)
+        ]
+        for count in (4096, 4097):
+            with self.subTest(count=count):
+                consent["authors"] = authors[:count]
+                (self.root / "consent.json").write_text(json.dumps(consent), encoding="utf-8")
+                errors = []
+                check_consent(self.root, {}, errors)
+                self.assertEqual(errors, [] if count == 4096 else
+                                 ["consent.json: authors may contain at most 4096 entries"])
+
+    def test_saphi_track_ids_match_the_native_reader_range(self):
+        docs = fixture()
+        for track in (docs["registry.json"]["tracks"][0], docs[TRACK_FILE]):
+            track["provenance"] = {"saphi": {"track_id": 100_000_001}}
+        write_fixture(self.root, docs)
+        self.assert_invalid("provenance.saphi.track_id must be an integer from 1 to 100000000", fragment=True)
+
     def test_partial_track_identity_fails(self):
         docs = fixture()
         docs["registry.json"]["road_sha256"] = {}
@@ -687,6 +823,74 @@ class CheckerTests(unittest.TestCase):
     def test_mode_pairs_accept_a_race_and_relic_revision(self):
         write_fixture(self.root, self.mode_pair_documents())
         self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+
+    def test_reviewed_relic_race_checks_laps_targets_and_source(self):
+        targets = {"sapphire": 86400, "gold": 48000, "platinum": 36480}
+        record = {"laps": 3, "targets": targets, "approved_by": "dowlle",
+                  "xdelta": {"patch_sha256": "a" * 64, "bigfile_index": 17}}
+        cases = [
+            (record, None),
+            ({**record, "laps": 0}, "laps must be at least 1"),
+            ({**record, "targets": {**targets, "gold": 90000}}, "targets must be faster"),
+            ({**record, "xdelta": {"patch_sha256": A, "bigfile_index": 9}}, "patch slot does not match the file hashes"),
+            ({**record, "xdelta": {"patch_sha256": "a" * 64, "bigfile_index": -1}}, "bigfile_index must be at least 0"),
+        ]
+        for value, error in cases:
+            with self.subTest(error=error):
+                documents = self.mode_pair_documents()
+                documents["sources.json"] = {
+                    "schema_version": 1, "patches": [{
+                        "file_name": "sample.xdelta", "patch_sha256": A,
+                        "slots": [{"bigfile_index": 17, "lev_sha256": "d" * 64, "vrm_sha256": "e" * 64}],
+                    }],
+                }
+                for track in (documents["registry.json"]["tracks"][0], documents[TRACK_FILE]):
+                    track["revisions"][1]["relic_race"] = value
+                write_fixture(self.root, documents)
+                if error is None:
+                    self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+                else:
+                    self.assert_invalid(error, fragment=True)
+
+    def test_reviewed_saphi_relic_race_requires_unique_source_and_pins(self):
+        cases = {
+            "valid": None,
+            "conflicting_media": "Saphi download ID 1208 has conflicting file identities",
+            "conflicting_pending_media": "Saphi download ID 1208 has conflicting file identities",
+            "duplicate_lookup": "duplicate Relic Race source and file pins",
+            "too_many_revisions": "a track with relic_race may list at most 64 revisions",
+        }
+        for case, error in cases.items():
+            with self.subTest(case=case):
+                documents = self.mode_pair_documents()
+                for track in (documents["registry.json"]["tracks"][0], documents[TRACK_FILE]):
+                    track["provenance"] = {"saphi": {"track_id": 59}}
+                    race, relic = track["revisions"]
+                    relic["relic_race"] = {"laps": 3, "approved_by": "dowlle",
+                        "targets": {"sapphire": 86400, "gold": 48000, "platinum": 36480}}
+                    relic["provenance"] = {"saphi_downloads": [
+                        {"kind": "lev", "download_id": 1208}, {"kind": "vrm", "download_id": 1209}]}
+                    if case == "conflicting_media":
+                        race["provenance"] = {"saphi_downloads": [{"kind": "lev", "download_id": 1208}]}
+                    elif case == "conflicting_pending_media":
+                        track["revisions"].append({"revision": "pending", "hash_state": "unverified",
+                            "content_id": None, "files": {}, "modes": [],
+                            "provenance": {"saphi_downloads": [{"kind": "vrm", "download_id": 1208}]}})
+                    elif case == "duplicate_lookup":
+                        duplicate = copy.deepcopy(relic)
+                        duplicate.update(revision="1.0-alias", content_id="1" * 64)
+                        track["revisions"].append(duplicate)
+                    elif case == "too_many_revisions":
+                        for index in range(63):
+                            track["revisions"].append({"revision": f"legacy-{index}", "hash_state": "unverified",
+                                                       "content_id": None, "files": {}, "modes": []})
+                if case == "duplicate_lookup":
+                    documents["named_tracks.json"]["tracks"][0]["revisions"].append("1" * 64)
+                write_fixture(self.root, documents)
+                if error is None:
+                    self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+                else:
+                    self.assert_invalid(error, fragment=True)
 
     def test_mode_pairs_refuse_bad_pairs(self):
         targets = {"sapphire": 86400, "gold": 67200, "platinum": 62400}
