@@ -123,7 +123,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 86400,
+              "gold": 71040,
+              "platinum": 51840
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 97
+            }
+          }
         }
       ],
       "shipped_in": null,
@@ -344,6 +357,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 40320,
+              "gold": 23040,
+              "platinum": 13440
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 49
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 34
@@ -1425,7 +1451,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 71040,
+              "gold": 52800,
+              "platinum": 41280
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 73
+            }
+          }
         }
       ],
       "shipped_in": null,
@@ -2064,6 +2103,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 70080,
+              "gold": 49920,
+              "platinum": 36480
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 25
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 25
@@ -3191,6 +3243,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 67200,
+              "gold": 44160,
+              "platinum": 36480
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 81
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 46
@@ -3246,6 +3311,15 @@
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 48
+          },
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 72000,
+              "gold": 57600,
+              "platinum": 43200
+            },
+            "approved_by": "PanchoPew"
           }
         },
         {
@@ -4378,6 +4452,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 75840,
+              "gold": 62400,
+              "platinum": 51840
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 33
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 13
@@ -4672,6 +4759,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 136320,
+              "gold": 120000,
+              "platinum": 105600
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 121
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 26
@@ -5375,6 +5475,19 @@
             "time_trial"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 38400,
+              "gold": 28800,
+              "platinum": 19200
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 113
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 15
@@ -7376,7 +7489,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 70080,
+              "gold": 57600,
+              "platinum": 48000
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 9
+            }
+          }
         },
         {
           "apworld_max": null,
@@ -8119,7 +8245,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 139200,
+              "gold": 115200,
+              "platinum": 107520
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 57
+            }
+          }
         }
       ],
       "shipped_in": null,
@@ -8717,7 +8856,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 86400,
+              "gold": 69120,
+              "platinum": 43200
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 65
+            }
+          }
         },
         {
           "apworld_max": null,
@@ -9403,6 +9555,20 @@
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 20
+          },
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 86400,
+              "gold": 48000,
+              "platinum": 36480
+            },
+            "approved_by": "dowlle",
+            "source_targets": {
+              "sapphire": 62400,
+              "gold": 48000,
+              "platinum": 36480
+            }
           }
         }
       ],
@@ -10033,6 +10199,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 81600,
+              "gold": 62400,
+              "platinum": 51840
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 1
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 34
@@ -10923,7 +11102,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 111360,
+              "gold": 87360,
+              "platinum": 78720
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 89
+            }
+          }
         }
       ],
       "shipped_in": null,
@@ -11224,6 +11416,19 @@
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 48
+          },
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 83520,
+              "gold": 67200,
+              "platinum": 62400
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 41
+            }
           }
         },
         {
@@ -11488,7 +11693,20 @@
             "time_trial",
             "wumpa"
           ],
-          "revision": "LRG2Pancho"
+          "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 105600,
+              "gold": 81600,
+              "platinum": 64320
+            },
+            "approved_by": "Lolothesamurai and PanchoPew",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 105
+            }
+          }
         }
       ],
       "shipped_in": null,
@@ -12835,6 +13053,19 @@
             "wumpa"
           ],
           "revision": "LRG2Pancho",
+          "relic_race": {
+            "laps": 3,
+            "targets": {
+              "sapphire": 86400,
+              "gold": 48000,
+              "platinum": 36480
+            },
+            "approved_by": "dowlle",
+            "xdelta": {
+              "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+              "bigfile_index": 17
+            }
+          },
           "custom_ap_boxes": {
             "kind": "layout",
             "count": 20

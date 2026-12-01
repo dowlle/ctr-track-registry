@@ -148,7 +148,20 @@
         "relic_race",
         "time_trial"
       ],
-      "revision": "LRG2Pancho"
+      "revision": "LRG2Pancho",
+      "relic_race": {
+        "laps": 3,
+        "targets": {
+          "sapphire": 38400,
+          "gold": 28800,
+          "platinum": 19200
+        },
+        "approved_by": "Lolothesamurai and PanchoPew",
+        "xdelta": {
+          "patch_sha256": "52a420e582fc44786210ae65817d7105c7d881c2f0b4387cebde2dce86064526",
+          "bigfile_index": 113
+        }
+      }
     }
   ],
   "shipped_in": null,

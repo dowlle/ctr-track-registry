@@ -228,7 +228,21 @@
           }
         ]
       },
-      "revision": "1.1.0"
+      "revision": "1.1.0",
+      "relic_race": {
+        "laps": 3,
+        "targets": {
+          "sapphire": 86400,
+          "gold": 48000,
+          "platinum": 36480
+        },
+        "approved_by": "dowlle",
+        "source_targets": {
+          "sapphire": 62400,
+          "gold": 48000,
+          "platinum": 36480
+        }
+      }
     }
   ],
   "shipped_in": null,

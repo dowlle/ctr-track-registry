@@ -10,9 +10,18 @@ Include a link to the page where the track is published.
 A maintainer turns the request into a pull request. CI runs the checker, and
 the pull request is merged by hand once the check is green.
 
-If you made a track and want it removed, ask in either place. The track is then
-marked as withdrawn in `consent.json` and the game no longer offers it for
-download. The README explains which values stay listed after removal.
+If you made a track and want us to stop offering it for in-game download, ask
+in either place. Record the request in `consent.json` under `tracks`, with the
+permanent `track_key` and `client_listing.status: withdrawn`. For a Project
+Saphi track, copy `provenance.saphi.track_id` from `registry.json` to
+`saphi_track_id` on the consent entry. Set `client_listing.on` to the decision
+date and `client_listing.evidence` to a public HTTPS link or
+`private receipt held by the maintainer`. Clients that read the Saphi ID can
+apply the withdrawal even while the track registry is loading. Older clients
+match the withdrawal by track key. The README explains which values stay
+listed after withdrawal. When checking against the base branch, the checker
+requires the ID for new Saphi withdrawals and preserves existing key-only
+records.
 
 ## What belongs in this repository
 
@@ -47,6 +56,12 @@ into both its `registry.json` row and `tracks/<key>.json` (the exporter does
 not write them, and the freeze check does not protect them). When a supplemental LEV
 becomes a verified registry revision on the same track, remove its redundant
 supplemental entry.
+Carry each revision's reviewed `relic_race` into both files as well.
+It records `laps`, the three `targets` in 960 Hz ticks and `approved_by`.
+An `xdelta` record pins the patch SHA-256 and BIGFILE index. Saphi records
+use the track and both download IDs already listed for the revision.
+When approved times differ from the source, retain the original triple as
+`source_targets`. The client checks both file hashes and sizes before use.
 Keep the aliases targeting mint and built-in entries in `named_tracks.json`.
 Update `DIGEST.json` and `named_tracks.json` from the new
 `tools.check_registry.digest_of(Path("."))` value, then run the freeze check
