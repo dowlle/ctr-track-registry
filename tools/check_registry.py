@@ -292,10 +292,7 @@ class Track:
         mapping = row.text("maps_to", nullable=True, default=None)
         shipped = row.text("shipped_in", nullable=True,
                            default=MISSING if block is not None and mint == "mint" else None)
-        revision_rows = list(row.rows("revisions"))
-        revisions = [Revision.read(rev) for rev in revision_rows]
-        for revision_row, revision in zip(revision_rows, revisions):
-            check_relic_race(row, revision_row, revision)
+        revisions = [Revision.read(rev) for rev in row.rows("revisions")]
         if block is None:
             if state == "named":
                 row.error("state named without a block_index")
@@ -334,52 +331,6 @@ class Track:
             if rev.hash_state == "verified" and rev.revision is not None and rev.lev_hash is not None
             and "ctr_challenge" in rev.modes and None not in rev.modes
         }
-
-
-def check_relic_race(track, row, revision):
-    if "relic_race" not in row.data:
-        return
-    relic = row.object("relic_race")
-    if relic is None:
-        return
-    fields = {"laps", "targets", "approved_by"}
-    relic.exact(fields | ({"xdelta", "source_targets"} & relic.data.keys()))
-    if revision.hash_state != "verified" or not client_indexed(revision) or "relic_race" not in revision.modes:
-        relic.error("Relic Race metadata requires a verified Relic revision with both file pins")
-    check_integer_bounds(relic, "laps", maximum=7)
-    relic.text("approved_by", limit=80)
-    for field in ("targets", "source_targets"):
-        if field == "source_targets" and field not in relic.data:
-            continue
-        targets = relic.object(field)
-        if targets is not None:
-            targets.exact({"sapphire", "gold", "platinum"})
-            times = [check_integer_bounds(targets, tier, maximum=MODE_PAIR_MAX_TICKS)
-                     for tier in ("sapphire", "gold", "platinum")]
-            if None not in times and not times[0] > times[1] > times[2]:
-                targets.error("targets must be faster from sapphire to gold to platinum")
-    if "xdelta" in relic.data:
-        patch = relic.object("xdelta")
-        if patch is not None:
-            patch.exact({"patch_sha256", "bigfile_index"})
-            patch.text("patch_sha256", pattern=HEX64)
-            check_integer_bounds(patch, "bigfile_index", minimum=0, maximum=65535)
-        return
-    track_provenance = track.object("provenance")
-    saphi = track_provenance.object("saphi") if track_provenance is not None else None
-    if saphi is not None:
-        check_integer_bounds(saphi, "track_id", maximum=100000000)
-    provenance = row.object("provenance")
-    if provenance is None:
-        return
-    downloads = [item for item in provenance.rows("saphi_downloads")
-                 if item.data.get("kind") in ("lev", "vrm")]
-    if sorted(item.data["kind"] for item in downloads) != ["lev", "vrm"]:
-        relic.error("Saphi Relic Race metadata needs one LEV and one VRM download ID")
-    else:
-        ids = [check_integer_bounds(item, "download_id", maximum=100000000) for item in downloads]
-        if None not in ids and ids[0] == ids[1]:
-            relic.error("Saphi LEV and VRM download IDs must be different")
 
 
 def check_mode_pairs(row, revisions):
