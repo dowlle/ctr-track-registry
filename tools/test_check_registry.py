@@ -245,6 +245,24 @@ class CheckerTests(unittest.TestCase):
         self.assertEqual(refresh(self.root, docs["registry.json"], rows, True), [])
         self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
 
+    def test_custom_ap_box_refresh_keeps_digest_readable_on_write_failure(self):
+        docs = fixture()
+        write_fixture(self.root, docs, keep_digest=True)
+        digest_path = self.root / "DIGEST.json"
+        original = digest_path.read_bytes()
+        rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": None}]
+
+        def interrupted_write(path, _value, **_kwargs):
+            path.write_bytes(b'{"digest":')
+            raise OSError("interrupted write")
+
+        with patch.object(Path, "write_text", autospec=True, side_effect=interrupted_write):
+            with self.assertRaisesRegex(OSError, "interrupted write"):
+                refresh(self.root, docs["registry.json"], rows, True)
+        self.assertEqual(digest_path.read_bytes(), original)
+        self.assertEqual(refresh(self.root, docs["registry.json"], rows, True), [])
+        self.assertEqual(run(self.root, self.previous), (0, "registry check: ok (0 problems)\n"))
+
     def test_custom_ap_box_refresh_rejects_stale_revision_identity(self):
         rows = [{"track_key": "sample", "revision": "1.0", "custom_ap_boxes": {"kind": "layout", "count": 1}}]
         for path, value in ((("block_index",), 1), (("revisions", 0, "files", "lev", "sha256"), A)):

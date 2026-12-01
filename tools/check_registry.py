@@ -37,6 +37,7 @@ from collections import Counter
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import unquote, urlsplit
 
 SCHEMA_VERSION = 1
@@ -920,8 +921,13 @@ def load(path):
 
 
 def save(path, document, *, sort_keys=False):
-    path.write_text(json.dumps(document, indent=2, sort_keys=sort_keys) + "\n",
-                    encoding="utf-8")
+    # Keep every JSON file readable if a refresh stops before all files are written.
+    with TemporaryDirectory(dir=path.parent, prefix=".registry-refresh-") as directory:
+        staged = Path(directory) / path.name
+        staged.write_text(json.dumps(document, indent=2, sort_keys=sort_keys) + "\n",
+                          encoding="utf-8")
+        staged.chmod(path.stat().st_mode & 0o777)
+        staged.replace(path)
 
 
 def weapon_count(value):
