@@ -74,11 +74,15 @@ CONTROL_CHAR = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028\u2029]")
 DNS_NAME = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}")
 CONSENT_FORMAT = 1
 CONSENT_STATUSES = {"granted", "declined", "withdrawn"}
+CONSENT_REFUSALS = {"declined", "withdrawn"}
+TRACK_KEY_MAX = 64  # Native registry and consent readers. Track keys are ASCII.
+CONSENT_MAX_AUTHORS = 4096  # Native consent reader.
 CONSENT_SCOPES = {"all_saphi_tracks"}
 CONSENT_PRIVATE_EVIDENCE = "private receipt held by the maintainer"
 CONSENT_PRIVATE_KEYS = PRIVATE_KEYS | {"handle", "discord", "dm", "message", "messages", "contact"}
 DATE_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
 AUTHOR_ID_MAX = 100_000_000
+SAPHI_TRACK_ID_MAX = 100_000_000  # Native registry and consent readers.
 NAME_MAX = 80
 TEXT_MAX_BYTES = 4096
 MISSING = object()
@@ -283,7 +287,7 @@ class Track:
 
     @classmethod
     def read(cls, row):
-        key = row.text("track_key", pattern=KEY_RE, limit=250)
+        key = row.text("track_key", pattern=KEY_RE, limit=TRACK_KEY_MAX)
         state = row.choices("state", STATES)
         row.text("display_title")
         block = row.read("block_index", int, nullable=True, default=None)
@@ -787,16 +791,53 @@ def check_listing(record, *, author_level):
     if evidence is not None and evidence != CONSENT_PRIVATE_EVIDENCE and (
             len(evidence) > 300 or not evidence.startswith("https://") or any(c.isspace() for c in evidence)):
         listing.error(f"evidence must be a public https link or {CONSENT_PRIVATE_EVIDENCE!r}")
+    return status
 
 
-def check_consent(root, registry, errors):
+def consent_saphi_tracks(registry_rows, errors):
+    tracks = {}
+    for key, track in registry_rows.items():
+        provenance = track.get("provenance")
+        saphi = provenance.get("saphi") if isinstance(provenance, dict) else None
+        if not isinstance(saphi, dict) or "track_id" not in saphi:
+            continue
+        track_id = saphi["track_id"]
+        if type(track_id) is int and 0 < track_id <= SAPHI_TRACK_ID_MAX:
+            tracks.setdefault(track_id, set()).add(key)
+        else:
+            errors.append(f"registry.json track {key!r}: provenance.saphi.track_id must be "
+                          f"an integer from 1 to {SAPHI_TRACK_ID_MAX}")
+    return tracks
+
+
+def legacy_saphi_withdrawals(previous):
+    registry = load_record(previous, "registry.json", [], private_keys=set())
+    rows = {row.text("track_key", pattern=KEY_RE, limit=TRACK_KEY_MAX): row.data
+            for row in registry.rows("tracks", default=[])}
+    by_id = consent_saphi_tracks(rows, [])
+    ids_by_key = {next(iter(keys)): track_id for track_id, keys in by_id.items() if len(keys) == 1}
+    consent = load_record(previous, "consent.json", [], private_keys=CONSENT_PRIVATE_KEYS)
+    legacy = set()
+    for row in consent.rows("tracks", default=[]):
+        key = row.text("track_key", pattern=KEY_RE, limit=TRACK_KEY_MAX)
+        listing = row.object("client_listing")
+        if (key in ids_by_key and listing is not None and listing.data.get("status") == "withdrawn"
+                and "saphi_track_id" not in row.data):
+            legacy.add((key, ids_by_key[key]))
+    return legacy
+
+
+def check_consent(root, registry_rows, errors, previous=None):
     doc = load_record(root, "consent.json", errors, private_keys=CONSENT_PRIVATE_KEYS)
     if doc.read("format", int) != CONSENT_FORMAT:
         doc.error(f"format must be {CONSENT_FORMAT}")
     doc.exact({"format", "about", "authors", "tracks"})
     doc.text("about", default=None)
     ids, names = set(), set()
-    for row in doc.rows("authors"):
+    authors = list(doc.rows("authors"))
+    if len(authors) > CONSENT_MAX_AUTHORS:
+        doc.error(f"authors may contain at most {CONSENT_MAX_AUTHORS} entries")
+    for row in authors:
         row.exact({"saphi_author_id", "name", "client_listing"})
         aid = row.read("saphi_author_id", int)
         if aid is not None:
@@ -812,16 +853,34 @@ def check_consent(root, registry, errors):
             names.add(name)
         check_listing(row, author_level=True)
     seen = set()
+    saphi_tracks = consent_saphi_tracks(registry_rows, errors)
+    ambiguous_keys = {key for keys in saphi_tracks.values() if len(keys) > 1 for key in keys}
+    ids_by_key = {next(iter(keys)): track_id for track_id, keys in saphi_tracks.items() if len(keys) == 1}
+    legacy = legacy_saphi_withdrawals(previous) if previous is not None else set()
     for row in doc.rows("tracks", default=[]):
-        row.exact({"track_key", "client_listing"})
+        row.exact({"track_key", "saphi_track_id", "client_listing"})
         key = row.text("track_key", pattern=KEY_RE, limit=250)
         if key is not None:
-            if key not in registry:
+            if key not in registry_rows:
                 row.error(f"track_key {key!r} is not in registry.json")
             elif key in seen:
                 row.error(f"track_key {key} listed twice")
             seen.add(key)
-        check_listing(row, author_level=False)
+        status = check_listing(row, author_level=False)
+        refusal = status in CONSENT_REFUSALS
+        if refusal and key is not None and len(key) > TRACK_KEY_MAX:
+            row.error(f"a track refusal needs a track_key of at most {TRACK_KEY_MAX} bytes")
+        track_id = row.read("saphi_track_id", int, default=None)
+        if track_id is not None:
+            if not refusal:
+                row.error("saphi_track_id is only for a declined or withdrawn track")
+            if saphi_tracks.get(track_id) != {key}:
+                row.error("saphi_track_id must uniquely match this track in registry.json")
+        elif refusal and key in ambiguous_keys:
+            row.error("this track's Saphi ID matches more than one registry track")
+        elif previous is not None and status == "withdrawn" and key in ids_by_key:
+            if (key, ids_by_key[key]) not in legacy:
+                row.error("a new Saphi withdrawal needs its saphi_track_id")
 
 
 def check_freeze(previous, current, identity, descriptors, errors):
@@ -905,7 +964,7 @@ def check(root: Path, previous: Path | None = None) -> list[str]:
         if digest != actual_digest:
             digest_doc.error("digest does not match registry.json and tracks/")
     check_named(root, registry, digest, identity["track_key_aliases"], errors)
-    check_consent(root, registry, errors)
+    check_consent(root, registry_rows, errors, previous)
     check_origins(root, registry, per_track, errors)
     check_sources(root, errors)
     if previous is not None:
