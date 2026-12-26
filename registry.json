@@ -2528,6 +2528,104 @@
         {
           "apworld_max": null,
           "apworld_min": null,
+          "content_id": "e7637ad5a85576c22d27f7c87f9c1fcd335ee239255601aed893437d71301957",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "4d6144f1",
+              "vrm": "eb3c0c96"
+            },
+            "hashed_on": "2026-12-26",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "ctr-registry-hasher/1"
+          },
+          "files": {
+            "lev": {
+              "sha256": "d528d4137d26a60e9c74d3ae1e5fe53fe8302fffb888e444f5fbecf761273786",
+              "size": 2494240
+            },
+            "vrm": {
+              "sha256": "9e15a816e547b8a3b3d913a1767d58b1866e9b9d643f11cd3411381da6255500",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "relic_race",
+            "time_trial"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "4d6144f1",
+                "download_id": 1347,
+                "kind": "lev"
+              },
+              {
+                "crc32": "eb3c0c96",
+                "download_id": 1348,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.2.0-relic"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
+          "content_id": "b60de48216f9993993f2f4066d69166b88644b78d5342c49a592d950a15514fc",
+          "descriptor_schema": null,
+          "evidence": {
+            "crc32": {
+              "lev": "68ac96b9",
+              "vrm": "6b433ff7"
+            },
+            "hashed_on": "2026-12-26",
+            "identity": "content_id = sha256(lev_sha256 + NUL + vrm_sha256)",
+            "level": "hash-only",
+            "saphi_crc32_verified": true,
+            "verifier": "ctr-registry-hasher/1"
+          },
+          "files": {
+            "lev": {
+              "sha256": "d187e661fe4c125a7f1409e6dd63b07b9d56ab4c91282e497a6ea0d415c03f15",
+              "size": 2484904
+            },
+            "vrm": {
+              "sha256": "a81cb4aa483d884b4d6b616bb12e0e8778439c1f4075d79b3807682a19dbe914",
+              "size": 458808
+            }
+          },
+          "hash_state": "verified",
+          "modes": [
+            "arcade",
+            "ctr_challenge",
+            "time_trial",
+            "wumpa"
+          ],
+          "provenance": {
+            "saphi_downloads": [
+              {
+                "crc32": "68ac96b9",
+                "download_id": 1349,
+                "kind": "lev"
+              },
+              {
+                "crc32": "6b433ff7",
+                "download_id": 1350,
+                "kind": "vrm"
+              }
+            ]
+          },
+          "revision": "1.2.0"
+        },
+        {
+          "apworld_max": null,
+          "apworld_min": null,
           "content_id": "235bddb42f13b1bc8a3854f8e676ef750799403779919546c8ffb966ec09f538",
           "descriptor_schema": null,
           "evidence": {
@@ -3030,7 +3128,18 @@
       ],
       "shipped_in": null,
       "state": "named",
-      "track_key": "cortex-vortex"
+      "track_key": "cortex-vortex",
+      "mode_pairs": [
+        {
+          "race": "1.2.0",
+          "relic": "1.2.0-relic",
+          "relic_targets": {
+            "gold": 139200,
+            "platinum": 100800,
+            "sapphire": 182400
+          }
+        }
+      ]
     },
     {
       "ap_name": "Country Speedway",
